@@ -26387,6 +26387,28 @@
 {
 "titulo": "Trafico",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389907&claveAsuntoGestorCom=826944&claveAreaCom=",
+"fecha": "2026-11-28T05:12:59.056225",
+"animo": "normal",
+"extracto": "Hola buenos dias. Devido a las obras del tranvía en la calle Adriano VI, os quería proponer que la calle Madre Bedruna sea de doble sentido hasta...",
+"respuesta_ayto": false,
+"tema": "Circulación - Tráfico",
+"area": "Movilidad y transporte",
+"autor": "A.G.R.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "A.G.R.",
+"fecha": "2026-11-28T05:12:59.056225"
+}
+]
+},
+{
+"titulo": "Trafico",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389907&claveAsuntoGestorCom=826944&claveAreaCom=",
 "fecha": "2026-11-28T05:27:47.927602",
 "animo": "normal",
 "extracto": "Hola buenos dias. Devido a las obras del tranvía en la calle Adriano VI, os quería proponer que la calle Madre Bedruna sea de doble sentido hasta...",
@@ -26403,6 +26425,28 @@
 {
 "autor": "A.G.R.",
 "fecha": "2026-11-28T05:27:47.927602"
+}
+]
+},
+{
+"titulo": "Centralita de radio taxis",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=295385&claveAsuntoGestorCom=685780&claveAreaCom=",
+"fecha": "2026-11-28T07:12:59.056225",
+"animo": "muy_triste",
+"extracto": "He estado esta mañana, a las 6 de la mañana, llamando más de media hora a Radio Taxi y no me han cogido. He tenido finalmente que coger mi coche...",
+"respuesta_ayto": true,
+"tema": "Taxis",
+"area": "Movilidad y transporte",
+"autor": "A.S.G.",
+"ultimo_ayto": false,
+"n_comentarios": 25,
+"n_participantes": 22,
+"canal": "web",
+"reactivado": true,
+"vecinos": [
+{
+"autor": "A.S.G.",
+"fecha": "2026-11-28T07:12:59.056225"
 }
 ]
 },
@@ -26479,6 +26523,78 @@
 ]
 },
 {
+"titulo": "Gafas con retrovisores",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383153&claveAsuntoGestorCom=817315&claveAreaCom=",
+"fecha": "2026-11-28T09:12:59.056225",
+"animo": "muy_triste",
+"extracto": "Buenos días en 1 semana estaré ausente ha er si tengo suerte y cuando regrese tengo respuesta a mi pregunta la cual les voy. a ok er a... Con miedo a ser",
+"respuesta_ayto": false,
+"tema": "Seguridad vial",
+"area": "Movilidad y transporte",
+"autor": "Con miedo a ser atropellado",
+"ultimo_ayto": false,
+"n_comentarios": 43,
+"n_participantes": 2,
+"canal": "movil",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "Con miedo a ser atropellado",
+"fecha": "2026-11-23T08:13:05"
+},
+{
+"autor": "Con miedo a ser atropellado",
+"fecha": "2026-11-24T08:14:14"
+},
+{
+"autor": "Con miedo a ser atropellado",
+"fecha": "2026-11-25T08:15:50"
+},
+{
+"autor": "Josefra",
+"fecha": "2026-11-25T08:32:19"
+},
+{
+"autor": "Con miedo a ser atropellado",
+"fecha": "2026-11-26T08:15:57"
+},
+{
+"autor": "Con miedo a ser atropellado",
+"fecha": "2026-11-26T15:18:44"
+},
+{
+"autor": "Con miedo a ser atropellado",
+"fecha": "2026-11-27T08:07:00"
+},
+{
+"autor": "Con miedo a ser atropellado",
+"fecha": "2026-11-28T09:12:59.056225"
+}
+]
+},
+{
+"titulo": "uno más",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389913&claveAsuntoGestorCom=826950&claveAreaCom=",
+"fecha": "2026-11-28T09:12:59.056225",
+"animo": "alegre",
+"extracto": "el restaurante sultana, situado en calle Martín de olave 2, tiene una pizarra y mesas y sillas sin respetar la distancia con la fachada y pongo en...",
+"respuesta_ayto": false,
+"tema": "Ocupación de la vía pública",
+"area": "Espacio público",
+"autor": "mikel",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "movil",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "mikel",
+"fecha": "2026-11-28T09:12:59.056225"
+}
+]
+},
+{
 "titulo": "uno más",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389913&claveAsuntoGestorCom=826950&claveAreaCom=",
 "fecha": "2026-11-28T09:27:47.927602",
@@ -26497,6 +26613,54 @@
 {
 "autor": "mikel",
 "fecha": "2026-11-28T09:27:47.927602"
+}
+]
+},
+{
+"titulo": "Autobus Arkaiate",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=386205&claveAsuntoGestorCom=821428&claveAreaCom=",
+"fecha": "2026-11-28T10:12:59.056225",
+"animo": "muy_triste",
+"extracto": "Esta mañana otra chica y yo hemos cogido el autobus n&ordm;52 que ha salido a las 7:00am. de Arkaiate, el conductor iba a mucha velocidad, se ha comido...",
+"respuesta_ayto": true,
+"tema": "TUVISA. Autobuses urbanos",
+"area": "Movilidad y transporte",
+"autor": "Casiopea",
+"ultimo_ayto": false,
+"n_comentarios": 5,
+"n_participantes": 3,
+"canal": "web",
+"reactivado": true,
+"vecinos": [
+{
+"autor": "I.D.D.",
+"fecha": "2026-11-26T08:31:07"
+},
+{
+"autor": "Casiopea",
+"fecha": "2026-11-28T10:12:59.056225"
+}
+]
+},
+{
+"titulo": "salón de juegos stendhal",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389915&claveAsuntoGestorCom=826952&claveAreaCom=",
+"fecha": "2026-11-28T10:12:59.056225",
+"animo": "alegre",
+"extracto": "Adriano vi 22, tiene mobiliario sin separar decl fachada, además los salones de juegos no tienen licencia para instalar terraza, el ayuntamiento hace...",
+"respuesta_ayto": false,
+"tema": "Ocupación de la vía pública",
+"area": "Espacio público",
+"autor": "mikel",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "movil",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "mikel",
+"fecha": "2026-11-28T10:12:59.056225"
 }
 ]
 },
@@ -26549,6 +26713,28 @@
 ]
 },
 {
+"titulo": "Discoteca Flamingo suciedad",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389917&claveAsuntoGestorCom=826954&claveAreaCom=",
+"fecha": "2026-11-28T11:12:59.056225",
+"animo": "muy_triste",
+"extracto": "Otro día más y llevamos muchos con suciedad...orinan vomitan papeles y enorme cantidad de colillas obsequio de la discoteca Flamingo además de peleas...",
+"respuesta_ayto": false,
+"tema": "Atención ciudadana",
+"area": "Información y atención ciudadana",
+"autor": "M.M.G.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.M.G.",
+"fecha": "2026-11-28T11:12:59.056225"
+}
+]
+},
+{
 "titulo": "Retrasos inadmisibles",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389920&claveAsuntoGestorCom=826957&claveAreaCom=",
 "fecha": "2026-11-28T11:27:47.927602",
@@ -26589,6 +26775,138 @@
 {
 "autor": "M.M.G.",
 "fecha": "2026-11-28T11:27:47.927602"
+}
+]
+},
+{
+"titulo": "Tranvía a las noches",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389924&claveAsuntoGestorCom=826961&claveAreaCom=",
+"fecha": "2026-11-28T12:12:59.056225",
+"animo": "muy_triste",
+"extracto": "Pido la activación del tranvía los sábados a la noche y dejen de reírse de los vitorianos.",
+"respuesta_ayto": false,
+"tema": "Circulación - Tráfico",
+"area": "Movilidad y transporte",
+"autor": "D.G.G.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "D.G.G.",
+"fecha": "2026-11-28T12:12:59.056225"
+}
+]
+},
+{
+"titulo": "Salida de Vitoria por Portal de Foronda (N-622) extremadamente peligrosa (accidente reciente)",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389923&claveAsuntoGestorCom=826960&claveAreaCom=",
+"fecha": "2026-11-28T12:12:59.056225",
+"animo": "triste",
+"extracto": "Escribo para quejarme de la situación tan peligrosa que se vive a diario al salir de Vitoria por Portal de Foronda (N-622). Ahora mismo, circular por...",
+"respuesta_ayto": false,
+"tema": "Circulación - Tráfico",
+"area": "Movilidad y transporte",
+"autor": "A.A.L.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "A.A.L.",
+"fecha": "2026-11-28T12:12:59.056225"
+}
+]
+},
+{
+"titulo": "Bicis abandonadas",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389927&claveAsuntoGestorCom=826964&claveAreaCom=",
+"fecha": "2026-11-28T12:12:59.056225",
+"animo": "normal",
+"extracto": "Domingo beltran 64",
+"respuesta_ayto": false,
+"tema": "Retirada de vehículos",
+"area": "Movilidad y transporte",
+"autor": "L.U.I.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "L.U.I.",
+"fecha": "2026-11-28T12:12:59.056225"
+}
+]
+},
+{
+"titulo": "Bicis abandonadas",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389926&claveAsuntoGestorCom=826963&claveAreaCom=",
+"fecha": "2026-11-28T12:12:59.056225",
+"animo": "normal",
+"extracto": "Domingo beltran 65 esquina calle peru",
+"respuesta_ayto": false,
+"tema": "Retirada de vehículos",
+"area": "Movilidad y transporte",
+"autor": "L.U.I.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "L.U.I.",
+"fecha": "2026-11-28T12:12:59.056225"
+}
+]
+},
+{
+"titulo": "Bancos zabalgana",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389928&claveAsuntoGestorCom=826965&claveAreaCom=",
+"fecha": "2026-11-28T12:12:59.056225",
+"animo": "muy_triste",
+"extracto": "Pedimos al menos cuatro bancos para poder sentarse al lado de las canchas de basket de la calle Mahatma Gandhi con Dalai Lama.",
+"respuesta_ayto": false,
+"tema": "Mobiliario urbano",
+"area": "Espacio público",
+"autor": "D.G.G.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "D.G.G.",
+"fecha": "2026-11-28T12:12:59.056225"
+}
+]
+},
+{
+"titulo": "Hojas",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389925&claveAsuntoGestorCom=826962&claveAreaCom=",
+"fecha": "2026-11-28T12:12:59.056225",
+"animo": "normal",
+"extracto": "Cofradia de arriaga con el salvador",
+"respuesta_ayto": false,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "M.H.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.H.",
+"fecha": "2026-11-28T12:12:59.056225"
 }
 ]
 },
@@ -26853,6 +27171,378 @@
 {
 "autor": "Hojas",
 "fecha": "2026-11-28T14:20:47.927602"
+}
+]
+},
+{
+"titulo": "Bicis abandonadas",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389937&claveAsuntoGestorCom=826974&claveAreaCom=",
+"fecha": "2026-11-28T15:12:59.056225",
+"animo": "normal",
+"extracto": "Venezuela 1 y 2",
+"respuesta_ayto": false,
+"tema": "Retirada de vehículos",
+"area": "Movilidad y transporte",
+"autor": "L.U.I.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "L.U.I.",
+"fecha": "2026-11-28T15:12:59.056225"
+}
+]
+},
+{
+"titulo": "Hojss",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389938&claveAsuntoGestorCom=826975&claveAreaCom=",
+"fecha": "2026-11-28T15:12:59.056225",
+"animo": "normal",
+"extracto": "Cofradia de arriaga con el salvador",
+"respuesta_ayto": false,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "Hojas",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "Hojas",
+"fecha": "2026-11-28T15:12:59.056225"
+}
+]
+},
+{
+"titulo": "Enseres en la calle",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389936&claveAsuntoGestorCom=826973&claveAreaCom=",
+"fecha": "2026-11-28T15:12:59.056225",
+"animo": "normal",
+"extracto": "El salvador 8",
+"respuesta_ayto": false,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "H.G.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "H.G.",
+"fecha": "2026-11-28T15:12:59.056225"
+}
+]
+},
+{
+"titulo": "Enseres en la calle",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389935&claveAsuntoGestorCom=826972&claveAreaCom=",
+"fecha": "2026-11-28T15:12:59.056225",
+"animo": "normal",
+"extracto": "Venezuela 2",
+"respuesta_ayto": false,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "H.G.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "H.G.",
+"fecha": "2026-11-28T15:12:59.056225"
+}
+]
+},
+{
+"titulo": "Suciedad y más suciedad",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389934&claveAsuntoGestorCom=826971&claveAreaCom=",
+"fecha": "2026-11-28T15:12:59.056225",
+"animo": "normal",
+"extracto": "Plaza de andagoya.",
+"respuesta_ayto": false,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "L.D.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "L.D.",
+"fecha": "2026-11-28T15:12:59.056225"
+}
+]
+},
+{
+"titulo": "Enseres en la calle",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389939&claveAsuntoGestorCom=826976&claveAreaCom=",
+"fecha": "2026-11-28T16:12:59.056225",
+"animo": "normal",
+"extracto": "Bruno villareal 4",
+"respuesta_ayto": false,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "P.T.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "P.T.",
+"fecha": "2026-11-28T16:12:59.056225"
+}
+]
+},
+{
+"titulo": "Tomadura de pelo con carteles piscina mendizorrotza",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389940&claveAsuntoGestorCom=826977&claveAreaCom=",
+"fecha": "2026-11-28T16:12:59.056225",
+"animo": "muy_triste",
+"extracto": "Basta ya de tomar el pelo a la ciudadania con los carteles de actividades en piscina de mendizorrotza, colocandolos tarde y mal. Ponen unas medidas...",
+"respuesta_ayto": false,
+"tema": "Asociacionismo y Voluntariado",
+"area": "Participación ciudadana",
+"autor": "R.U.F.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "R.U.F.",
+"fecha": "2026-11-28T16:12:59.056225"
+}
+]
+},
+{
+"titulo": "Solicitud de mejora de la seguridad y accesibilidad en la carretera de acceso al Camping de Ibaia",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389933&claveAsuntoGestorCom=826970&claveAreaCom=",
+"fecha": "2026-11-28T17:12:59.056225",
+"animo": "muy_triste",
+"extracto": "Actuación que desde hace años tendría que estar ejecutada. No innumerables obras que se ejecutan con el único objeto de satisfacer el egocentrismo de...",
+"respuesta_ayto": false,
+"tema": "Seguridad vial",
+"area": "Movilidad y transporte",
+"autor": "r",
+"ultimo_ayto": false,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "movil",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.G.E.",
+"fecha": "2026-11-28T14:12:59.056225"
+},
+{
+"autor": "r",
+"fecha": "2026-11-28T17:12:59.056225"
+}
+]
+},
+{
+"titulo": "Retrasos inadmisibles",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389920&claveAsuntoGestorCom=826957&claveAreaCom=",
+"fecha": "2026-11-28T18:12:59.056225",
+"animo": "normal",
+"extracto": "18:45 horas. Parada en Gamarra. Otra vez. 5 minutos tarde",
+"respuesta_ayto": false,
+"tema": "TUVISA. Autobuses urbanos",
+"area": "Movilidad y transporte",
+"autor": "N.C.D.",
+"ultimo_ayto": false,
+"n_comentarios": 4,
+"n_participantes": 3,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.R.C.",
+"fecha": "2026-11-28T12:12:59.056225"
+},
+{
+"autor": "X.X.X.",
+"fecha": "2026-11-28T15:12:59.056225"
+},
+{
+"autor": "N.C.D.",
+"fecha": "2026-11-28T18:12:59.056225"
+},
+{
+"autor": "N.C.D.",
+"fecha": "2026-11-28T18:12:59.056225"
+}
+]
+},
+{
+"titulo": "semáforo de larga duración",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389941&claveAsuntoGestorCom=826978&claveAreaCom=",
+"fecha": "2026-11-28T18:12:59.056225",
+"animo": "muy_triste",
+"extracto": "mucha espera para ponerse en rojo para circular con la bici o andando ya sea con circulación de coches o sin circulación hasta una espera de mínimo 5... Imanol Basañez Martínez de",
+"respuesta_ayto": false,
+"tema": "Circulación - Tráfico",
+"area": "Movilidad y transporte",
+"autor": "Imanol Basañez Martínez de Guereñu",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "movil",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "Imanol Basañez Martínez de Guereñu",
+"fecha": "2026-11-28T18:12:59.056225"
+}
+]
+},
+{
+"titulo": "Semáforo rotonda Lovaina",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389942&claveAsuntoGestorCom=826979&claveAreaCom=",
+"fecha": "2026-11-28T19:12:59.056225",
+"animo": "normal",
+"extracto": "Desde hace varios días, el semáforo de la rotonda de la calle Lovaina, que regula la entrada al aparcamiento de la catedral no está sincronizado. Hoy...",
+"respuesta_ayto": false,
+"tema": "Circulación - Tráfico",
+"area": "Movilidad y transporte",
+"autor": "A.G.R.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "A.G.R.",
+"fecha": "2026-11-28T19:12:59.056225"
+}
+]
+},
+{
+"titulo": "Carriles rotonda Arkaiate",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389944&claveAsuntoGestorCom=826981&claveAreaCom=",
+"fecha": "2026-11-28T21:12:59.056225",
+"animo": "normal",
+"extracto": "Hola. Hace unos días han terminado unas obras en la rotonda de Arkaiate y han vuelto a dejar 2 carriles pasando el colegio, lo que está...",
+"respuesta_ayto": false,
+"tema": "Seguridad vial",
+"area": "Movilidad y transporte",
+"autor": "M.M.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.M.",
+"fecha": "2026-11-28T21:12:59.056225"
+}
+]
+},
+{
+"titulo": "Alumbrado Lubiana-Toni Morrison",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389943&claveAsuntoGestorCom=826980&claveAreaCom=",
+"fecha": "2026-11-28T21:12:59.056225",
+"animo": "triste",
+"extracto": "Buenas noches. En la zona indicada, hacia el MacDonalds no hay luz. Varias farolas apagadas y zonas en las que no se ha instalado...",
+"respuesta_ayto": false,
+"tema": "Alumbrado público",
+"area": "Espacio público",
+"autor": "M.M.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.M.",
+"fecha": "2026-11-28T21:12:59.056225"
+}
+]
+},
+{
+"titulo": "Carteles Chiquita, 16",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389898&claveAsuntoGestorCom=826935&claveAreaCom=",
+"fecha": "2026-11-28T21:12:59.056225",
+"animo": "muy_triste",
+"extracto": "Que!!! Los sábados y domingos no se retiran carteles en las fachadas?? No lo entiendo",
+"respuesta_ayto": false,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "A.P.G.",
+"ultimo_ayto": false,
+"n_comentarios": 2,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "A.P.G.",
+"fecha": "2026-11-27T20:17:00"
+},
+{
+"autor": "A.P.G.",
+"fecha": "2026-11-28T21:12:59.056225"
+}
+]
+},
+{
+"titulo": "Bicis abandonadas",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389945&claveAsuntoGestorCom=826982&claveAreaCom=",
+"fecha": "2026-11-28T21:20:59.056225",
+"animo": "normal",
+"extracto": "Ramiro de maeztu 24",
+"respuesta_ayto": false,
+"tema": "Retirada de vehículos",
+"area": "Movilidad y transporte",
+"autor": "L.U.I.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "L.U.I.",
+"fecha": "2026-11-28T21:20:59.056225"
+}
+]
+},
+{
+"titulo": "Propuesta aparcamiento motocicletas en Alto de Armentia.",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389946&claveAsuntoGestorCom=826983&claveAreaCom=",
+"fecha": "2026-11-28T21:36:59.056225",
+"animo": "alegre",
+"extracto": "Saludos, me dirijo al Buzón Ciudadano para solicitar la creación y señalización de una zona reservada de estacionamiento para motocicletas en la...",
+"respuesta_ayto": false,
+"tema": "Coches y aparcamiento",
+"area": "Movilidad y transporte",
+"autor": "Gorka",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "Gorka",
+"fecha": "2026-11-28T21:36:59.056225"
 }
 ]
 }
