@@ -5505,7 +5505,7 @@
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389676&claveAsuntoGestorCom=826516&claveAreaCom=",
 "fecha": "2026-12-01T09:16:00",
 "animo": "alegre",
-"extracto": "Muchas gracias por hacernos llegar la incidencia, aunque para resolverla, es necesitamos más información, como saber si ha sido un hecho puntual",
+"extracto": "Muchas gracias por hacernos llegar la incidencia, aunque para resolverla, necesitamos más información, como saber si ha sido un hecho puntual",
 "respuesta_ayto": true,
 "tema": "Página web",
 "area": "Información y atención ciudadana",
@@ -7567,6 +7567,897 @@
 {
 "autor": "A.R.S.",
 "fecha": "2026-12-01T23:54:56.560284"
+}
+]
+},
+{
+"titulo": "Convivencia bicis y transporte urbano en general alava",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390197&claveAsuntoGestorCom=827388&claveAreaCom=",
+"fecha": "2026-12-02T00:14:03.294288",
+"animo": "normal",
+"extracto": "No voy a entrar en los detalles de cómo se han sucedido los hechos porque yo allí no estaba pero sí vengo a sacarte de tu ERROR, y es que S&Iacute;, TODO EL...",
+"respuesta_ayto": false,
+"tema": "TUVISA. Autobuses urbanos",
+"area": "Movilidad y transporte",
+"autor": "A.R.S.",
+"ultimo_ayto": false,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "Ciudadano",
+"fecha": "2026-12-01T21:43:00"
+},
+{
+"autor": "A.R.S.",
+"fecha": "2026-12-02T00:14:03.294288"
+}
+]
+},
+{
+"titulo": "VG Garbi aplicación",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389105&claveAsuntoGestorCom=825707&claveAreaCom=",
+"fecha": "2026-12-02T06:14:03.294288",
+"animo": "triste",
+"extracto": "En mi opinión, como las anteriores el servicio ha empeorado de cara al ciudadano, más largo, más complejo, te hace perder mucho tiempo y falla mucho....",
+"respuesta_ayto": true,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "Txp",
+"ultimo_ayto": false,
+"n_comentarios": 6,
+"n_participantes": 6,
+"canal": "movil",
+"reactivado": true,
+"vecinos": [
+{
+"autor": "J.P.",
+"fecha": "2026-12-01T15:24:00"
+},
+{
+"autor": "Txp",
+"fecha": "2026-12-02T06:14:03.294288"
+}
+]
+},
+{
+"titulo": "AV. ZADORRA Y C/ ALIBARRA EN ESTADO LAMENTABLE",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390189&claveAsuntoGestorCom=827380&claveAreaCom=",
+"fecha": "2026-12-02T07:14:03.294288",
+"animo": "alegre",
+"extracto": "Gracias por su colaboración al hacernos llegar el aviso a través del Buzón ciudadano. Para resolver la incidencia que nos indica, personal",
+"respuesta_ayto": true,
+"tema": "Desperfectos en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "V.F.A.",
+"fecha": "2026-12-01T18:31:00"
+}
+]
+},
+{
+"titulo": "Contenedor no se puede abrir",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390181&claveAsuntoGestorCom=827372&claveAreaCom=",
+"fecha": "2026-12-02T07:14:03.294288",
+"animo": "alegre",
+"extracto": "Pasamos el aviso a la empresa responsable de la",
+"respuesta_ayto": true,
+"tema": "Reciclaje de residuos",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "Yo",
+"fecha": "2026-12-01T16:21:00"
+}
+]
+},
+{
+"titulo": "Bicicletas y patines portal de legutiano",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=388923&claveAsuntoGestorCom=825448&claveAreaCom=",
+"fecha": "2026-12-02T08:14:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su opinión en el Buzón ciudadano. Su comentario será tenido en cuenta para mejorar los servicios que el Ayuntamiento",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "Carril bici beato sin terminar",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=388276&claveAsuntoGestorCom=824517&claveAreaCom=",
+"fecha": "2026-12-02T08:14:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su opinión en el Buzón ciudadano. Indicarle que el espacio se encuentra abierto una vez terminados los trabajos",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 4,
+"n_participantes": 4,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "obra del Escorial",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389368&claveAsuntoGestorCom=826073&claveAreaCom=",
+"fecha": "2026-12-02T08:14:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su opinión en el Buzón ciudadano. El remate corresponde a una reposición de asfalto fundido. Estos trabajos se",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "ATASCO POR OBRAS",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389769&claveAsuntoGestorCom=826724&claveAreaCom=",
+"fecha": "2026-12-02T08:14:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su opinión en el Buzón ciudadano. Indicarle que las obras a las que hace referencia corresponde con los trabajos",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "E.L.C.",
+"fecha": "2026-11-26T12:00:31"
+}
+]
+},
+{
+"titulo": "Miguel Hernandez eta Pedro Salinas HAUR PARKEA",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390199&claveAsuntoGestorCom=827390&claveAreaCom=",
+"fecha": "2026-12-02T08:14:03.294288",
+"animo": "alegre",
+"extracto": "Udalak kontuan hartzen ditu Herritarren Postontziaren bidez azaldutako iritzi guztiak. Ikuspuntu ezberdinek Gasteizko herritarrei ematen",
+"respuesta_ayto": true,
+"tema": "Mobiliario urbano",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 3,
+"n_participantes": 3,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.O.M.",
+"fecha": "2026-12-02T07:14:03.294288"
+},
+{
+"autor": "M.A.G.",
+"fecha": "2026-12-02T07:14:03.294288"
+}
+]
+},
+{
+"titulo": "Vicente Aleixandre",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390159&claveAsuntoGestorCom=827295&claveAreaCom=",
+"fecha": "2026-12-02T08:14:03.294288",
+"animo": "alegre",
+"extracto": "El alumbrado público de Vicente Aleixandre dispone de alumbrado público con tecnología led",
+"respuesta_ayto": true,
+"tema": "Alumbrado público",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "LCNSC",
+"fecha": "2026-12-01T12:58:00"
+}
+]
+},
+{
+"titulo": "Farola fundida en Badaia 33",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389904&claveAsuntoGestorCom=826941&claveAreaCom=",
+"fecha": "2026-12-02T08:14:03.294288",
+"animo": "alegre",
+"extracto": "Buenos días. Personal de los Servicios Eléctricos ha reparado dos farolas apagadas en la calle Badaia. Muchas",
+"respuesta_ayto": true,
+"tema": "Alumbrado público",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "J.A.I.",
+"fecha": "2026-11-27T21:58:31"
+}
+]
+},
+{
+"titulo": "Farolas fundidas en zona de Universidades",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389971&claveAsuntoGestorCom=827008&claveAreaCom=",
+"fecha": "2026-12-02T08:14:03.294288",
+"animo": "alegre",
+"extracto": "Buenos días. Personal de los Servicios Eléctricos ha revisado y reparado esta semana las farolas apagadas en el Paseo de la Universidad.",
+"respuesta_ayto": true,
+"tema": "Alumbrado público",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "J.M.G.",
+"fecha": "2026-11-29T19:14:19"
+}
+]
+},
+{
+"titulo": "Gai",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?accion=verComentarios&claveAsuntoCom=390199&claveAsuntoGestorCom=827390&claveAreaCom=17",
+"fecha": "2026-12-02T08:14:03.294288",
+"animo": "normal",
+"extracto": "hau...",
+"respuesta_ayto": true,
+"tema": "Accesibilidad",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 3,
+"n_participantes": 3,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.O.M.",
+"fecha": "2026-12-02T07:14:03.294288"
+},
+{
+"autor": "M.A.G.",
+"fecha": "2026-12-02T07:14:03.294288"
+}
+]
+},
+{
+"titulo": "Control velocidad calle Florida",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389681&claveAsuntoGestorCom=826526&claveAreaCom=",
+"fecha": "2026-12-02T09:14:03.294288",
+"animo": "normal",
+"extracto": "Claro que tendría que tener límite de velocidad, porque realmente ese tramo es de plataforma única, por lo tanto el límite debería ser a 20 km hora,...",
+"respuesta_ayto": false,
+"tema": "Circulación - Tráfico",
+"area": "Movilidad y transporte",
+"autor": "GZP",
+"ultimo_ayto": false,
+"n_comentarios": 3,
+"n_participantes": 3,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.A.B.",
+"fecha": "2026-11-25T11:57:04"
+},
+{
+"autor": "R.D.C.",
+"fecha": "2026-11-26T12:33:43"
+},
+{
+"autor": "GZP",
+"fecha": "2026-12-02T09:14:03.294288"
+}
+]
+},
+{
+"titulo": "Migel Hernandez eta Pedro Salinas artean dagoen 241. jolas eremu BERRIAN jolas egokitu eta inklusiboen gabeziaren salaketa",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390216&claveAsuntoGestorCom=827416&claveAreaCom=",
+"fecha": "2026-12-02T09:14:03.294288",
+"animo": "alegre",
+"extracto": "Udalak kontuan hartzen ditu Herritarren Postontziaren bidez azaldutako iritzi guztiak. Ikuspuntu ezberdinek Gasteizko herritarrei ematen",
+"respuesta_ayto": true,
+"tema": "Mobiliario urbano",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.M.A.",
+"fecha": "2026-12-02T09:14:03.294288"
+}
+]
+},
+{
+"titulo": "Gai",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?accion=verComentarios&claveAsuntoCom=390216&claveAsuntoGestorCom=827416&claveAreaCom=17",
+"fecha": "2026-12-02T09:14:03.294288",
+"animo": "normal",
+"extracto": "hau...",
+"respuesta_ayto": true,
+"tema": "Planeamiento de la ciudad",
+"area": "Urbanismo - Vivienda",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.M.A.",
+"fecha": "2026-12-02T09:14:03.294288"
+}
+]
+},
+{
+"titulo": "Pago multa",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390215&claveAsuntoGestorCom=827415&claveAreaCom=",
+"fecha": "2026-12-02T10:14:03.294288",
+"animo": "alegre",
+"extracto": "Pueden informarle sobre la sanción en cualquier Oficina de Atención Ciudadana, inormarle sobre la sanción , facilitarle el documento de pago",
+"respuesta_ayto": true,
+"tema": "Sanciones / multas",
+"area": "Hacienda",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "L.P.C.",
+"fecha": "2026-12-02T09:14:03.294288"
+}
+]
+},
+{
+"titulo": "mejorar cruce de peatones de C/Nieves Cano acceso a colegio Corazonistas",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390225&claveAsuntoGestorCom=827434&claveAreaCom=",
+"fecha": "2026-12-02T11:14:03.294288",
+"animo": "normal",
+"extracto": "Muy cierto, un paso de cebra como ese debería tener más visibilidad, especialemnte en días nublados y de lluvia. Una iluminación adecuada ayudaría a...",
+"respuesta_ayto": false,
+"tema": "Circulación - Tráfico",
+"area": "Movilidad y transporte",
+"autor": "j.s.m.",
+"ultimo_ayto": false,
+"n_comentarios": 3,
+"n_participantes": 3,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "R.H.V.",
+"fecha": "2026-12-02T11:14:03.294288"
+},
+{
+"autor": "I.M.G.",
+"fecha": "2026-12-02T11:14:03.294288"
+},
+{
+"autor": "j.s.m.",
+"fecha": "2026-12-02T11:14:03.294288"
+}
+]
+},
+{
+"titulo": "OBRAS PORTAL DE LEGUTIANO",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390168&claveAsuntoGestorCom=827315&claveAreaCom=",
+"fecha": "2026-12-02T11:14:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su opinión en el Buzón ciudadano. Lamentamos sinceramente los inconvenientes que te están ocasionando las obras.",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "P.",
+"fecha": "2026-12-01T13:34:00"
+}
+]
+},
+{
+"titulo": "Aparcabicis roto plaza zaldiaran",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390230&claveAsuntoGestorCom=827444&claveAreaCom=",
+"fecha": "2026-12-02T11:14:03.294288",
+"animo": "alegre",
+"extracto": "Personal encargado de mantener el mobiliario urbano se trasladará hasta el lugar que señala en su comentario, para hacer las",
+"respuesta_ayto": true,
+"tema": "Mobiliario urbano",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.A.B.",
+"fecha": "2026-12-02T11:14:03.294288"
+}
+]
+},
+{
+"titulo": "Aparcamiento destrozado en plaza de zaramaga",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=386670&claveAsuntoGestorCom=822047&claveAreaCom=",
+"fecha": "2026-12-02T12:14:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su sugerencia en el Buzón ciudadano. Trasladamos su aviso al Departamento de Espacio Público para que revise la",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "Aparcabicis en Beato Tomas de Zumarrag",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=386689&claveAsuntoGestorCom=822084&claveAreaCom=",
+"fecha": "2026-12-02T12:14:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su sugerencia en el Buzón ciudadano. Durante la ejecución del nuevo bidegorri (proyecto impulsado para mejorar",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 3,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "Parque nuevo Zaramaga",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387000&claveAsuntoGestorCom=822464&claveAreaCom=",
+"fecha": "2026-12-02T12:14:03.294288",
+"animo": "alegre",
+"extracto": "Agracedemos su comentario. Lamentamos profundamente la situación que describe y entendemos su malestar. Agradecemos mucho su aviso, ya que",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 3,
+"n_participantes": 3,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "Falta de papeleras",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387046&claveAsuntoGestorCom=822556&claveAreaCom=",
+"fecha": "2026-12-02T12:14:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su sugerencia en el Buzón ciudadano. Indicarle que en fechas breves se van a colocar",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 3,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "SIN PAPELERAS!!!",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387047&claveAsuntoGestorCom=822557&claveAreaCom=",
+"fecha": "2026-12-02T12:14:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su opinión en el Buzón ciudadano. Indicarle que en fechas breves se van a colocar",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 3,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "Papeleras",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387196&claveAsuntoGestorCom=822773&claveAreaCom=",
+"fecha": "2026-12-02T12:14:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su sugerencia en el Buzón ciudadano. Indicarle que en fechas breves se va a instalar las",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 3,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "Parque Zaramaga",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387710&claveAsuntoGestorCom=823536&claveAreaCom=",
+"fecha": "2026-12-02T12:14:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su sugerencia en el Buzón ciudadano. Entendemos perfectamente su malestar y preocupación al ver el estado actual de",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "Tai chi en silla",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390244&claveAsuntoGestorCom=827502&claveAreaCom=",
+"fecha": "2026-12-02T12:14:03.294288",
+"animo": "normal",
+"extracto": "Recomiendan esta actividad en muchos podcast, no sé si el Ayto. la tiene o pudiera dar algún tutorial para practicar en casa.",
+"respuesta_ayto": false,
+"tema": "Actividad deportiva",
+"area": "Deportes",
+"autor": "J.k.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "J.k.",
+"fecha": "2026-12-02T12:14:03.294288"
+}
+]
+},
+{
+"titulo": "Barras peso G pump C.C. Salburua",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390246&claveAsuntoGestorCom=827504&claveAreaCom=",
+"fecha": "2026-12-02T12:14:03.294288",
+"animo": "normal",
+"extracto": "Buenas, me gustaría solicitar barras de peso donde se puedan modificar los pesos con diferentes discos. Con las barras que hay ahora mismo, en el...",
+"respuesta_ayto": false,
+"tema": "Instalaciones deportivas",
+"area": "Deportes",
+"autor": "S.A.M.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "S.A.M.",
+"fecha": "2026-12-02T12:14:03.294288"
+}
+]
+},
+{
+"titulo": "Descontento con el mantenimiento de los Rocódromos",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390235&claveAsuntoGestorCom=827491&claveAreaCom=",
+"fecha": "2026-12-02T12:14:03.294288",
+"animo": "triste",
+"extracto": "Me gustaría trasladar a las personas responsables del Servicio de Deporte que la nueva contrata del servicio y mantenimiento de los Rocódromos...",
+"respuesta_ayto": false,
+"tema": "Instalaciones deportivas",
+"area": "Deportes",
+"autor": "V.C.S.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "V.C.S.",
+"fecha": "2026-12-02T12:14:03.294288"
+}
+]
+},
+{
+"titulo": "Examen de Euskera",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384553&claveAsuntoGestorCom=819147&claveAreaCom=",
+"fecha": "2026-12-02T12:24:03.294288",
+"animo": "alegre",
+"extracto": "No hay nadie convocado ni al C1 ni al C2. Entendemos estas personas no superaron la prueba",
+"respuesta_ayto": true,
+"tema": "Empleo municipal",
+"area": "Formación y empleo",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 9,
+"n_participantes": 5,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "R",
+"fecha": "2026-11-26T17:51:02"
+},
+{
+"autor": "Amaia",
+"fecha": "2026-11-27T08:00:56"
+},
+{
+"autor": "Amaia",
+"fecha": "2026-11-30T15:02:07"
+}
+]
+},
+{
+"titulo": "Bicicarril Reyes de Navarra",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=386346&claveAsuntoGestorCom=821603&claveAreaCom=",
+"fecha": "2026-12-02T12:25:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su sugerencia en el Buzón ciudadano. Lamentamos profundamente la caída que ha sufrido y esperamos que se encuentre",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "22-24ko LEP. Lan Eskaintza Publikoa / OPE22-24. Oferta Pública de Empleo.",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=322720&claveAsuntoGestorCom=728110&claveAreaCom=",
+"fecha": "2026-12-02T12:28:03.294288",
+"animo": "alegre",
+"extracto": "Las publicaciones de resultados provisionales de la fase de méritos esta condicionada a la resolución definitiva de las pruebas de acreditación",
+"respuesta_ayto": true,
+"tema": "Empleo municipal",
+"area": "Formación y empleo",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 487,
+"n_participantes": 234,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.G.J.",
+"fecha": "2026-11-26T11:35:10"
+},
+{
+"autor": "CCC",
+"fecha": "2026-11-30T13:05:53"
+},
+{
+"autor": "V.",
+"fecha": "2026-12-01T10:11:00"
+}
+]
+},
+{
+"titulo": "calle errekatxiki 35",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384694&claveAsuntoGestorCom=819350&claveAreaCom=",
+"fecha": "2026-12-02T12:34:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su sugerencia en el Buzón ciudadano. Indicarle que se ha procedido al cambio del bordillo que estaba",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 4,
+"n_participantes": 3,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "Estrechamiento del cruce de Beato con Pintor Verafajardo",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384563&claveAsuntoGestorCom=819161&claveAreaCom=",
+"fecha": "2026-12-02T12:36:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su sugerencia en el Buzón ciudadano. Indicarle que en referencia a la incidencia se ha realizado una prueba con",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 3,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "Hobetuz Errekatxiki",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384611&claveAsuntoGestorCom=819256&claveAreaCom=",
+"fecha": "2026-12-02T12:37:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su sugerencia en el Buzón ciudadano. Indicarle que se ha cambiado el bordillo",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "Remodelación de jardines calle Errekatxiqui",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384137&claveAsuntoGestorCom=818563&claveAreaCom=",
+"fecha": "2026-12-02T12:43:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su sugerencia en el Buzón ciudadano. Indicarle que se ha cambiado el bordillo",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "Peligro por piedras situadas sobre un toldo en zona de juegos infantiles",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384081&claveAsuntoGestorCom=818491&claveAreaCom=",
+"fecha": "2026-12-02T12:44:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su sugerencia en el Buzón ciudadano. Indicarle que personal municipal revisará la zona y procederá a la retirada de",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "Imposible salir de mi propio garaje",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=386428&claveAsuntoGestorCom=821736&claveAreaCom=",
+"fecha": "2026-12-02T12:50:03.294288",
+"animo": "muy_triste",
+"extracto": "Aparcamientos en BATERIA",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "a",
+"ultimo_ayto": false,
+"n_comentarios": 4,
+"n_participantes": 3,
+"canal": "movil",
+"reactivado": true,
+"vecinos": [
+{
+"autor": "a",
+"fecha": "2026-12-02T12:44:03.294288"
+},
+{
+"autor": "a",
+"fecha": "2026-12-02T12:45:03.294288"
+}
+]
+},
+{
+"titulo": "Problema de seguridad vial en la calle Puerto de Barazar tras las obras realizadas",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=386839&claveAsuntoGestorCom=822265&claveAreaCom=",
+"fecha": "2026-12-02T12:52:03.294288",
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su sugerencia en el Buzón ciudadano. Indicarle que es un tramo de circulación prohibida excepto emergencias,",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": []
+},
+{
+"titulo": "Trabajadores a turnos. Escuela de música y danza Luis Aramburu",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390263&claveAsuntoGestorCom=827535&claveAreaCom=",
+"fecha": "2026-12-02T13:03:03.294288",
+"animo": "normal",
+"extracto": "Hasta donde sé la escuela no permite alternar horarios de mañana y tarde. Considero que ofrecerlo podría ser interesante para aquellos que trabajamos...",
+"respuesta_ayto": false,
+"tema": "Otros educación",
+"area": "Educación",
+"autor": "X",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "X",
+"fecha": "2026-12-02T13:03:03.294288"
+}
+]
+},
+{
+"titulo": "Isla reciclaje Joaquin Collar 2",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=385370&claveAsuntoGestorCom=820308&claveAreaCom=",
+"fecha": "2026-12-02T13:05:03.294288",
+"animo": "muy_triste",
+"extracto": "Agradeciendo que hayan analizado la situación de los contenedores, no puedo obviar la ubicación que para estos se ha escogido. Siendo una zona con...",
+"respuesta_ayto": true,
+"tema": "Reciclaje de residuos",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "o.s.b",
+"ultimo_ayto": false,
+"n_comentarios": 3,
+"n_participantes": 3,
+"canal": "web",
+"reactivado": true,
+"vecinos": [
+{
+"autor": "o.s.b",
+"fecha": "2026-12-02T13:00:03.294288"
 }
 ]
 }
