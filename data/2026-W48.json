@@ -14088,12 +14088,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "G.P.",
-"fecha": "2026-11-24T14:59:46"
-}
-]
+"vecinos": []
 },
 {
 "titulo": "Iliadako zubi-tuneleko trafiko-arriskuen aurrean neurriak hartzea",
@@ -17821,12 +17816,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Ciudadano",
-"fecha": "2026-11-24T23:05:42"
-}
-]
+"vecinos": []
 },
 {
 "titulo": "Farola fundida",
@@ -17865,12 +17855,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "anónimo",
-"fecha": "2026-11-24T09:44:45"
-}
-]
+"vecinos": []
 },
 {
 "titulo": "Repongan la farola desaparecida en la calle Lehendakari Aguirre",
@@ -18198,12 +18183,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "S.P.A.",
-"fecha": "2026-11-24T17:08:44"
-}
-]
+"vecinos": []
 },
 {
 "titulo": "Vergüenza linea 9 7:15 de la mañana",
@@ -19729,16 +19709,7 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.G.F.",
-"fecha": "2026-11-24T09:45:06"
-},
-{
-"autor": "Suciedad",
-"fecha": "2026-11-24T09:45:06"
-}
-]
+"vecinos": []
 },
 {
 "titulo": "Aviso a Policia Local - The Factory",
@@ -24014,10 +23985,6 @@
 "vecinos": [
 {
 "autor": "J.M.G.",
-"fecha": "2026-11-24T00:03:17"
-},
-{
-"autor": "J.M.G.",
 "fecha": "2026-11-26T20:50:47"
 }
 ]
@@ -24526,10 +24493,6 @@
 "canal": "web",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "S.b.",
-"fecha": "2026-11-24T08:05:51"
-},
 {
 "autor": "N.Z.M.",
 "fecha": "2026-11-27T09:11:17"
@@ -25539,14 +25502,6 @@
 "canal": "movil",
 "reactivado": true,
 "vecinos": [
-{
-"autor": "anónimo",
-"fecha": "2026-11-24T18:56:40"
-},
-{
-"autor": "MVL",
-"fecha": "2026-11-24T22:06:20"
-},
 {
 "autor": "hartos",
 "fecha": "2026-11-25T14:15:59"
@@ -26577,10 +26532,6 @@
 "canal": "web",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "Vecino",
-"fecha": "2026-11-24T17:45:52"
-},
 {
 "autor": "Vecino",
 "fecha": "2026-11-26T15:46:02"
@@ -27869,10 +27820,6 @@
 "canal": "movil",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "Con miedo a ser atropellado",
-"fecha": "2026-11-24T08:14:14"
-},
 {
 "autor": "Con miedo a ser atropellado",
 "fecha": "2026-11-25T08:15:50"
