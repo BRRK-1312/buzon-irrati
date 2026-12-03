@@ -3773,6 +3773,7 @@
 "titulo": "Aparcabicis roto",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389348&claveAsuntoGestorCom=826050&claveAreaCom=",
 "fecha": "2026-11-26T00:51:28",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Sigue sin arreglarse",
 "respuesta_ayto": true,
@@ -3789,13 +3790,13 @@
 "autor": "J.D.",
 "fecha": "2026-11-26T00:51:28"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Farolas calle La Ribera",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389739&claveAsuntoGestorCom=826590&claveAreaCom=",
 "fecha": "2026-11-26T08:08:04",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Hay dos farolas en la calle La Ribera, a la altura de los portales 1 A y 1 B que están fundidas. Además falta una farola que retiraron por un golpe y...",
 "respuesta_ayto": false,
@@ -3812,13 +3813,13 @@
 "autor": "Vecino",
 "fecha": "2026-11-26T08:08:04"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "APAGON",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389718&claveAsuntoGestorCom=826569&claveAreaCom=",
 "fecha": "2026-11-26T08:19:45",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos su interés y colaboración en este Buzón ciudadano, es de gran utilidad para la mejora de la gestión de asuntos relacionados con la",
 "respuesta_ayto": true,
@@ -3830,13 +3831,13 @@
 "n_participantes": 4,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "terrazas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389740&claveAsuntoGestorCom=826591&claveAreaCom=",
 "fecha": "2026-11-26T08:20:07",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "el rincón de amal en la calle el salvador 4 y el bar Vitoria en la misma calle pero número 6, instala incorrectamente las terrazas como se ve en la...",
 "respuesta_ayto": false,
@@ -3853,13 +3854,13 @@
 "autor": "mikel",
 "fecha": "2026-11-26T08:20:07"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Memoriaguneak",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389332&claveAsuntoGestorCom=826034&claveAreaCom=",
 "fecha": "2026-11-26T08:22:09",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Muchas gracias por su aportación y por su interés en la recuperación y difusión de la memoria histórica de nuestra ciudad. En relación con",
 "respuesta_ayto": true,
@@ -3871,13 +3872,13 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Basura tirada en calle coronacion 26",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389564&claveAsuntoGestorCom=826335&claveAreaCom=",
 "fecha": "2026-11-26T08:22:11",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Gracias por su colaboración. Desde Policía Local informamos que, se realizan campañas para la observancia de la Ordenanza de Limpieza, campañas",
 "respuesta_ayto": true,
@@ -3889,13 +3890,13 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Aviso a Policia Local - The Factory",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389198&claveAsuntoGestorCom=825850&claveAreaCom=",
 "fecha": "2026-11-26T08:28:29",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Gracias por su colaboración. Desde Policía Local informamos que, tanto de oficio, como a instancia de parte, se vigila el cumplimiento de la",
 "respuesta_ayto": true,
@@ -3907,13 +3908,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Limpieza zona San Martín colindante al Ayuntamiento",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389712&claveAsuntoGestorCom=826563&claveAreaCom=",
 "fecha": "2026-11-26T08:39:29",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Tenemos varios equipos especiales para la retirada de hojas, planificamos este servicio valorando las ubicaciones mas urgentes. Los recursos",
 "respuesta_ayto": true,
@@ -3925,13 +3926,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "me sorprende",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389717&claveAsuntoGestorCom=826568&claveAreaCom=",
 "fecha": "2026-11-26T08:57:13",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "El servicio de gestión de residuos, tiene establecido distintas rutas de recogida de residuos, siempre separadas por fracciones. Cada",
 "respuesta_ayto": true,
@@ -3943,13 +3944,13 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Mendizorrotza temperatura ambiente",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389747&claveAsuntoGestorCom=826607&claveAreaCom=",
 "fecha": "2026-11-26T09:28:01",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Egunon Hoy es el segunda vez que sufrimos temperaturas de 25 en la piscina cubierta de Mendi. Y digo sufrimos porque es inaguantable...",
 "respuesta_ayto": false,
@@ -3966,13 +3967,13 @@
 "autor": "J.G.H.",
 "fecha": "2026-11-26T09:28:01"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "ayuda paseo Ilíada rotonda",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389749&claveAsuntoGestorCom=826611&claveAreaCom=",
 "fecha": "2026-11-26T09:33:21",
+"fecha_aprox": false,
 "animo": "triste",
 "extracto": "desde que se realizó la obra y movieron todas los plásticos blancos y rojos y los subieron al carril bici, el estrechamiento de carril que se realizo...",
 "respuesta_ayto": false,
@@ -3989,13 +3990,13 @@
 "autor": "nelson",
 "fecha": "2026-11-26T09:33:21"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Árboles en la Ciudad",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389741&claveAsuntoGestorCom=826592&claveAreaCom=",
 "fecha": "2026-11-26T09:49:41",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Tomamos nota de su sugerencia sobre este tema. Las aportaciones ciudadanas siempre son bienvenidas, ya que nos ayudan en la toma de decisiones y",
 "respuesta_ayto": true,
@@ -4012,13 +4013,13 @@
 "autor": "A.H.G.",
 "fecha": "2026-11-26T08:20:30"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "agua de la piscina lúdica de Ibaiondo a primeras horas fría",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389752&claveAsuntoGestorCom=826615&claveAreaCom=",
 "fecha": "2026-11-26T09:52:46",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "hablo en representación de las personas que suelen acudir a las piscinas de Ibaiondo concretamente a la lúdica, de ocho a nueve y media.. se queja de...",
 "respuesta_ayto": false,
@@ -4035,13 +4036,13 @@
 "autor": "j.A.M.S",
 "fecha": "2026-11-26T09:52:46"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Parkeetan txakurrak lotuta eramateko araudia betearaztea",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389670&claveAsuntoGestorCom=826504&claveAreaCom=",
 "fecha": "2026-11-26T10:10:26",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Vitoria-Gasteizko Udalak kontrolak sistematikoki egiten ditu hiriko eremu publiko osoan, animaliak edukitzeari eta babesteari buruzko",
 "respuesta_ayto": true,
@@ -4053,13 +4054,13 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "obras Gamarra",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389651&claveAsuntoGestorCom=826460&claveAreaCom=",
 "fecha": "2026-11-26T10:10:58",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos que haya incluido su opinión en el Buzón ciudadano. Su comentario será tenido en cuenta para mejorar los servicios que el Ayuntamiento",
 "respuesta_ayto": true,
@@ -4071,13 +4072,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Calle Florida zona centro circulación sin señales de límite de velocidad",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389700&claveAsuntoGestorCom=826547&claveAreaCom=",
 "fecha": "2026-11-26T10:12:20",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Es un agravio comparativo en zonas periféricas de 2 carriles, radares y señales de tráfico de limite de velocidad 30 y en la calle Dato \"barra libre\"...",
 "respuesta_ayto": false,
@@ -4094,13 +4095,13 @@
 "autor": "Vecina",
 "fecha": "2026-11-26T10:12:20"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Obras en parcela Arkaiate",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=356965&claveAsuntoGestorCom=780547&claveAreaCom=",
 "fecha": "2026-11-26T11:23:07",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Las parcelas de la manzana situada entre el Paseo de la Iliada, Avenida Capital de Euskadi, Jorge Fernandez Ibarra kalea y Concepción Arenal",
 "respuesta_ayto": true,
@@ -4112,13 +4113,13 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Fuente pierde agua",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389759&claveAsuntoGestorCom=826626&claveAreaCom=",
 "fecha": "2026-11-26T11:33:31",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos su colaboración, y le informamos que personal encargado del mantenimiento del mobiliario urbano acudirá al lugar indicado para",
 "respuesta_ayto": true,
@@ -4135,13 +4136,13 @@
 "autor": "Vecino",
 "fecha": "2026-11-26T10:21:26"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Falta de respuesta en el Buzón Ciudadano",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389764&claveAsuntoGestorCom=826692&claveAreaCom=",
 "fecha": "2026-11-26T11:34:23",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Llevo esperando yo 27 días...",
 "respuesta_ayto": false,
@@ -4162,8 +4163,7 @@
 "autor": "Anonimo",
 "fecha": "2026-11-26T11:34:23"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "ATASCO POR OBRAS",
@@ -4192,6 +4192,7 @@
 "titulo": "AUTOBUS ESPECIAL BUESA ARENA",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389758&claveAsuntoGestorCom=826625&claveAreaCom=",
 "fecha": "2026-11-26T12:10:32",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos que haya incluido su sugerencia en el Buzón ciudadano. Su comentario será tenido en cuenta para mejorar los servicios que TUVISA y",
 "respuesta_ayto": true,
@@ -4208,13 +4209,13 @@
 "autor": "R.M.O.",
 "fecha": "2026-11-26T10:18:32"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Cierre de puertas cuando una persona está subiendo al bus",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389725&claveAsuntoGestorCom=826576&claveAreaCom=",
 "fecha": "2026-11-26T12:13:21",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos que nos haya trasladado su comentario y lamentamos los inconvenientes que esta situación haya podido ocasionarle. Con",
 "respuesta_ayto": true,
@@ -4226,13 +4227,13 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Reclamación formal por conducción brusca y riesgo para la seguridad de los pasajeros. Línea 10",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389677&claveAsuntoGestorCom=826517&claveAreaCom=",
 "fecha": "2026-11-26T12:19:18",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos que nos haya trasladado su comentario y lamentamos los inconvenientes que esta situación haya podido ocasionarle. Es",
 "respuesta_ayto": true,
@@ -4244,13 +4245,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Solicitud Refuerzo autobuses linea 6 horario escolar",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389675&claveAsuntoGestorCom=826515&claveAreaCom=",
 "fecha": "2026-11-26T12:21:17",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos que haya incluido su sugerencia en el Buzón ciudadano. Su comentario será tenido en cuenta para mejorar los servicios que TUVISA y",
 "respuesta_ayto": true,
@@ -4262,13 +4263,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "AUTOBUS CONCIERTO BUESA",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389462&claveAsuntoGestorCom=826198&claveAreaCom=",
 "fecha": "2026-11-26T12:29:54",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos que haya incluido su opinión en el Buzón ciudadano. Su comentario será tenido en cuenta para mejorar los servicios que TUYVISA y",
 "respuesta_ayto": true,
@@ -4280,8 +4281,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Control velocidad calle Florida",
@@ -4314,6 +4314,7 @@
 "titulo": "NEFASTO SERVICIO DE AUTOBUSES",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389362&claveAsuntoGestorCom=826067&claveAreaCom=",
 "fecha": "2026-11-26T12:43:33",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos que nos haya trasladado su comentario y lamentamos los inconvenientes que esta situación haya podido ocasionarle. Con los",
 "respuesta_ayto": true,
@@ -4325,13 +4326,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Panel publicitario que dificulta la visibilidad del tráfico",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389775&claveAsuntoGestorCom=826745&claveAreaCom=",
 "fecha": "2026-11-26T12:45:27",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Tomamos nota de su sugerencia sobre este tema. Las aportaciones ciudadanas siempre son bienvenidas, ya que nos ayudan en la toma de decisiones y",
 "respuesta_ayto": true,
@@ -4352,13 +4353,13 @@
 "autor": "Te aguantas",
 "fecha": "2026-11-26T12:45:27"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Rotonda Txagorritxu :Pavimento de la calzada con desperfectos",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389781&claveAsuntoGestorCom=826762&claveAreaCom=",
 "fecha": "2026-11-26T13:34:13",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos su colaboración, y le informamos que personal encargado de la reparación de desperfectos en la vía pública acudirá al lugar indicado",
 "respuesta_ayto": true,
@@ -4375,13 +4376,13 @@
 "autor": "R.M.M.",
 "fecha": "2026-11-26T13:34:13"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Suciedad",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389773&claveAsuntoGestorCom=826737&claveAreaCom=",
 "fecha": "2026-11-26T13:48:30",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Pasamos aviso para que planifiquen la recogida de",
 "respuesta_ayto": true,
@@ -4398,13 +4399,13 @@
 "autor": "J.D.",
 "fecha": "2026-11-26T12:31:56"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Suciedad",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389772&claveAsuntoGestorCom=826736&claveAreaCom=",
 "fecha": "2026-11-26T13:49:54",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "pasamos",
 "respuesta_ayto": true,
@@ -4421,8 +4422,7 @@
 "autor": "J.D.",
 "fecha": "2026-11-26T12:30:36"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Barra dominadas Hegoalde",
@@ -4474,6 +4474,7 @@
 "titulo": "Página web: Objetos perdidos",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=91619&claveAsuntoGestorCom=307867&claveAreaCom=",
 "fecha": "2026-11-26T17:27:44",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Hola, he perdido las llaves de mi coche ( una llave y un mando) tienen un llavero de una alpargata verde y otro llavero de la torre Eiffel. Son...",
 "respuesta_ayto": true,
@@ -4490,13 +4491,13 @@
 "autor": "U.R.N.",
 "fecha": "2026-11-26T17:27:44"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Seguridad vial en Salburua",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=344449&claveAsuntoGestorCom=762165&claveAreaCom=",
 "fecha": "2026-11-26T19:09:29",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Me uno a esta sugerencia tan necesaria en los cruces de Boulevard de Salburua. Solicitamos se conmuten o enlacen los semáforos de estos dos cruces:...",
 "respuesta_ayto": false,
@@ -4513,13 +4514,13 @@
 "autor": "VZ",
 "fecha": "2026-11-26T19:09:29"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Colocación de semáforo con pulsador en avenida salburua 3 en el cual se ha producido un atropello de una niña de 3 años",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=388188&claveAsuntoGestorCom=824329&claveAreaCom=",
 "fecha": "2026-11-26T19:14:29",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Me uno a esta petición de semáforo en este punto del Boulevard de Salburua. No se puede esperar a que ocurra una desgracia para actuar, se necesita...",
 "respuesta_ayto": false,
@@ -4536,13 +4537,13 @@
 "autor": "VZ",
 "fecha": "2026-11-26T19:14:29"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "OLORES HORRIBLES EN LA LUDOTECA DEL C.C. HEGOALDE",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389805&claveAsuntoGestorCom=826801&claveAreaCom=",
 "fecha": "2026-11-26T20:20:14",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Queremos trasladar nuestra preocupación por los fuertes olores a aguas estancadas que llevamos semanas sufriendo en la ludoteca. Esta...",
 "respuesta_ayto": false,
@@ -4559,13 +4560,13 @@
 "autor": "J.C.G.",
 "fecha": "2026-11-26T20:20:14"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Arbolado calle Rafael Alberti",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=337681&claveAsuntoGestorCom=751146&claveAreaCom=",
 "fecha": "2026-11-26T21:36:27",
+"fecha_aprox": false,
 "animo": "triste",
 "extracto": "Buenas noches. Estos magnolios llevan plantados en la calle Rafael Alberti desde el año 2002, si no me equivoco, así que creo que su fase...",
 "respuesta_ayto": true,
@@ -4582,13 +4583,13 @@
 "autor": "B.B.C.",
 "fecha": "2026-11-26T21:36:27"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Baldosas rotas Plaza Porticada",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389357&claveAsuntoGestorCom=826059&claveAreaCom=",
 "fecha": "2026-11-26T22:17:40",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Buenos días ¿al final van a reparar todas las baldosas que han dejado partidas?",
 "respuesta_ayto": true,
@@ -4605,13 +4606,13 @@
 "autor": "Javi",
 "fecha": "2026-11-26T22:17:40"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Bicis abandonadas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389806&claveAsuntoGestorCom=826802&claveAreaCom=",
 "fecha": "2026-11-26T22:40:10",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Sancho el sabio 17",
 "respuesta_ayto": false,
@@ -4628,13 +4629,13 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-26T22:40:10"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Bicis abandonadas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389807&claveAsuntoGestorCom=826803&claveAreaCom=",
 "fecha": "2026-11-26T22:41:29",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Fueros 24 enfrente",
 "respuesta_ayto": false,
@@ -4651,13 +4652,13 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-26T22:41:29"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Bicis abandonadas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389808&claveAsuntoGestorCom=826804&claveAreaCom=",
 "fecha": "2026-11-26T22:43:04",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Dato 11 esquina general alava 7",
 "respuesta_ayto": false,
@@ -4674,13 +4675,13 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-26T22:43:04"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Bicis abandonadas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389809&claveAsuntoGestorCom=826805&claveAreaCom=",
 "fecha": "2026-11-26T22:44:18",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Plaza de la cosntitucion 8",
 "respuesta_ayto": false,
@@ -4697,13 +4698,13 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-26T22:44:18"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Bicis abandonadas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389810&claveAsuntoGestorCom=826806&claveAreaCom=",
 "fecha": "2026-11-26T22:47:32",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Ramon y cajal 5",
 "respuesta_ayto": false,
@@ -4720,13 +4721,13 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-26T22:47:32"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Bicis abandonadas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389811&claveAsuntoGestorCom=826807&claveAreaCom=",
 "fecha": "2026-11-26T22:48:54",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Fueros 17",
 "respuesta_ayto": false,
@@ -4743,13 +4744,13 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-26T22:48:54"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Bicis abandonadas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389812&claveAsuntoGestorCom=826808&claveAreaCom=",
 "fecha": "2026-11-26T22:52:25",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Plaza general loma esquina general alava",
 "respuesta_ayto": false,
@@ -4766,13 +4767,13 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-26T22:52:25"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Semáforo estropeado o mal regulado",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389813&claveAsuntoGestorCom=826809&claveAreaCom=",
 "fecha": "2026-11-26T23:19:30",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Desde",
 "respuesta_ayto": false,
@@ -4789,13 +4790,13 @@
 "autor": "M.J.N.",
 "fecha": "2026-11-26T23:19:30"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Semáforos de la avenida",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389814&claveAsuntoGestorCom=826810&claveAreaCom=",
 "fecha": "2026-11-27T05:40:11",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Han modificado todos los semáforos y sus cruces. No es lógico que se queden los vehículos atascados en los cruces incluso llegando a bloquear el paso...",
 "respuesta_ayto": false,
@@ -4812,13 +4813,13 @@
 "autor": "A.A.C.",
 "fecha": "2026-11-27T05:40:11"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "TERRAZA, SUCIEDAD MÁXIMA Y DEMÁS BAR RON ZARAMAGA",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389815&claveAsuntoGestorCom=826811&claveAreaCom=",
 "fecha": "2026-11-27T06:03:11",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Hola. Es vergonzoso que tras varias quejas puestas en este Espacio al igual que en Policía y en el 010 después de muchos meses, nadie haya pasado...",
 "respuesta_ayto": false,
@@ -4835,13 +4836,13 @@
 "autor": "Harta",
 "fecha": "2026-11-27T06:03:11"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Farola fundida en camino de Santa Teresa",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389517&claveAsuntoGestorCom=826284&claveAreaCom=",
 "fecha": "2026-11-27T07:58:44",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos su interés y colaboración en este Buzón ciudadano, es de gran utilidad para la mejora de la gestión de asuntos relacionados con la",
 "respuesta_ayto": true,
@@ -4858,13 +4859,13 @@
 "autor": "J.M.G.",
 "fecha": "2026-11-26T20:50:47"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "monopatines",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389820&claveAsuntoGestorCom=826817&claveAreaCom=",
 "fecha": "2026-11-27T08:19:16",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Usuarios generalmente masculinos de negro y con mascarilla tapados hasta los ojos para que no se les pueda identificar cuando hace sus fechorías...",
 "respuesta_ayto": false,
@@ -4881,13 +4882,13 @@
 "autor": "E.G.",
 "fecha": "2026-11-27T08:19:16"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "iluminacion navideña",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389822&claveAsuntoGestorCom=826819&claveAreaCom=",
 "fecha": "2026-11-27T08:22:11",
+"fecha_aprox": false,
 "animo": "triste",
 "extracto": "la megafonia muy mal no se oía en la mitad de la plaza y podíais poner un escenario mas alto. muy bonita la iluminación salvo la avenida gasteiz que...",
 "respuesta_ayto": false,
@@ -4904,13 +4905,13 @@
 "autor": "enkarna",
 "fecha": "2026-11-27T08:22:11"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Vestuario familiar c.c salburua",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389728&claveAsuntoGestorCom=826579&claveAreaCom=",
 "fecha": "2026-11-27T08:32:42",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Es cierto que en el último mes hemos alterado el 'vestuario de uso restringido' en distintas ocasiones. Apareció una grieta importante en",
 "respuesta_ayto": true,
@@ -4922,13 +4923,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "TRAFICO POR LA VIRGEN BLANCA",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389826&claveAsuntoGestorCom=826823&claveAreaCom=",
 "fecha": "2026-11-27T08:32:49",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Me gustaría trasladar una sugerencia respecto a la seguridad vial en el entorno de la plaza de la Virgen Blanca y la calle Mateo Moraza. En...",
 "respuesta_ayto": false,
@@ -4945,13 +4946,13 @@
 "autor": "a.m.n.",
 "fecha": "2026-11-27T08:32:49"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "se necesitan un par de monitores o personas en centros bizan",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389324&claveAsuntoGestorCom=826026&claveAreaCom=",
 "fecha": "2026-11-27T08:51:09",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Trasladamos su sugerencia. Gracias por su",
 "respuesta_ayto": true,
@@ -4963,13 +4964,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Recogida de hojas en las aceras.",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389090&claveAsuntoGestorCom=825686&claveAreaCom=",
 "fecha": "2026-11-27T08:51:30",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Egun on: La noticia hace referencia al despliegue de equipos especiales. Son equipos que refuerzan las tareas habituales de los",
 "respuesta_ayto": true,
@@ -4981,8 +4982,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "toneladas de hojas Portal de Foronda impares",
@@ -5015,6 +5015,7 @@
 "titulo": "luz",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389522&claveAsuntoGestorCom=826289&claveAreaCom=",
 "fecha": "2026-11-27T09:11:17",
+"fecha_aprox": false,
 "animo": "triste",
 "extracto": "Totalmente de acuerdo, deberían venir en pack obligatorio, cuando compras la bici, además de cumplir con ciertos requisitos de luminosidad, porque...",
 "respuesta_ayto": false,
@@ -5031,13 +5032,13 @@
 "autor": "N.Z.M.",
 "fecha": "2026-11-27T09:11:17"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "C/ Portal de Gamarra, se va a cerrar la salida",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389830&claveAsuntoGestorCom=826829&claveAreaCom=",
 "fecha": "2026-11-27T09:25:01",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Comunica al Servicio 010 que en C/ Portal de Gamarra, se va a cerrar la salida que utiliza mucha gente para ir a trabajar. Solicita saber a que hora...",
 "respuesta_ayto": false,
@@ -5054,13 +5055,13 @@
 "autor": "belen",
 "fecha": "2026-11-27T09:25:01"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "limpieza bidegorri Iturritxu y calle Raimundo Olabide",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389829&claveAsuntoGestorCom=826827&claveAreaCom=",
 "fecha": "2026-11-27T09:33:13",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "El Ayuntamiento de Vitoria-Gasteiz tiene desplegados en este momento todos los recursos disponibles, humanos y materiales, para retirar las",
 "respuesta_ayto": true,
@@ -5077,13 +5078,13 @@
 "autor": "N.Z.M.",
 "fecha": "2026-11-27T09:15:39"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Feria del trueque de libros. Día de las bibliotecas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=386905&claveAsuntoGestorCom=822352&claveAreaCom=",
 "fecha": "2026-11-27T09:56:55",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Buenos días, entendemos su desilusión por no encontrar aquellos libros de su interés. Sin embargo, debe saber que los libros que la Red",
 "respuesta_ayto": true,
@@ -5095,13 +5096,13 @@
 "n_participantes": 4,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Descalce",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389843&claveAsuntoGestorCom=826853&claveAreaCom=",
 "fecha": "2026-11-27T11:42:46",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Personal encargado del mantenimiento de los parques y jardines de la ciudad, se dirigirá al punto indicado para comprobar y solucionar, en",
 "respuesta_ayto": true,
@@ -5118,13 +5119,13 @@
 "autor": "Josu",
 "fecha": "2026-11-27T10:57:40"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Bache peligroso",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387732&claveAsuntoGestorCom=823576&claveAreaCom=",
 "fecha": "2026-11-27T12:41:24",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Desde Mto Urbano se visita la zona y se procede a su reparación con fecha",
 "respuesta_ayto": true,
@@ -5136,13 +5137,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Parque Arriaga",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389864&claveAsuntoGestorCom=826880&claveAreaCom=",
 "fecha": "2026-11-27T12:43:20",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Debajo un pino junto a la entrada del parking y carga eléctrica hay personas q pernoctan",
 "respuesta_ayto": false,
@@ -5159,13 +5160,13 @@
 "autor": "Arturo",
 "fecha": "2026-11-27T12:43:20"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Área recreativa Infantil n156",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=386823&claveAsuntoGestorCom=822247&claveAreaCom=",
 "fecha": "2026-11-27T12:44:02",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Desde Mto Urbano se visita la zona y se procede a su",
 "respuesta_ayto": true,
@@ -5177,13 +5178,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Página web: El Buzón ciudadano, paso a paso",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389866&claveAsuntoGestorCom=826882&claveAreaCom=",
 "fecha": "2026-11-27T12:45:34",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Agradecimiento a todas las personal de los Servicios Públicos que prestaron asistencia el pasado viernes 20 de noviembre en la ubicación Plaza de La... Una ciudadana",
 "respuesta_ayto": false,
@@ -5200,13 +5201,13 @@
 "autor": "Una ciudadana agradecida",
 "fecha": "2026-11-27T12:45:34"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Bancos",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=388106&claveAsuntoGestorCom=824221&claveAreaCom=",
 "fecha": "2026-11-27T12:48:12",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Esta ubicación ya la tenemos registrada para su valoración e inclusión en la próxima campaña de instalación de bancos",
 "respuesta_ayto": true,
@@ -5218,13 +5219,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Bolardo en mal estado",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387687&claveAsuntoGestorCom=823509&claveAreaCom=",
 "fecha": "2026-11-27T12:50:57",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Desde Mto Urbano se visita la zona y se procede a su reparación con fecha",
 "respuesta_ayto": true,
@@ -5236,13 +5237,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Señal que se cae en parque infantil",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387701&claveAsuntoGestorCom=823527&claveAreaCom=",
 "fecha": "2026-11-27T12:51:42",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Desde Mto Urbano se visita la zona y se procede a su reparación con fecha",
 "respuesta_ayto": true,
@@ -5254,13 +5255,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Deterioro de las canchas de la calle Logroño/Los Herrán",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387304&claveAsuntoGestorCom=822944&claveAreaCom=",
 "fecha": "2026-11-27T12:58:39",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Se está estudiando para el año que viene realizar alguna actuación en esta",
 "respuesta_ayto": true,
@@ -5272,13 +5273,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "columpios del parque de Arriaga así como barco pirata de Ibaiondo",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387653&claveAsuntoGestorCom=823443&claveAreaCom=",
 "fecha": "2026-11-27T13:01:15",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "El Ayto. le informa de que se esta realizando un estudio para la renovación del barco pirata situado en el área 129. En cuanto al conjunto modular",
 "respuesta_ayto": true,
@@ -5290,13 +5291,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Baldosa",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387744&claveAsuntoGestorCom=823589&claveAreaCom=",
 "fecha": "2026-11-27T13:25:13",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Desde Mto Urbano se visita la zona y se procede a su reparación con fecha",
 "respuesta_ayto": true,
@@ -5308,13 +5309,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Colocación de un vallado peligroso",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389870&claveAsuntoGestorCom=826892&claveAreaCom=",
 "fecha": "2026-11-27T13:41:36",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Orri honen bidez gure kexa adierazi nahi dugu: Adineko eliztar talde bat gara, eta \"Gure Aita\" elizan, Luis Heintz kalean, Gaztela kaletik nahiko...",
 "respuesta_ayto": false,
@@ -5331,13 +5332,13 @@
 "autor": "M.M.P.",
 "fecha": "2026-11-27T13:41:36"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "FAROLAS",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389631&claveAsuntoGestorCom=826438&claveAreaCom=",
 "fecha": "2026-11-27T14:06:40",
+"fecha_aprox": false,
 "animo": "triste",
 "extracto": "Hagan caso a las sugerencias.",
 "respuesta_ayto": true,
@@ -5358,13 +5359,13 @@
 "autor": "a",
 "fecha": "2026-11-27T14:06:40"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "en respuesta",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389786&claveAsuntoGestorCom=826775&claveAreaCom=",
 "fecha": "2026-11-27T14:13:49",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "-La respuesta que se la ha dado desde el servicio de Gestión de Residuos es esta: \"El servicio de gestión de residuos, tiene",
 "respuesta_ayto": true,
@@ -5381,13 +5382,13 @@
 "autor": "Xavi",
 "fecha": "2026-11-26T15:00:13"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "portería suelta en el campo de fútbol junto al centro cívico Lakua de sansomendi",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389369&claveAsuntoGestorCom=826074&claveAreaCom=",
 "fecha": "2026-11-27T14:14:11",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "la portería en cuestión está inclinada y puede caer sobre algún jugador",
 "respuesta_ayto": false,
@@ -5404,13 +5405,13 @@
 "autor": "j.A.M.S",
 "fecha": "2026-11-27T14:14:11"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "pintada denigrante",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389834&claveAsuntoGestorCom=826836&claveAreaCom=",
 "fecha": "2026-11-27T14:18:16",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la limpieza en la ciudad para que acuda",
 "respuesta_ayto": true,
@@ -5427,13 +5428,13 @@
 "autor": "jon",
 "fecha": "2026-11-27T10:05:49"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "¿Para cuando un sistema de control para polizones en el BEI?",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389816&claveAsuntoGestorCom=826812&claveAreaCom=",
 "fecha": "2026-11-27T14:35:46",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Le informamos que ya existen revisores de TUVISA. Por otra parte, se están estudiando medidas para solucionar de manera más eficiente",
 "respuesta_ayto": true,
@@ -5450,8 +5451,7 @@
 "autor": "Un usuario",
 "fecha": "2026-11-27T07:34:17"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Ratas en las basuras",
@@ -5484,6 +5484,7 @@
 "titulo": "dejar en la parada",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389796&claveAsuntoGestorCom=826792&claveAreaCom=",
 "fecha": "2026-11-27T14:41:19",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos que nos haya trasladado su comentario y lamentamos los inconvenientes que esta situación haya podido ocasionarle. Con",
 "respuesta_ayto": true,
@@ -5500,8 +5501,7 @@
 "autor": "Elena",
 "fecha": "2026-11-26T17:32:30"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "SPEIS-2022 Convocatoria de oferta de empleo público.",
@@ -5553,6 +5553,7 @@
 "titulo": "Limpieza calle río Zubialde",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389831&claveAsuntoGestorCom=826830&claveAreaCom=",
 "fecha": "2026-11-27T14:50:59",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Entiendo q haya prioridades pero más de una semana llevan sin pasar y están las hojas pudriéndose con el agua que ha caído Ayer precisamente me...",
 "respuesta_ayto": true,
@@ -5573,8 +5574,7 @@
 "autor": "S.C.D.",
 "fecha": "2026-11-27T14:50:59"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Examen de Euskera",
@@ -5607,6 +5607,7 @@
 "titulo": "Enseres en la calle",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389193&claveAsuntoGestorCom=825845&claveAreaCom=",
 "fecha": "2026-11-27T14:54:33",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Egun on: Ya han sido retirados los enseres y se ha informado al titular de lo que debe hacer. Eskerrik",
 "respuesta_ayto": true,
@@ -5618,13 +5619,13 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [],
-"fecha_aprox": false
+"vecinos": []
 },
 {
 "titulo": "Riesgos en el urbano",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389828&claveAsuntoGestorCom=826826&claveAreaCom=",
 "fecha": "2026-11-27T15:06:18",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Le informamos que al, tener conocimiento de esta circunstancia, el Servicio de Inspección se puso inmediatamente en contacto con la",
 "respuesta_ayto": true,
@@ -5641,13 +5642,13 @@
 "autor": "R.G.67",
 "fecha": "2026-11-27T08:53:31"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Queja por omisión de una parada en la línea 11",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389744&claveAsuntoGestorCom=826595&claveAreaCom=",
 "fecha": "2026-11-27T15:11:08",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos que nos haya trasladado su comentario y lamentamos los inconvenientes que esta situación haya podido ocasionarle. Con",
 "respuesta_ayto": true,
@@ -5668,13 +5669,13 @@
 "autor": "H.D.S.",
 "fecha": "2026-11-26T08:57:24"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Vergüenza linea 9 7:15 de la mañana",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387811&claveAsuntoGestorCom=823702&claveAreaCom=",
 "fecha": "2026-11-27T15:12:43",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos que haya incluido su opinión en el Buzón ciudadano. Su comentario será tenido en cuenta para mejorar los servicios que TUVISA y",
 "respuesta_ayto": true,
@@ -5691,13 +5692,13 @@
 "autor": "Vecino",
 "fecha": "2026-11-26T15:46:02"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Tuvisa y conductores",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389734&claveAsuntoGestorCom=826585&claveAreaCom=",
 "fecha": "2026-11-27T15:15:22",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos que nos haya trasladado su comentario y lamentamos los inconvenientes que esta situación haya podido ocasionarle. Con",
 "respuesta_ayto": true,
@@ -5714,8 +5715,7 @@
 "autor": "M.N.N.yo",
 "fecha": "2026-11-26T06:36:04"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Baldosa caida en acera",
@@ -5767,6 +5767,7 @@
 "titulo": "Queja TUVISA",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=78901&claveAsuntoGestorCom=280821&claveAreaCom=",
 "fecha": "2026-11-27T16:38:28",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Línea 10 TUVISA Soy usuaria de esta línea de urbano a diario. No sé qué pasa últimamente que en la catedral el que solía parar a las 21:40 no...",
 "respuesta_ayto": true,
@@ -5787,13 +5788,13 @@
 "autor": "Sonia",
 "fecha": "2026-11-27T16:38:28"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Paso de peatones Nadine gordimer",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=377800&claveAsuntoGestorCom=810618&claveAreaCom=",
 "fecha": "2026-11-27T17:43:48",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Una vez más, un vehículo a velocidad excesiva que no respeta el paso de peatones a la altura del número 15 y que no hubiera dudado en atropellar a un...",
 "respuesta_ayto": false,
@@ -5810,13 +5811,13 @@
 "autor": "GTD",
 "fecha": "2026-11-27T17:43:48"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Farolas sin luz",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389886&claveAsuntoGestorCom=826923&claveAreaCom=",
 "fecha": "2026-11-27T18:16:36",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Que pasa con las farolas de la calle Dolores Ibarruri Gomez 2? Todas nuevas alumbrando hace mas de medio año pero 2 de ellas inservibles, sin...",
 "respuesta_ayto": false,
@@ -5833,13 +5834,13 @@
 "autor": "D.R.B.",
 "fecha": "2026-11-27T18:16:36"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "OTA",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389888&claveAsuntoGestorCom=826925&claveAreaCom=",
 "fecha": "2026-11-27T18:25:10",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Siendo residente no puedo aparcar en mi calle.Desde que no se pone la etiqueta yo creo que hay más coches a las noches.",
 "respuesta_ayto": false,
@@ -5856,13 +5857,13 @@
 "autor": "M.O.F.",
 "fecha": "2026-11-27T18:25:10"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Queja por falta de atención en el 092 y por colgarme el teléfono",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389509&claveAsuntoGestorCom=826276&claveAreaCom=",
 "fecha": "2026-11-27T18:29:05",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Una disculpa hubiera estado bien.",
 "respuesta_ayto": true,
@@ -5879,8 +5880,7 @@
 "autor": "F.L.B.",
 "fecha": "2026-11-27T18:29:05"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Reciclaje sensores de glucosa",
@@ -5909,6 +5909,7 @@
 "titulo": "Cuchillo en vía pública",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387657&claveAsuntoGestorCom=823452&claveAreaCom=",
 "fecha": "2026-11-27T18:32:31",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Podría haber.......",
 "respuesta_ayto": true,
@@ -5925,8 +5926,7 @@
 "autor": "F.L.B.",
 "fecha": "2026-11-27T18:32:31"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "autobuses al Buesa Arena",
@@ -5982,6 +5982,7 @@
 "titulo": "FAROLA FUNDIDA EN AVENIDA CAPITAL DE EUSKADI",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389900&claveAsuntoGestorCom=826937&claveAreaCom=",
 "fecha": "2026-11-27T20:41:56",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Lleva semanas una farola fundida en la Avenida Capital de Euskadi. Es una farola que está al lado del paso del tren encima del paso peatonal que una...",
 "respuesta_ayto": false,
@@ -5998,13 +5999,13 @@
 "autor": "E.A.H.",
 "fecha": "2026-11-27T20:41:56"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "VÍA PEATONAL SIN ALUMBRADO",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389901&claveAsuntoGestorCom=826938&claveAreaCom=",
 "fecha": "2026-11-27T20:53:24",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "El camino peatonal que conecta Arkaia con Arkaiate junto al río Santo Tomás que va desde el tunel de debajo del paso del tren a Arkaiate está...",
 "respuesta_ayto": false,
@@ -6021,8 +6022,7 @@
 "autor": "E.A.H.",
 "fecha": "2026-11-27T20:53:24"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Vulnerables",
@@ -6163,6 +6163,7 @@
 "titulo": "Trafico",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389907&claveAsuntoGestorCom=826944&claveAreaCom=",
 "fecha": "2026-11-28T05:54:47",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Hola buenos dias. Devido a las obras del tranvía en la calle Adriano VI, os quería proponer que la calle Madre Bedruna sea de doble sentido hasta...",
 "respuesta_ayto": false,
@@ -6179,13 +6180,13 @@
 "autor": "A.G.R.",
 "fecha": "2026-11-28T05:54:47"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Centralita de radio taxis",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=295385&claveAsuntoGestorCom=685780&claveAreaCom=",
 "fecha": "2026-11-28T07:38:38",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "He estado esta mañana, a las 6 de la mañana, llamando más de media hora a Radio Taxi y no me han cogido. He tenido finalmente que coger mi coche...",
 "respuesta_ayto": true,
@@ -6202,13 +6203,13 @@
 "autor": "A.S.G.",
 "fecha": "2026-11-28T07:38:38"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Gafas con retrovisores",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383153&claveAsuntoGestorCom=817315&claveAreaCom=",
 "fecha": "2026-11-28T09:22:22",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Buenos días en 1 semana estaré ausente ha er si tengo suerte y cuando regrese tengo respuesta a mi pregunta la cual les voy. a ok er a... Con miedo a ser",
 "respuesta_ayto": false,
@@ -6237,13 +6238,13 @@
 "autor": "Con miedo a ser atropellado",
 "fecha": "2026-11-28T09:22:22"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "uno más",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389913&claveAsuntoGestorCom=826950&claveAreaCom=",
 "fecha": "2026-11-28T10:10:36",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "el restaurante sultana, situado en calle Martín de olave 2, tiene una pizarra y mesas y sillas sin respetar la distancia con la fachada y pongo en...",
 "respuesta_ayto": false,
@@ -6260,13 +6261,13 @@
 "autor": "mikel",
 "fecha": "2026-11-28T10:10:36"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "salón de juegos stendhal",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389915&claveAsuntoGestorCom=826952&claveAreaCom=",
 "fecha": "2026-11-28T10:45:33",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Adriano vi 22, tiene mobiliario sin separar decl fachada, además los salones de juegos no tienen licencia para instalar terraza, el ayuntamiento hace...",
 "respuesta_ayto": false,
@@ -6283,13 +6284,13 @@
 "autor": "mikel",
 "fecha": "2026-11-28T10:45:33"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Autobus Arkaiate",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=386205&claveAsuntoGestorCom=821428&claveAreaCom=",
 "fecha": "2026-11-28T10:49:54",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Esta mañana otra chica y yo hemos cogido el autobus nº52 que ha salido a las 7:00am. de Arkaiate, el conductor iba a mucha velocidad, se ha comido...",
 "respuesta_ayto": true,
@@ -6310,8 +6311,7 @@
 "autor": "Casiopea",
 "fecha": "2026-11-28T10:49:54"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Discoteca Flamingo suciedad",
@@ -6409,6 +6409,7 @@
 "titulo": "Bicis abandonadas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389926&claveAsuntoGestorCom=826963&claveAreaCom=",
 "fecha": "2026-11-28T12:59:07",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Domingo beltran 65 esquina calle peru",
 "respuesta_ayto": false,
@@ -6425,8 +6426,7 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-28T12:59:07"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Bancos zabalgana",
@@ -6455,6 +6455,7 @@
 "titulo": "Bicis abandonadas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389927&claveAsuntoGestorCom=826964&claveAreaCom=",
 "fecha": "2026-11-28T13:01:05",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Domingo beltran 64",
 "respuesta_ayto": false,
@@ -6471,8 +6472,7 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-28T13:01:05"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Suciedad y más suciedad",
@@ -6547,6 +6547,7 @@
 "titulo": "Bicis abandonadas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389937&claveAsuntoGestorCom=826974&claveAreaCom=",
 "fecha": "2026-11-28T15:17:39",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Venezuela 1 y 2",
 "respuesta_ayto": false,
@@ -6563,8 +6564,7 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-28T15:17:39"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Hojss",
@@ -6666,6 +6666,7 @@
 "titulo": "semáforo de larga duración",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389941&claveAsuntoGestorCom=826978&claveAreaCom=",
 "fecha": "2026-11-28T18:43:21",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "mucha espera para ponerse en rojo para circular con la bici o andando ya sea con circulación de coches o sin circulación hasta una espera de mínimo 5... Imanol Basañez Martínez de",
 "respuesta_ayto": false,
@@ -6682,13 +6683,13 @@
 "autor": "Imanol Basañez Martínez de Guereñu",
 "fecha": "2026-11-28T18:43:21"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Retrasos inadmisibles",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389920&claveAsuntoGestorCom=826957&claveAreaCom=",
 "fecha": "2026-11-28T18:50:04",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "18:45 horas. Parada en Gamarra. Otra vez. 5 minutos tarde",
 "respuesta_ayto": false,
@@ -6717,13 +6718,13 @@
 "autor": "N.C.D.",
 "fecha": "2026-11-28T18:50:04"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Semáforo rotonda Lovaina",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389942&claveAsuntoGestorCom=826979&claveAreaCom=",
 "fecha": "2026-11-28T20:13:07",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Desde hace varios días, el semáforo de la rotonda de la calle Lovaina, que regula la entrada al aparcamiento de la catedral no está sincronizado. Hoy...",
 "respuesta_ayto": false,
@@ -6740,13 +6741,13 @@
 "autor": "A.G.R.",
 "fecha": "2026-11-28T20:13:07"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Alumbrado Lubiana-Toni Morrison",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389943&claveAsuntoGestorCom=826980&claveAreaCom=",
 "fecha": "2026-11-28T21:38:08",
+"fecha_aprox": false,
 "animo": "triste",
 "extracto": "Buenas noches. En la zona indicada, hacia el MacDonalds no hay luz. Varias farolas apagadas y zonas en las que no se ha instalado...",
 "respuesta_ayto": false,
@@ -6763,8 +6764,7 @@
 "autor": "M.M.",
 "fecha": "2026-11-28T21:38:08"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Carriles rotonda Arkaiate",
@@ -6820,6 +6820,7 @@
 "titulo": "Bicis abandonadas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389945&claveAsuntoGestorCom=826982&claveAreaCom=",
 "fecha": "2026-11-28T22:20:39",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Ramiro de maeztu 24",
 "respuesta_ayto": false,
@@ -6836,13 +6837,13 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-28T22:20:39"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Propuesta aparcamiento motocicletas en Alto de Armentia.",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389946&claveAsuntoGestorCom=826983&claveAreaCom=",
 "fecha": "2026-11-28T22:36:30",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Saludos, me dirijo al Buzón Ciudadano para solicitar la creación y señalización de una zona reservada de estacionamiento para motocicletas en la...",
 "respuesta_ayto": false,
@@ -6859,8 +6860,7 @@
 "autor": "Gorka",
 "fecha": "2026-11-28T22:36:30"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Propuesta viable Mercadillo Zabalgana",
@@ -6912,6 +6912,7 @@
 "titulo": "PRESTACIÓN IRREGULAR SERVICIO DE BAILABLES PALACIO EUROPA",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389949&claveAsuntoGestorCom=826986&claveAreaCom=",
 "fecha": "2026-11-29T11:22:06",
+"fecha_aprox": false,
 "animo": "triste",
 "extracto": "Quiero expresar mi disconformidad al responsable de este tema, en este caso el Ayuntamiento de Vitoria, por el servicio de bailables en el Palacio...",
 "respuesta_ayto": false,
@@ -6928,8 +6929,7 @@
 "autor": "M.G.F.",
 "fecha": "2026-11-29T11:22:06"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Contenedor basura 'fracción resto' Reyes Católicos 36",
@@ -7027,6 +7027,7 @@
 "titulo": "Peligro calle Martín Luther King",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389954&claveAsuntoGestorCom=826991&claveAreaCom=",
 "fecha": "2026-11-29T13:05:43",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "La calle Martín Luther King es una calle con poco tráfico (no tiene salida), pero a diario pasa muchísima gente, padres/madres con niños y...",
 "respuesta_ayto": false,
@@ -7043,8 +7044,7 @@
 "autor": "E.A.F.",
 "fecha": "2026-11-29T13:05:43"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Farolas puente Calle Santiago",
@@ -7073,6 +7073,7 @@
 "titulo": "Travesia en Aretxabaleta",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389158&claveAsuntoGestorCom=825808&claveAreaCom=",
 "fecha": "2026-11-29T13:18:48",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "A Uds. no les consta que se hayan dado indicaciones de no mantener el talud. Entonces ¿a que viene la contestación que nos dio un trabajador de la...",
 "respuesta_ayto": true,
@@ -7089,8 +7090,7 @@
 "autor": "M.U.E.",
 "fecha": "2026-11-29T13:18:48"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "LOSETAS PELIGROSAS,",
@@ -7119,6 +7119,7 @@
 "titulo": "Falta de privacidad en colegio electoral de Armentia",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389958&claveAsuntoGestorCom=826995&claveAreaCom=",
 "fecha": "2026-11-29T13:44:31",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "En el colegio electoral de Armentia, las papeletas NO ESTÁN PROTEGIDAS POR UNA CORTINA. Por lo tanto cualquier elector se halla expuesto a la...",
 "respuesta_ayto": false,
@@ -7135,8 +7136,7 @@
 "autor": "J.L.G.",
 "fecha": "2026-11-29T13:44:31"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "aparcamientos ilegales",
@@ -7238,6 +7238,7 @@
 "titulo": "Música a tope en Gamarra y bebiendo alcohol",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=381872&claveAsuntoGestorCom=815442&claveAreaCom=",
 "fecha": "2026-11-29T16:15:44",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Igual no te has enterado pero las costumbres han cambiado y no para bien . Ayer vi a un adulto a las 6 de la tarde meando en la calle, y varias...",
 "respuesta_ayto": true,
@@ -7258,13 +7259,13 @@
 "autor": "L.G.",
 "fecha": "2026-11-29T16:15:44"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Más plazas de moto en Mercedes",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=338096&claveAsuntoGestorCom=751862&claveAreaCom=",
 "fecha": "2026-11-29T17:35:22",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Es evidente que no se ha estudiado la situación y que nos encontramos las plazas para motocicletas en todas las entradas de Mercdes-Benz...",
 "respuesta_ayto": true,
@@ -7281,13 +7282,13 @@
 "autor": "Oskar",
 "fecha": "2026-11-29T17:35:22"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Colegio electoral Aldabe inadecuado",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389967&claveAsuntoGestorCom=827004&claveAreaCom=",
 "fecha": "2026-11-29T17:55:34",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "El CC Aldabe como colegio electoral deja mucho que desear. En un barrio envejecido como Coronación, establecer un colegio electoral en una...",
 "respuesta_ayto": false,
@@ -7304,13 +7305,13 @@
 "autor": "V.S.G.",
 "fecha": "2026-11-29T17:55:34"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "FAROLA TAPADA POR LOS ARBOLES SEMAFORO LOS HERRAN 10",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=352857&claveAsuntoGestorCom=774316&claveAreaCom=",
 "fecha": "2026-11-29T18:05:04",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Ha pasado un año y la situación no se ha solucionado. Hemos pasado toda la primavera y verano sin luz en ese tramo de acera ni en el paso del...",
 "respuesta_ayto": true,
@@ -7327,8 +7328,7 @@
 "autor": "VSG",
 "fecha": "2026-11-29T18:05:04"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Recogida de hoja calles Lima y Caracas",
@@ -7357,6 +7357,7 @@
 "titulo": "Colegio Electoral Ibaiondo",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389968&claveAsuntoGestorCom=827005&claveAreaCom=",
 "fecha": "2026-11-29T18:52:55",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Es una vergüenza que con el espacio disponible hayamos estado hacinados a la hora de votar con colas de más de treinta minutos y espacio insuficiente...",
 "respuesta_ayto": false,
@@ -7373,8 +7374,7 @@
 "autor": "O.B.L.",
 "fecha": "2026-11-29T18:52:55"
 }
-],
-"fecha_aprox": false
+]
 },
 {
 "titulo": "Farola fundida en calle Buztintxuri",
