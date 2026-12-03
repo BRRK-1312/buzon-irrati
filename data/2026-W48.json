@@ -19544,20 +19544,7 @@
 "n_participantes": 4,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "a",
-"fecha": "2026-11-25T18:18:04"
-},
-{
-"autor": "B.Y.",
-"fecha": "2026-11-25T19:43:07"
-},
-{
-"autor": "R.T.P.",
-"fecha": "2026-11-25T21:19:12"
-}
-]
+"vecinos": []
 },
 {
 "titulo": "terrazas",
@@ -19831,12 +19818,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "A.H.G.",
-"fecha": "2026-11-25T16:58:28"
-}
-]
+"vecinos": []
 },
 {
 "titulo": "Queja por omisión de una parada en la línea 11",
@@ -20036,16 +20018,7 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Xavi",
-"fecha": "2026-11-25T17:58:45"
-},
-{
-"autor": "J.G.",
-"fecha": "2026-11-25T18:46:01"
-}
-]
+"vecinos": []
 },
 {
 "titulo": "luz",
@@ -20525,16 +20498,7 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Bizilaguna",
-"fecha": "2026-11-25T10:57:52"
-},
-{
-"autor": "A.O.S.",
-"fecha": "2026-11-25T10:57:52"
-}
-]
+"vecinos": []
 },
 {
 "titulo": "obras Gamarra",
@@ -20551,12 +20515,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "SG",
-"fecha": "2026-11-25T08:25:30"
-}
-]
+"vecinos": []
 },
 {
 "titulo": "Calle Florida zona centro circulación sin señales de límite de velocidad",
@@ -20604,14 +20563,6 @@
 "canal": "web",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "Un residente",
-"fecha": "2026-11-25T13:13:55"
-},
-{
-"autor": "G.Z.P.",
-"fecha": "2026-11-25T14:03:39"
-},
 {
 "autor": "Vecina",
 "fecha": "2026-11-26T10:12:20"
@@ -21192,16 +21143,7 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.D.M.",
-"fecha": "2026-11-25T19:21:39"
-},
-{
-"autor": "F.D.",
-"fecha": "2026-11-25T22:34:39"
-}
-]
+"vecinos": []
 },
 {
 "titulo": "Reclamación formal por conducción brusca y riesgo para la seguridad de los pasajeros. Línea 10",
@@ -21240,12 +21182,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "E.R.O.",
-"fecha": "2026-11-25T11:33:14"
-}
-]
+"vecinos": []
 },
 {
 "titulo": "Solicitud Refuerzo autobuses linea 6 horario escolar",
@@ -21284,12 +21221,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Beatriz",
-"fecha": "2026-11-25T11:24:27"
-}
-]
+"vecinos": []
 },
 {
 "titulo": "AUTOBUS CONCIERTO BUESA",
@@ -23285,10 +23217,6 @@
 "vecinos": [
 {
 "autor": "Javi",
-"fecha": "2026-11-25T11:13:55"
-},
-{
-"autor": "Javi",
 "fecha": "2026-11-26T22:17:40"
 }
 ]
@@ -24297,12 +24225,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Lbk",
-"fecha": "2026-11-25T20:26:45"
-}
-]
+"vecinos": []
 },
 {
 "titulo": "TRAFICO POR LA VIRGEN BLANCA",
@@ -25502,14 +25425,6 @@
 "canal": "movil",
 "reactivado": true,
 "vecinos": [
-{
-"autor": "hartos",
-"fecha": "2026-11-25T14:15:59"
-},
-{
-"autor": "anónimo",
-"fecha": "2026-11-25T15:18:13"
-},
 {
 "autor": "M.V.L.",
 "fecha": "2026-11-26T08:00:24"
@@ -27820,14 +27735,6 @@
 "canal": "movil",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "Con miedo a ser atropellado",
-"fecha": "2026-11-25T08:15:50"
-},
-{
-"autor": "Josefra",
-"fecha": "2026-11-25T08:32:19"
-},
 {
 "autor": "Con miedo a ser atropellado",
 "fecha": "2026-11-26T08:15:57"
