@@ -19,7 +19,8 @@
 "autor": "M.G.F.",
 "fecha": "2026-08-27T11:00:02"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ocupación parque conservatorio",
@@ -45,7 +46,8 @@
 "autor": "X.X.X.",
 "fecha": "2026-08-31T12:09:47"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Tendederos en la calle",
@@ -71,7 +73,8 @@
 "autor": "tururü",
 "fecha": "2026-08-31T12:45:06"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ocupación parque conservatorio",
@@ -97,7 +100,8 @@
 "autor": "hartos",
 "fecha": "2026-08-31T12:45:55"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Cierre del paso portal avenida Gasteiz 89",
@@ -119,7 +123,8 @@
 "autor": "Ivm.",
 "fecha": "2026-08-31T14:16:29"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "VEHICULO ABANDONADO",
@@ -141,7 +146,8 @@
 "autor": "L.N.S.",
 "fecha": "2026-08-31T20:10:14"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "BICICLETA ABANDONADA",
@@ -163,7 +169,8 @@
 "autor": "L.N.S.",
 "fecha": "2026-08-31T20:19:23"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Evento para Halloween",
@@ -185,7 +192,8 @@
 "autor": "A.R.P.",
 "fecha": "2026-08-31T21:08:15"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "PORTERÍA F8 SANSOMENDI",
@@ -207,7 +215,8 @@
 "autor": "Aita",
 "fecha": "2026-09-01T00:12:40"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Sugerencia concejalía Juventud",
@@ -229,7 +238,8 @@
 "autor": "J.L.",
 "fecha": "2026-08-24T10:28:22"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Rampas",
@@ -251,7 +261,8 @@
 "autor": "J.R.F.",
 "fecha": "2026-09-01T13:22:10"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "LINEA AMARILLA AV. ROMA/ PORTAL DE ELORRIAGA - ACCESO GARAJES",
@@ -277,14 +288,15 @@
 "autor": "isg",
 "fecha": "2026-09-01T14:11:49"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "K-vila.",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=381447&claveAsuntoGestorCom=814896&claveAreaCom=",
 "fecha": "2026-09-02T01:47:44",
 "animo": "triste",
-"extracto": "Hola. Ahora los clientes del K-vila otra vez molestando a los vecinos. Y apenas se fue la policía. &iquest; Cuando van hacer algo?. &iquest;&Eacute;ste Ayuntamiento da un...",
+"extracto": "Hola. Ahora los clientes del K-vila otra vez molestando a los vecinos. Y apenas se fue la policía. ¿ Cuando van hacer algo?. ¿Éste Ayuntamiento da un...",
 "respuesta_ayto": false,
 "tema": "Otros seguridad ciudadana",
 "area": "Seguridad ciudadana",
@@ -299,7 +311,8 @@
 "autor": "Moss",
 "fecha": "2026-09-02T01:47:44"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "casa movil",
@@ -321,7 +334,8 @@
 "autor": "J.G.C.",
 "fecha": "2026-09-02T13:34:43"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Curso Primeros auxilios pediátricos solo en euskera",
@@ -347,14 +361,15 @@
 "autor": "I.E. .",
 "fecha": "2026-09-02T14:22:16"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Actividad natacion bebes sin codigos diferenciados",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=381500&claveAsuntoGestorCom=814982&claveAreaCom=",
 "fecha": "2026-09-02T14:25:00",
 "animo": "muy_triste",
-"extracto": "Buenos días, &iquest;Cómo es posible que esta actividad que depende mucho de la edad de los participantes (antes de 6 meses no se puede hacer) no...",
+"extracto": "Buenos días, ¿Cómo es posible que esta actividad que depende mucho de la edad de los participantes (antes de 6 meses no se puede hacer) no...",
 "respuesta_ayto": false,
 "tema": "Actividad cultural y de tiempo libre",
 "area": "Ocio y cultura",
@@ -369,14 +384,15 @@
 "autor": "I.E.R.",
 "fecha": "2026-09-02T14:25:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Monitorado de los rocódromos 2 meses sin cobrar",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=381513&claveAsuntoGestorCom=815008&claveAreaCom=",
 "fecha": "2026-09-02T16:04:11",
 "animo": "muy_triste",
-"extracto": "&iexcl;Cómo puede ser que l@s monitor@s de los rocódromos municipales estén sin cobrar julio y agosto todavía! Que ya estamos en septiembre, es vergonzoso,...",
+"extracto": "¡Cómo puede ser que l@s monitor@s de los rocódromos municipales estén sin cobrar julio y agosto todavía! Que ya estamos en septiembre, es vergonzoso,...",
 "respuesta_ayto": false,
 "tema": "Actividad deportiva",
 "area": "Deportes",
@@ -391,7 +407,8 @@
 "autor": "H.D.C.",
 "fecha": "2026-09-02T16:04:11"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Sidenor legutiano contaminación por sus chimeneas",
@@ -413,7 +430,8 @@
 "autor": "J.G",
 "fecha": "2026-09-02T18:58:07"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "OPE DI-2024. Convocatoria de oferta pública de empleo",
@@ -435,7 +453,8 @@
 "autor": "Eva",
 "fecha": "2026-09-01T10:25:05"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Participación cabalgata reyes, olentzero",
@@ -457,7 +476,8 @@
 "autor": "S.",
 "fecha": "2026-09-03T09:27:39"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Restos de instalaciones de fiestas",
@@ -479,7 +499,8 @@
 "autor": "B.A.L.",
 "fecha": "2026-09-03T12:00:39"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Dueña de perro",
@@ -501,7 +522,8 @@
 "autor": "María Cruz",
 "fecha": "2026-08-31T13:02:06"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "A ver si damos uso rapido al centro de \"refugiados\"",
@@ -523,7 +545,8 @@
 "autor": "io",
 "fecha": "2026-09-04T10:22:16"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "VIVIR EN UNA LONJA",
@@ -540,7 +563,8 @@
 "n_participantes": 5,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Personas mayores",
@@ -566,7 +590,8 @@
 "autor": "D.I.L.",
 "fecha": "2026-09-04T14:19:32"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Viviendas de vpo mal construidas",
@@ -600,7 +625,8 @@
 "autor": "x.x.x.",
 "fecha": "2026-09-04T20:28:40"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Inacción del Ayuntamiento ante todo",
@@ -622,7 +648,8 @@
 "autor": "Dimisión en bloque",
 "fecha": "2026-09-05T00:35:58"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Pago actividades bizan",
@@ -644,7 +671,8 @@
 "autor": "Fabiola",
 "fecha": "2026-09-05T04:18:02"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Descanso de vecinos",
@@ -666,7 +694,8 @@
 "autor": "Moss",
 "fecha": "2026-09-05T09:55:51"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Curso en colegios e institutos sobre la importancia de preservar el entorno y la limpieza",
@@ -688,7 +717,8 @@
 "autor": "Lur",
 "fecha": "2026-09-05T12:42:27"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Udal ekintzak. Izotz pista",
@@ -710,14 +740,15 @@
 "autor": "I.I.",
 "fecha": "2026-09-06T09:58:30"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "COMIDA A DOMICILIO AYUNTAMIENTO",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=372179&claveAsuntoGestorCom=802845&claveAreaCom=",
 "fecha": "2026-09-06T16:13:25",
 "animo": "normal",
-"extracto": "Considero que existe un desequilibrio del apoyo que reciben las personas mayores de nuestro municipio &mdash;quienes han residido, trabajado en Vitoria...",
+"extracto": "Considero que existe un desequilibrio del apoyo que reciben las personas mayores de nuestro municipio —quienes han residido, trabajado en Vitoria...",
 "respuesta_ayto": true,
 "tema": "Personas mayores",
 "area": "Servicios sociales",
@@ -740,7 +771,8 @@
 "autor": "G.O.",
 "fecha": "2026-09-06T16:13:25"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Furgoneta Cruz Roja Mercadona Olárizu",
@@ -762,6 +794,7 @@
 "autor": "AlcaldesaOkupa",
 "fecha": "2026-09-06T22:29:57"
 }
-]
+],
+"fecha_aprox": false
 }
 ]

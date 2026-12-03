@@ -5,7 +5,9 @@ Descubre los sub-temas de cada área, recorre sus asuntos y genera docs/index.ht
 Sin dependencias externas (solo librería estándar).
 """
 import json, re, sys, time
+from html import unescape
 from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 import urllib.request
 import http.cookiejar
@@ -40,7 +42,8 @@ HEADERS = {
 }
 PAUSA = 0.2
 TRASLADO = "Para un funcionamiento más eficaz del buzón ciudadano"
-AHORA = datetime.now()
+# Hora de Madrid sin zona: el buzón muestra horas locales y el runner va en UTC
+AHORA = datetime.now(ZoneInfo("Europe/Madrid")).replace(tzinfo=None)
 
 # ── HTTP ───────────────────────────────────────────────────────────────────────
 
@@ -65,12 +68,7 @@ def fetch(url):
 
 def limpiar(html):
     txt = re.sub(r"<[^>]+>", " ", html)
-    txt = (txt.replace("&nbsp;", " ").replace("&amp;", "&")
-              .replace("&quot;", '"').replace("&#39;", "'")
-              .replace("&lt;", "<").replace("&gt;", ">")
-              .replace("&aacute;", "á").replace("&eacute;", "é")
-              .replace("&iacute;", "í").replace("&oacute;", "ó")
-              .replace("&uacute;", "ú").replace("&ntilde;", "ñ"))
+    txt = unescape(txt).replace("\xa0", " ")
     return re.sub(r"\s+", " ", txt).strip()
 
 MESES_REL = {
@@ -118,6 +116,13 @@ def parse_fecha(texto):
 
     return None
 
+def fecha_aprox(texto):
+    """True si la fecha es del tipo 'hace N horas/días': solo indica el día
+    aproximado, no la hora."""
+    if re.search(r"\d{2}/\d{2}/\d{4}\s+\d{2}:\d{2}|\b(?:ayer|hoy)\s+\d{1,2}:\d{2}", texto, re.I):
+        return False
+    return bool(re.search(r"hace\s+(?:\d+|un|una)\s+(?:horas?|d[ií]as?)", texto, re.I))
+
 ANIMOS = [
     ("Cara_emoticonoIracundo", "muy_triste"),
     ("Cara_emoticonoEnfadado", "triste"),
@@ -147,6 +152,7 @@ def parse_asuntos(html):
         bloque = html[ini:fin]
 
         fecha = parse_fecha(limpiar(bloque))
+        aprox = fecha_aprox(limpiar(bloque))
         if not fecha:
             continue
 
@@ -174,6 +180,7 @@ def parse_asuntos(html):
             "titulo":   titulo,
             "url":      href if href.startswith("http") else BASE + href,
             "fecha":    fecha,
+            "fecha_aprox": aprox,
             "animo":    animo,
             "extracto": extracto,
             "respuesta_ayto": es_respuesta,
@@ -186,7 +193,7 @@ def parse_asuntos(html):
     return asuntos
 
 def parse_hilo(html):
-    """Mensajes de la página de un hilo: [(autor, fecha, es_ayto)]."""
+    """Mensajes de la página de un hilo: [(autor, fecha, es_ayto, aprox)]."""
     out = []
     for m in re.finditer(r'<li(?:\s+class="([^"]*)")?\s+id="CM\d+">([\s\S]*?)</li>', html):
         pie = re.search(r'<p class="pie">([\s\S]*?)</p>', m[2])
@@ -199,7 +206,7 @@ def parse_hilo(html):
         corte = re.search(r"\d{2}/\d{2}/\d{4}|\b(?:ayer|hoy)\s+\d|hace\s", txt, re.I)
         autor = txt[:corte.start()].strip() if corte else txt
         es_ayto = "respuesta" in (m[1] or "") or autor == "El Ayuntamiento"
-        out.append((autor, fecha, es_ayto))
+        out.append((autor, fecha, es_ayto, fecha_aprox(txt)))
     return out
 
 def tiene_siguiente(html):
@@ -306,6 +313,7 @@ def main():
                 "titulo":   a["titulo"],
                 "url":      a["url"],
                 "fecha":    a["fecha"].isoformat(),
+                "fecha_aprox": a["fecha_aprox"],
                 "animo":    a["animo"],
                 "extracto": a["extracto"],
                 "respuesta_ayto": a["respuesta_ayto"],
@@ -321,15 +329,13 @@ def main():
             })
         time.sleep(PAUSA)
 
-    # Deduplicar por URL, ordenar cronológicamente
-    unicos = {a["url"]: a for a in todos}
-    todos = sorted(unicos.values(), key=lambda x: x["fecha"])
-
+    # Deduplicar por URL
+    todos = list({a["url"]: a for a in todos}.values())
     print(f"\nTotal: {len(todos)} comentarios")
 
     # Mensajes de vecinos dentro del período (el listado solo enseña el último)
-    hilos = [a for a in todos if a["n_comentarios"] > 1]
-    print(f"Leyendo {len(hilos)} hilos con varios mensajes…")
+    hilos = [a for a in todos if a["n_comentarios"] > 1 or a["fecha_aprox"]]
+    print(f"Leyendo {len(hilos)} hilos (varios mensajes o fecha aproximada)…")
     for a in todos:
         a["vecinos"] = ([{"autor": a["autor"], "fecha": a["fecha"]}]
                         if a["n_comentarios"] <= 1 and a["autor"] else [])
@@ -340,12 +346,17 @@ def main():
             print(f"  ⚠ {a['url']}: {e}", file=sys.stderr)
             mensajes = []
         a["vecinos"] = [{"autor": au, "fecha": f.isoformat()}
-                        for au, f, es_ayto in mensajes
+                        for au, f, es_ayto, _ in mensajes
                         if not es_ayto and desde <= f <= hasta]
+        # Si el listado solo daba "hace N días", usar la fecha exacta del hilo
+        if a["fecha_aprox"] and mensajes and not mensajes[-1][3]:
+            a["fecha"] = max(f for _, f, _, _ in mensajes).isoformat()
+            a["fecha_aprox"] = False
         if not mensajes and a["autor"]:          # fallback: lo que dice el listado
             a["vecinos"] = [{"autor": a["autor"], "fecha": a["fecha"]}]
         time.sleep(PAUSA)
 
+    todos.sort(key=lambda x: x["fecha"])   # tras corregir fechas en los hilos
     hist = guardar_historico(todos, desde)
     resumen = analizar(todos, hist, desde, dias)
 
@@ -368,7 +379,14 @@ def guardar_historico(todos, desde):
     for sem, nuevos in por_semana.items():
         f = DATA / f"{sem}.json"
         viejos = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
-        mezcla = {(a["url"], a["fecha"]): a for a in viejos + nuevos}
+        mezcla = {a["url"]: a for a in viejos}
+        for a in nuevos:
+            v = mezcla.get(a["url"])
+            # Mismo estado del hilo: conservar la fecha exacta ya guardada
+            if (v and a.get("fecha_aprox") and not v.get("fecha_aprox")
+                    and v.get("n_comentarios") == a["n_comentarios"]):
+                a = {**a, "fecha": v["fecha"], "fecha_aprox": False}
+            mezcla[a["url"]] = a
         f.write_text(json.dumps(sorted(mezcla.values(), key=lambda x: x["fecha"]),
                                 ensure_ascii=False, indent=0), encoding="utf-8")
 
@@ -439,8 +457,9 @@ def render(datos, desde, hasta, resumen):
     import json
     rango    = f"{desde:%d/%m}–{hasta:%d/%m/%Y}"
     generado = AHORA.strftime("%d/%m/%Y %H:%M")
-    payload  = json.dumps(datos, ensure_ascii=False)
-    payload_r = json.dumps(resumen, ensure_ascii=False)
+    # "<\/" evita que un "</script>" dentro de un comentario cierre el script
+    payload  = json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")
+    payload_r = json.dumps(resumen, ensure_ascii=False).replace("</", "<\\/")
 
     css = r"""
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -651,8 +670,8 @@ function pintarTemas(){
   $('temas').innerHTML=
     `<button class="tema" data-t="" aria-pressed="${temaSel===''}">
        <em>Todos los temas</em><b class="mono">${D.length}</b></button>`
-    +lista.map(([t,n])=>`<button class="tema" data-t="${t.replace(/"/g,'&quot;')}"
-       aria-pressed="${temaSel===t}"><em>${t}</em><b class="mono">${n}</b></button>`).join('');
+    +lista.map(([t,n])=>`<button class="tema" data-t="${esc(t)}"
+       aria-pressed="${temaSel===t}"><em>${esc(t)}</em><b class="mono">${n}</b></button>`).join('');
   $('temas').querySelectorAll('.tema').forEach(b=>b.onclick=()=>{
     temaSel = (temaSel===b.dataset.t) ? '' : b.dataset.t;
     pintarTemas(); render();});
@@ -695,23 +714,23 @@ function render(){
       h+=`<h3 class="dia" id="d-${k}">${fmtDia(d.fecha)}
           <b class="mono">${n}</b></h3>`;
       prev=k;}
-    const hora=new Date(d.fecha).toLocaleTimeString('es-ES',
-      {hour:'2-digit',minute:'2-digit'});
+    const hora=d.fecha_aprox?'<span title="El buzón solo indica «hace N días/horas»">≈</span>'
+      :new Date(d.fecha).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
     const on=marcados.has(d.url);
     h+=`<article class="it">
-      <button class="star" aria-pressed="${on}" data-u="${d.url}"
+      <button class="star" aria-pressed="${on}" data-u="${esc(d.url)}"
         title="${on?'Quitar de la selección':'Marcar para el programa'}"
         aria-label="${on?'Quitar de la selección':'Marcar para el programa'}"
         >${on?'★':'☆'}</button>
       <span class="hora mono">${hora}</span>
       <div class="cu ${d.animo}">
-        <h4 class="ti"><a href="${d.url}" target="_blank" rel="noopener">${d.titulo}</a></h4>
-        <p class="mt"><span>${d.tema}</span><span>${MOOD[d.animo]||d.animo}</span>
+        <h4 class="ti"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.titulo)}</a></h4>
+        <p class="mt"><span>${esc(d.tema)}</span><span>${MOOD[d.animo]||d.animo}</span>
           <span>${d.ultimo_ayto?'última palabra: Ayuntamiento':esc(d.autor)}</span>
           ${d.n_comentarios>1?`<span class="mono">${d.n_comentarios} mensajes · ${d.n_participantes} personas</span>`:''}
           ${d.reactivado?'<span class="react">vuelve a escribir</span>':''}
           ${d.respuesta_ayto?'<span class="resp">respondido</span>':''}</p>
-        ${d.extracto?`<p class="ex">${d.extracto}</p>`:''}
+        ${d.extracto?`<p class="ex">${esc(d.extracto)}</p>`:''}
       </div></article>`;}
   $('lista').innerHTML=h;
   $('lista').querySelectorAll('.star').forEach(b=>b.onclick=()=>{
@@ -766,7 +785,7 @@ function pintarResumen(){
   /* Vuelven a escribir tras la respuesta */
   const re=D.filter(d=>d.reactivado).sort((a,b)=>b.n_participantes-a.n_participantes
     ||b.n_comentarios-a.n_comentarios);
-  const h2=re.length?`<ol>`+re.slice(0,7).map(d=>`<li><em><a href="${d.url}"
+  const h2=re.length?`<ol>`+re.slice(0,7).map(d=>`<li><em><a href="${esc(d.url)}"
       target="_blank" rel="noopener">${esc(d.titulo)}</a>
       <small>${esc(d.tema)} · ${esc(d.autor)}</small></em>
       <span class="n mono">${d.n_comentarios} msj</span></li>`).join('')+`</ol>`

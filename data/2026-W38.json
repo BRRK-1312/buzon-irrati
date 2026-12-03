@@ -19,7 +19,8 @@
 "autor": "hegoa",
 "fecha": "2026-09-14T08:33:13"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Señalización desgastada",
@@ -41,14 +42,15 @@
 "autor": "Speedy",
 "fecha": "2026-09-14T12:04:54"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "plaza desamparados esto ya es demasiado",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=382631&claveAsuntoGestorCom=816481&claveAreaCom=",
 "fecha": "2026-09-14T12:18:15",
 "animo": "muy_triste",
-"extracto": "es un asco y una auténtica verg&uuml;enza tener que ver esto en el centro de Vitoria en la plaza de desamparados al lado del Corte Inglés sois capaces de...",
+"extracto": "es un asco y una auténtica vergüenza tener que ver esto en el centro de Vitoria en la plaza de desamparados al lado del Corte Inglés sois capaces de...",
 "respuesta_ayto": false,
 "tema": "Personas en situación de vulnerabilidad social",
 "area": "Servicios sociales",
@@ -63,7 +65,8 @@
 "autor": "ehu",
 "fecha": "2026-09-14T12:18:15"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Canalón que cubre unos cables roto.",
@@ -85,7 +88,8 @@
 "autor": "I.E.R.",
 "fecha": "2026-09-14T12:39:27"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Puertas accesibles.",
@@ -107,7 +111,8 @@
 "autor": "I.E.R.",
 "fecha": "2026-09-09T08:14:42"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Marcas Viales Goikolarra",
@@ -133,7 +138,8 @@
 "autor": "Marcas",
 "fecha": "2026-09-14T14:26:01"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Página web: Estación de Autobuses - Servicios de la Estación",
@@ -155,7 +161,8 @@
 "autor": "E.M.A.",
 "fecha": "2026-09-14T15:04:33"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Página web: Realizada la tercera ronda de adjudicación del sorteo de actividades de centros cívicos. Pago hasta el 14 de septiembre",
@@ -181,7 +188,8 @@
 "autor": "Sorteo actividades nada equitativo",
 "fecha": "2026-09-14T18:21:38"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Viviendas propiedad del Ayuntamiento de Vitoria",
@@ -207,7 +215,8 @@
 "autor": "Ayudemos a nuestros jóvenes",
 "fecha": "2026-09-14T20:28:23"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Higueras",
@@ -224,14 +233,15 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "señal nombre de calle",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=382772&claveAsuntoGestorCom=816711&claveAreaCom=",
 "fecha": "2026-09-15T10:37:50",
 "animo": "alegre",
-"extracto": "El nombre que se da a la calle pintor Díaz Olano está mal escrito ya que figura, Díaz de Olano, sobra el &ldquo;de&rdquo;",
+"extracto": "El nombre que se da a la calle pintor Díaz Olano está mal escrito ya que figura, Díaz de Olano, sobra el “de”",
 "respuesta_ayto": false,
 "tema": "Otros vía pública",
 "area": "Espacio público",
@@ -246,7 +256,8 @@
 "autor": "iñaki",
 "fecha": "2026-09-15T10:37:50"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Fuga agua",
@@ -268,7 +279,8 @@
 "autor": "j.p.",
 "fecha": "2026-09-13T07:13:26"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Mendicidad en supermercados",
@@ -290,7 +302,8 @@
 "autor": "L.O.",
 "fecha": "2026-09-15T11:38:49"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ruido toda la noche",
@@ -312,7 +325,8 @@
 "autor": "L.G.M.",
 "fecha": "2026-09-15T11:40:30"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Gafas con retrovisores",
@@ -354,7 +368,8 @@
 "autor": "Con miedo a ser atropellado",
 "fecha": "2026-09-15T13:47:51"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ratas y suciedad calle Txiribia",
@@ -376,7 +391,8 @@
 "autor": "M.B.F.",
 "fecha": "2026-09-15T14:01:50"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Cambio titular vivienda",
@@ -398,7 +414,8 @@
 "autor": "R.M.",
 "fecha": "2026-09-14T12:34:38"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Obras ilegales en la discoteca Flamingo",
@@ -420,7 +437,8 @@
 "autor": "M.M.G.",
 "fecha": "2026-09-15T17:47:12"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Mendicidad en las calles",
@@ -446,7 +464,8 @@
 "autor": "M.P.S.",
 "fecha": "2026-09-15T18:12:46"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Vestuarios verano Mendizorroza",
@@ -468,7 +487,8 @@
 "autor": "Pam",
 "fecha": "2026-09-15T23:34:52"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Peligro caída muro terraza a vía pública",
@@ -485,7 +505,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Agua.",
@@ -507,7 +528,8 @@
 "autor": "M.C.G.",
 "fecha": "2026-09-16T09:09:11"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Plazas libres en actividades",
@@ -529,7 +551,8 @@
 "autor": "F.D.M.",
 "fecha": "2026-09-16T10:26:56"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Inscrpcion sin sorteo Bizan",
@@ -551,7 +574,8 @@
 "autor": "I.R.I.",
 "fecha": "2026-09-16T11:44:46"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Mal sorteo de actividades en centros cívicos",
@@ -573,7 +597,8 @@
 "autor": "I.L.",
 "fecha": "2026-09-16T11:43:41"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Mala gestión en sorteo de actividades",
@@ -595,7 +620,8 @@
 "autor": "E.D.",
 "fecha": "2026-09-16T11:48:16"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Tranvia a Zabalgana - Transbordos",
@@ -617,7 +643,8 @@
 "autor": "A.G.",
 "fecha": "2026-09-16T13:32:41"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Señalización carriles confusa",
@@ -639,7 +666,8 @@
 "autor": "A.B.B.",
 "fecha": "2026-09-16T14:17:45"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Contaminación acústica continuada y molestias en Gardelegui",
@@ -669,7 +697,8 @@
 "autor": "Am",
 "fecha": "2026-09-16T16:50:52"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ripa esparcida alrededor de los contenedores de reciclaje textil",
@@ -691,7 +720,8 @@
 "autor": "U.T.",
 "fecha": "2026-09-16T13:22:03"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Alta velocidad en Zumabide (primer tramo)",
@@ -713,7 +743,8 @@
 "autor": "D.B",
 "fecha": "2026-09-09T09:39:09"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Piscina Abetxuko",
@@ -735,7 +766,8 @@
 "autor": "E .E.",
 "fecha": "2026-09-17T10:16:17"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "contenedores",
@@ -757,7 +789,8 @@
 "autor": "Arizteiz",
 "fecha": "2026-09-16T11:43:02"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bidegorriak - seinalizazioa / Carriles bici - señalización",
@@ -779,7 +812,8 @@
 "autor": "J.L.A.",
 "fecha": "2026-09-17T08:52:59"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ocupación repetida de carril bici",
@@ -801,7 +835,8 @@
 "autor": "m.",
 "fecha": "2026-09-16T15:31:08"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Sorteos actividades",
@@ -823,7 +858,8 @@
 "autor": "JSM",
 "fecha": "2026-09-17T11:33:41"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "RESIDUOS",
@@ -849,7 +885,8 @@
 "autor": "ciudadano",
 "fecha": "2026-09-17T11:35:34"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Cruce perrera hacia carretera de parque de Armentia-Ezkibel",
@@ -875,7 +912,8 @@
 "autor": "A.J.",
 "fecha": "2026-09-04T11:55:48"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Abandono Portal de Legutiano",
@@ -897,7 +935,8 @@
 "autor": "m...",
 "fecha": "2026-09-17T12:05:23"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Riesgo para peatones en calle Florida",
@@ -919,7 +958,8 @@
 "autor": "A.D.M.",
 "fecha": "2026-09-02T22:31:28"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Paso de peatones peligroso en Lakuabizkarra",
@@ -936,7 +976,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Bolardos protectores de tráfico, rotos",
@@ -958,7 +999,8 @@
 "autor": "C.L.R.",
 "fecha": "2026-09-10T08:38:23"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "TERRAZA PEGADA A FACHADA",
@@ -984,7 +1026,8 @@
 "autor": "Hijaharta",
 "fecha": "2026-09-17T14:02:29"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Apertura contenedor orgánico",
@@ -1010,7 +1053,8 @@
 "autor": "Cansada de que no nos hagan caso",
 "fecha": "2026-09-17T14:07:46"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ratas calle La Paloma 7",
@@ -1032,7 +1076,8 @@
 "autor": "M.L.Y.",
 "fecha": "2026-09-17T14:35:20"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ratas calle Viena 6 en adelante",
@@ -1054,7 +1099,8 @@
 "autor": "R.F.R.",
 "fecha": "2026-09-15T22:03:28"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "calle naciones unidas pablo picasso",
@@ -1076,7 +1122,8 @@
 "autor": "Usuario habitual",
 "fecha": "2026-09-17T23:07:53"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Falta de continuidad Bicicarril y Cruce peligroso",
@@ -1098,7 +1145,8 @@
 "autor": "Aleja",
 "fecha": "2026-09-18T08:27:18"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bruno Villarreal",
@@ -1124,7 +1172,8 @@
 "autor": "I.P.M.",
 "fecha": "2026-09-18T08:43:25"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "PROVISIÓN 2026",
@@ -1146,7 +1195,8 @@
 "autor": "JC",
 "fecha": "2026-09-11T17:17:54"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Apertura del contenedor de recogida selectiva de fracción orgánica",
@@ -1168,7 +1218,8 @@
 "autor": "J.A.A.L.",
 "fecha": "2026-09-18T11:12:40"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ope banda de musica",
@@ -1190,7 +1241,8 @@
 "autor": "J.I.C.",
 "fecha": "2026-09-15T14:08:19"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "PERROS",
@@ -1212,7 +1264,8 @@
 "autor": "J.A.",
 "fecha": "2026-09-11T13:49:03"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Venta entradas Festival internacional de teatro",
@@ -1234,7 +1287,8 @@
 "autor": "A.P.O.",
 "fecha": "2026-09-16T12:30:06"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Mal funcionamiento en venta entradas teatro",
@@ -1256,7 +1310,8 @@
 "autor": "A.O.F.",
 "fecha": "2026-09-16T18:15:01"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "daños en carril bici",
@@ -1278,7 +1333,8 @@
 "autor": "A.Q.R.",
 "fecha": "2026-09-18T14:12:43"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Venta entradas Festival internacional de teatro",
@@ -1300,14 +1356,15 @@
 "autor": "A.P.O.",
 "fecha": "2026-09-16T10:53:26"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "PISCINA INTERIOR MENDIZORROZA (50m)",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=382454&claveAsuntoGestorCom=816277&claveAreaCom=",
 "fecha": "2026-09-18T14:22:35",
 "animo": "normal",
-"extracto": "Hola, &iquest;Alguna respuesta? Es más adecuado para el disfrute de los usuarios disponer de 20 calles libres para nadar, en vez de 10...",
+"extracto": "Hola, ¿Alguna respuesta? Es más adecuado para el disfrute de los usuarios disponer de 20 calles libres para nadar, en vez de 10...",
 "respuesta_ayto": false,
 "tema": "Instalaciones deportivas",
 "area": "Deportes",
@@ -1326,14 +1383,15 @@
 "autor": "E.L.C.",
 "fecha": "2026-09-18T14:22:35"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bicicleta abandonada",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383214&claveAsuntoGestorCom=817465&claveAreaCom=",
 "fecha": "2026-09-18T16:00:08",
 "animo": "normal",
-"extracto": "Bicicleta abandonada en aparcabicis de la Calle Gorbea 18. Es dif&igrave;cil encontrar aparcamiento en esa zona por favor, retiren las bicis que ocupan...",
+"extracto": "Bicicleta abandonada en aparcabicis de la Calle Gorbea 18. Es difìcil encontrar aparcamiento en esa zona por favor, retiren las bicis que ocupan...",
 "respuesta_ayto": false,
 "tema": "Retirada de vehículos",
 "area": "Movilidad y transporte",
@@ -1348,7 +1406,8 @@
 "autor": "D.S.M.",
 "fecha": "2026-09-18T16:00:08"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ocupación Cantón.Anorbin",
@@ -1370,7 +1429,8 @@
 "autor": "N.M.M.",
 "fecha": "2026-09-18T17:05:50"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Victoria Kent circulación en un solo sentido",
@@ -1392,7 +1452,8 @@
 "autor": "N.G.I.",
 "fecha": "2026-09-18T19:13:49"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "terrazas de bares en. via publica",
@@ -1414,7 +1475,8 @@
 "autor": "kepa",
 "fecha": "2026-09-19T15:57:05"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Claudicar",
@@ -1480,7 +1542,8 @@
 "autor": "T.D.A.",
 "fecha": "2026-09-19T20:53:33"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Feria del libro",
@@ -1502,14 +1565,15 @@
 "autor": "B.S.C.",
 "fecha": "2026-09-20T12:33:13"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Sorteo",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383277&claveAsuntoGestorCom=817528&claveAreaCom=",
 "fecha": "2026-09-20T13:24:05",
 "animo": "triste",
-"extracto": "&iquest;Lo lógico no sería que a quien le haya tocado una plaza en el primer sorteo no opte al segundo sorteo y así con el tercero? En la lotería se sacan...",
+"extracto": "¿Lo lógico no sería que a quien le haya tocado una plaza en el primer sorteo no opte al segundo sorteo y así con el tercero? En la lotería se sacan...",
 "respuesta_ayto": false,
 "tema": "Instalaciones deportivas",
 "area": "Deportes",
@@ -1528,14 +1592,15 @@
 "autor": "MR",
 "fecha": "2026-09-20T13:24:05"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Pista de Hielo BAKH",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383287&claveAsuntoGestorCom=817538&claveAreaCom=",
 "fecha": "2026-09-20T14:19:05",
 "animo": "muy_triste",
-"extracto": "Dos partidos suspendidos temporalmente debido a una caida de corriente en el alumbrado de la pista. Es una verg&uuml;enza lo mal que se cuidan los...",
+"extracto": "Dos partidos suspendidos temporalmente debido a una caida de corriente en el alumbrado de la pista. Es una vergüenza lo mal que se cuidan los...",
 "respuesta_ayto": false,
 "tema": "Instalaciones deportivas",
 "area": "Deportes",
@@ -1550,7 +1615,8 @@
 "autor": "A.H",
 "fecha": "2026-09-20T14:19:05"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ruido en Lorenzo Prestamero n1",
@@ -1572,6 +1638,7 @@
 "autor": "Queremos descansar",
 "fecha": "2026-09-20T22:58:53"
 }
-]
+],
+"fecha_aprox": false
 }
 ]

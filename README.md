@@ -1,35 +1,46 @@
 # Buzón Ciudadano · Herramienta para radio
 
 Recoge los comentarios del Buzón Ciudadano de Vitoria-Gasteiz de los últimos
-días y los publica como página web consultable.
+días y los publica como página web consultable, para preparar el programa
+BUZON ZIUDADANO (Hala Bedi irratia).
 
-**URL de la herramienta:** `https://TU_USUARIO.github.io/buzon-radio/`
-
-## Puesta en marcha (una vez)
-
-1. Crea un repositorio llamado `buzon-radio` y sube estos archivos.
-2. **Settings → Actions → General → Workflow permissions** → marca
-   *Read and write permissions* → Save.
-3. **Actions → Actualizar Buzón → Run workflow** → Run.
-   Tarda unos minutos (recorre todos los temas del buzón).
-4. **Settings → Pages** → Source: *Deploy from a branch*, rama `gh-pages`,
-   carpeta `/ (root)` → Save.
-
-Tras el primer despliegue la URL queda fija.
+**URL de la herramienta:** https://brrk-1312.github.io/buzon-irrati/
 
 ## Uso
 
-- **Actualizar cuando quieras:** Actions → Run workflow. Puedes indicar
-  cuántos días hacia atrás quieres (7 por defecto).
-- **Actualización automática:** cada día a las 8:00. Para desactivarla,
-  borra el bloque `schedule` de `.github/workflows/scrape.yml`.
+- **Actualización automática:** dos veces al día, con los datos listos hacia
+  las 7:00 y las 17:00 en invierno (8:00 y 18:00 en verano).
+- **Actualizar cuando quieras:** Actions → *Actualizar Buzón* → Run workflow.
+  Puedes indicar cuántos días hacia atrás quieres (7 por defecto).
 
 ## Cómo funciona
 
 El buzón organiza los comentarios en áreas (Espacio público, Movilidad…) y
 dentro de cada una en temas concretos (Alumbrado público, Zonas verdes…).
-El script descubre todos los temas automáticamente, recorre sus asuntos y
-se detiene al llegar a comentarios más antiguos que el período pedido.
+`scripts/scrape.py` descubre todos los temas, recorre sus asuntos hasta
+llegar al período pedido, lee los hilos con varios mensajes y genera
+`docs/index.html`, que GitHub Actions publica en Pages.
 
-La página resultante agrupa los comentarios por día y permite filtrar por
-área, por estado de ánimo y por texto libre.
+La página agrupa los comentarios por día y permite filtrar por tema, estado
+de ánimo y texto libre, marcar comentarios para el programa y copiarlos.
+
+## Histórico
+
+Cada ejecución guarda los asuntos en `data/AAAA-Www.json` (una entrada por
+hilo y semana ISO). Con eso la página compara cada tema con el período
+anterior y con la media de las 4 semanas previas, y cuenta quién escribe más.
+`data/_cobertura.json` indica desde cuándo el histórico está completo.
+
+Cuando el buzón solo dice «hace N días/horas», la hora no se conoce: el
+script intenta leerla dentro del hilo y, si no puede, guarda
+`"fecha_aprox": true` y la página muestra `≈` en lugar de la hora.
+
+`scripts/limpiar_historico.py` es una limpieza única (dic. 2026) que quitó
+las copias repetidas que generaban las versiones anteriores del scraper.
+
+## Puesta en marcha desde cero
+
+1. **Settings → Actions → General → Workflow permissions** → *Read and
+   write permissions*.
+2. **Settings → Pages** → Source: *GitHub Actions*.
+3. **Actions → Actualizar Buzón → Run workflow**.

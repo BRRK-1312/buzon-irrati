@@ -4,7 +4,7 @@
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=381879&claveAsuntoGestorCom=815450&claveAreaCom=",
 "fecha": "2026-09-07T09:31:52",
 "animo": "normal",
-"extracto": "Como vecina del barrio de Ariznabarra, me uno a las quejas y propuesta de mi &ldquo;vecino&rdquo;&hellip; Los horarios del DJ desde el jueves noche, hasta altas...",
+"extracto": "Como vecina del barrio de Ariznabarra, me uno a las quejas y propuesta de mi “vecino”… Los horarios del DJ desde el jueves noche, hasta altas...",
 "respuesta_ayto": false,
 "tema": "Otros ocio y cultura",
 "area": "Ocio y cultura",
@@ -23,7 +23,8 @@
 "autor": "L.D.L.",
 "fecha": "2026-09-07T09:31:52"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Falta de puntos de venta de agua/bebidas en Ataria",
@@ -45,7 +46,8 @@
 "autor": "N.",
 "fecha": "2026-09-02T13:47:51"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Huerta urbana Salburua",
@@ -67,7 +69,8 @@
 "autor": "V",
 "fecha": "2026-09-01T12:54:17"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Subida a Olárizu",
@@ -89,7 +92,8 @@
 "autor": "N.Z.M.",
 "fecha": "2026-08-31T10:32:49"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "TRANVIA",
@@ -111,7 +115,8 @@
 "autor": "P.C.B.",
 "fecha": "2026-09-07T09:56:11"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Felicitación impulsor de la reforma de la acera Elvira Zulueta",
@@ -133,14 +138,15 @@
 "autor": "m.",
 "fecha": "2026-09-07T09:30:56"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Para cuando un edificio en el centro para las personas jóvenes?",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=381898&claveAsuntoGestorCom=815472&claveAreaCom=",
 "fecha": "2026-09-07T10:34:52",
 "animo": "muy_triste",
-"extracto": "Hace unos dias, escribi al buzón y se me olvidó dirigir el escrito a la CORPORACI&Oacute;N . Hemos leído en la prensa, que la oficina municipal de...",
+"extracto": "Hace unos dias, escribi al buzón y se me olvidó dirigir el escrito a la CORPORACIÓN . Hemos leído en la prensa, que la oficina municipal de...",
 "respuesta_ayto": false,
 "tema": "Información y asesoramiento para jóvenes",
 "area": "Información y atención ciudadana",
@@ -155,7 +161,8 @@
 "autor": "M.L.S.",
 "fecha": "2026-09-07T10:34:52"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Disponibilidad de las conferencias de Periodismo a pie de calle 2026",
@@ -177,7 +184,8 @@
 "autor": "J.M.M.",
 "fecha": "2026-09-07T12:49:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "SITUACION DE PANTEON FAMILIAR",
@@ -199,7 +207,8 @@
 "autor": "A.V.M.",
 "fecha": "2026-09-07T13:01:41"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "campanas",
@@ -221,7 +230,8 @@
 "autor": "SG",
 "fecha": "2026-09-07T20:17:36"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Plaga de palomas",
@@ -247,7 +257,8 @@
 "autor": "V.R.S.",
 "fecha": "2026-09-04T08:47:54"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Plaga de palomas",
@@ -269,7 +280,8 @@
 "autor": "V.R.",
 "fecha": "2026-09-04T08:32:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Asentamiento Calle Oñate",
@@ -295,7 +307,8 @@
 "autor": "hasta cuándo",
 "fecha": "2026-09-08T08:15:38"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "CAOS EN LA INAUGURACIÓN DE LAS OBRAS DEL TRANVÍA",
@@ -321,7 +334,8 @@
 "autor": "INDIGNADOS",
 "fecha": "2026-09-08T08:14:20"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Banda municipal",
@@ -343,7 +357,8 @@
 "autor": "J.B.T.",
 "fecha": "2026-09-08T10:15:03"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Plazas actividades polideportivo landazuri",
@@ -369,7 +384,8 @@
 "autor": "M...",
 "fecha": "2026-09-08T11:19:12"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Falta de entrega del pienso del ayuntamiento para los gatos de colonia",
@@ -386,7 +402,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Entrega pienso años 25 y 26",
@@ -403,7 +420,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "ropa tendida en las fachadas",
@@ -425,14 +443,15 @@
 "autor": "d.u.",
 "fecha": "2026-09-08T13:56:58"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Baden deteriorado",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=380648&claveAsuntoGestorCom=813939&claveAreaCom=",
 "fecha": "2026-09-08T18:17:05",
 "animo": "muy_triste",
-"extracto": "DOS SEMANAS DESPU&Eacute;S Y EL BADEN SIGUE SIN REPARARSE!! SOIS UNOS SINVERG&Uuml;ENZAS, NO TEN&Eacute;IS OTRO NOMBRE.",
+"extracto": "DOS SEMANAS DESPUÉS Y EL BADEN SIGUE SIN REPARARSE!! SOIS UNOS SINVERGÜENZAS, NO TENÉIS OTRO NOMBRE.",
 "respuesta_ayto": true,
 "tema": "Señalización y balizamiento",
 "area": "Movilidad y transporte",
@@ -455,7 +474,8 @@
 "autor": "Jon",
 "fecha": "2026-09-08T18:17:05"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Padre Orbiso, empieza el curso y a vueltas con las farolas",
@@ -477,7 +497,8 @@
 "autor": "Vecino",
 "fecha": "2026-09-09T08:50:48"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "CABLES DE ELECTRICIDAD PELIGROSOS",
@@ -499,7 +520,8 @@
 "autor": "cables peligrosos en la vía pública",
 "fecha": "2026-09-09T11:01:33"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Tala de arboles por el Tranvia",
@@ -521,7 +543,8 @@
 "autor": "L.I.S.",
 "fecha": "2026-09-09T11:37:15"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Sala de encuentro en San Martín",
@@ -543,7 +566,8 @@
 "autor": "LL",
 "fecha": "2026-09-09T14:04:07"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Rocodromo barrio de Ibaiondo",
@@ -565,7 +589,8 @@
 "autor": "N.S.",
 "fecha": "2026-09-09T14:16:28"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Lonjas ocupadas por delincuentes",
@@ -587,7 +612,8 @@
 "autor": "E.A.F.",
 "fecha": "2026-09-09T18:13:48"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Gente en soportales de Amizcarra 5",
@@ -617,7 +643,8 @@
 "autor": "M.Y.",
 "fecha": "2026-09-10T08:48:06"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ostalaritzako komunak",
@@ -639,7 +666,8 @@
 "autor": "J.L.A.",
 "fecha": "2026-09-10T09:53:20"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Degradación en Plaza Santa Bárbara",
@@ -665,14 +693,15 @@
 "autor": "v.c.v.",
 "fecha": "2026-09-10T09:59:33"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Recorrido Mojones 2026",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=382298&claveAsuntoGestorCom=816029&claveAreaCom=",
 "fecha": "2026-09-10T10:14:15",
 "animo": "normal",
-"extracto": "&iquest;Que recorrido es correcto?",
+"extracto": "¿Que recorrido es correcto?",
 "respuesta_ayto": false,
 "tema": "Otros ocio y cultura",
 "area": "Ocio y cultura",
@@ -687,7 +716,8 @@
 "autor": "S.M.I.",
 "fecha": "2026-09-10T10:14:15"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Préstamo de libros bibliotecas",
@@ -709,7 +739,8 @@
 "autor": "A.L.",
 "fecha": "2026-09-10T12:11:05"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Sorteo de actividad y pago",
@@ -731,7 +762,8 @@
 "autor": "S.B.B.",
 "fecha": "2026-09-08T19:39:43"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Sorteo actividades deportivas",
@@ -753,7 +785,8 @@
 "autor": "Silvia",
 "fecha": "2026-09-07T07:49:56"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Aire acondicionado en fachada protegida",
@@ -775,7 +808,8 @@
 "autor": "M.M.M.",
 "fecha": "2026-09-10T18:27:44"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Halcones",
@@ -809,7 +843,8 @@
 "autor": "D.A.P.O.",
 "fecha": "2026-09-08T15:23:11"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Página web: Bases del sorteo para la adjudicación de plazas en las actividades municipales",
@@ -831,7 +866,8 @@
 "autor": "Ednok Oblak",
 "fecha": "2026-09-11T08:50:14"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Espaloi baterako seinalizazioa",
@@ -853,7 +889,8 @@
 "autor": "N.M.S.",
 "fecha": "2026-09-10T14:22:38"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ratas en colegio",
@@ -875,7 +912,8 @@
 "autor": "l.b.T.",
 "fecha": "2026-09-11T08:46:18"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Alcantarilla cegada hace tiempo",
@@ -897,14 +935,15 @@
 "autor": "J.Z.P.",
 "fecha": "2026-09-10T11:11:17"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "YA EMPIEZA EL RUIDO INSOPORTABLE DE ARQUETAS EN CALLE INDEPENDENCIA 1 Y 3",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=382497&claveAsuntoGestorCom=816330&claveAreaCom=",
 "fecha": "2026-09-12T08:57:50",
 "animo": "muy_triste",
-"extracto": "Sábado a las 8 de la mañana y ya están las arquetas del 1 y 3 de Independencia haciendo CLON CLON CLON!!!! NO TEN&Eacute;IS VERG&Uuml;ENZA!!!! Os cuela ETS una... Hasta los",
+"extracto": "Sábado a las 8 de la mañana y ya están las arquetas del 1 y 3 de Independencia haciendo CLON CLON CLON!!!! NO TENÉIS VERGÜENZA!!!! Os cuela ETS una... Hasta los",
 "respuesta_ayto": false,
 "tema": "Contaminación",
 "area": "Medio ambiente y sostenibilidad",
@@ -919,7 +958,8 @@
 "autor": "Hasta los huevis",
 "fecha": "2026-09-12T08:57:50"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "y los mayores pagamos o nos quedamos sin aprender",
@@ -941,7 +981,8 @@
 "autor": "B.A.D.",
 "fecha": "2026-09-12T22:10:26"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bicicletas abandonadas",
@@ -963,7 +1004,8 @@
 "autor": "I.G.H.",
 "fecha": "2026-09-13T08:38:03"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Océano Atlántico 25 bici infantil abandonada",
@@ -985,7 +1027,8 @@
 "autor": "M.C.A.",
 "fecha": "2026-09-13T11:46:08"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Vehículos abandonados calle Océano Atlántico",
@@ -1011,7 +1054,8 @@
 "autor": "X.X.X.",
 "fecha": "2026-09-13T12:57:30"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Sorteo actividades ayuntamiento",
@@ -1037,6 +1081,7 @@
 "autor": "A.A.C.",
 "fecha": "2026-09-13T19:20:57"
 }
-]
+],
+"fecha_aprox": false
 }
 ]

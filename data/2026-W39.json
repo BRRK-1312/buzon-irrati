@@ -19,7 +19,8 @@
 "autor": "Iker",
 "fecha": "2026-09-21T04:38:01"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Suelo levantado canchas Gabriela Mistral.",
@@ -36,7 +37,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Baldosa levantada",
@@ -53,7 +55,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Escaleras en mal estado",
@@ -70,7 +73,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Baldosa levantada",
@@ -87,7 +91,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Suelo de los columpios del Prado",
@@ -109,7 +114,8 @@
 "autor": "G.M.B.",
 "fecha": "2026-09-21T08:35:11"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Vandalismo en Zabalgana, señales rotas y falta de mantenimiento",
@@ -126,7 +132,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "barco pirata descuidado",
@@ -143,7 +150,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Peligro",
@@ -160,7 +168,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Área juegos 076 San Martín",
@@ -177,7 +186,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Soporte de aparcabicis suelto",
@@ -194,7 +204,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "terrazas en vía publica",
@@ -220,7 +231,8 @@
 "autor": "G.Z.P.",
 "fecha": "2026-09-21T08:46:01"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "MATERIAL TXOSNAS VITORIA",
@@ -242,7 +254,8 @@
 "autor": "M.A.B.",
 "fecha": "2026-09-21T08:58:52"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Falta de Iluminación de Aguirrelanda al puente de Abetxuko",
@@ -264,7 +277,8 @@
 "autor": "Milda",
 "fecha": "2026-09-21T09:01:30"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Pintadas en el barrio de Abetxuko",
@@ -286,7 +300,8 @@
 "autor": "J",
 "fecha": "2026-09-21T09:01:45"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Riego jardines calle Belate",
@@ -308,7 +323,8 @@
 "autor": "P.G.N.",
 "fecha": "2026-09-21T08:21:11"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Fuga riego automático Plaza Anaheim",
@@ -325,14 +341,15 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Conciertos en la calle",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383319&claveAsuntoGestorCom=817570&claveAreaCom=",
 "fecha": "2026-09-21T09:10:51",
 "animo": "muy_triste",
-"extracto": "Totalmente de acuerdo con estas quejas, es una verg&uuml;enza, en lakuabizkarra tb lo sufrimos por vender 4 cervezas más ni podemos descansar en nuestras...",
+"extracto": "Totalmente de acuerdo con estas quejas, es una vergüenza, en lakuabizkarra tb lo sufrimos por vender 4 cervezas más ni podemos descansar en nuestras...",
 "respuesta_ayto": false,
 "tema": "Ocupación de la vía pública",
 "area": "Espacio público",
@@ -355,7 +372,8 @@
 "autor": "ciudadano",
 "fecha": "2026-09-21T09:10:51"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Asfaltado urgente",
@@ -377,7 +395,8 @@
 "autor": "J.U.U.",
 "fecha": "2026-09-21T09:23:45"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Puntos de carga de EV en Zaramaga",
@@ -399,14 +418,15 @@
 "autor": "S.M.G.",
 "fecha": "2026-09-21T09:42:21"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bicicletas abandonas desde hace años",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383328&claveAsuntoGestorCom=817579&claveAreaCom=",
 "fecha": "2026-09-21T09:43:07",
 "animo": "muy_triste",
-"extracto": "ASUNTO: Solicitud de retirada de bicicletas abandonadas en el aparcabicis de la Calle Cuadrilla de Laguardia &ndash; Rioja Alavesa 50-52 Las...",
+"extracto": "ASUNTO: Solicitud de retirada de bicicletas abandonadas en el aparcabicis de la Calle Cuadrilla de Laguardia – Rioja Alavesa 50-52 Las...",
 "respuesta_ayto": false,
 "tema": "Retirada de vehículos",
 "area": "Movilidad y transporte",
@@ -421,7 +441,8 @@
 "autor": "Y.A.D.",
 "fecha": "2026-09-21T09:43:07"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Señalización y marcaje vial",
@@ -443,7 +464,8 @@
 "autor": "Alberto",
 "fecha": "2026-09-21T09:44:51"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "No hay seguridad ni vial ni seguridad",
@@ -460,7 +482,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Riders desbocados",
@@ -490,7 +513,8 @@
 "autor": "Con miedo a ser atropellado",
 "fecha": "2026-09-21T09:47:31"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "BOLARDO METÁLICO ARRANCADO",
@@ -512,7 +536,8 @@
 "autor": "Bicicletero",
 "fecha": "2026-09-21T07:23:19"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "TRÁFICO",
@@ -534,14 +559,15 @@
 "autor": "F.R.V.",
 "fecha": "2026-09-21T09:56:06"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Asfaltado Parking Jacinto Benavente",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383336&claveAsuntoGestorCom=817587&claveAreaCom=",
 "fecha": "2026-09-21T10:00:45",
 "animo": "triste",
-"extracto": "Se ha informado que este año o el que viene. Se asfaltara el parking situado en Jacinto Benavente junto al colegio &Aacute;ngel Ganivet. Solicito que...",
+"extracto": "Se ha informado que este año o el que viene. Se asfaltara el parking situado en Jacinto Benavente junto al colegio Ángel Ganivet. Solicito que...",
 "respuesta_ayto": false,
 "tema": "Obras en vía pública",
 "area": "Espacio público",
@@ -556,14 +582,15 @@
 "autor": "A.O.",
 "fecha": "2026-09-21T10:00:45"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Conciertos Vía Pública",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383337&claveAsuntoGestorCom=817588&claveAreaCom=",
 "fecha": "2026-09-21T10:01:08",
 "animo": "triste",
-"extracto": "Lo de este Ayuntamiento es de verg&uuml;enza , conciertos infames en la vía pública , concretamente ahora mismo en canton de anorbin, desde las siete de...",
+"extracto": "Lo de este Ayuntamiento es de vergüenza , conciertos infames en la vía pública , concretamente ahora mismo en canton de anorbin, desde las siete de...",
 "respuesta_ayto": false,
 "tema": "Ocupación de la vía pública",
 "area": "Espacio público",
@@ -578,7 +605,8 @@
 "autor": "N.M.M.",
 "fecha": "2026-09-21T10:01:08"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "CALLE ALIBARRA - SIGUE DESTROZADA",
@@ -600,7 +628,8 @@
 "autor": "E.L.C.",
 "fecha": "2026-09-21T10:01:14"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Concierto en Vía pública.",
@@ -622,7 +651,8 @@
 "autor": "C.O.A.",
 "fecha": "2026-09-21T10:01:38"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Cojín berlinés roto en Luis Olariaga",
@@ -656,7 +686,8 @@
 "autor": "A.J.",
 "fecha": "2026-09-21T10:02:23"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bicis abandonadas",
@@ -678,7 +709,8 @@
 "autor": "L.U.i.",
 "fecha": "2026-09-21T10:06:26"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Fuente de plz del hospital",
@@ -700,7 +732,8 @@
 "autor": "M.P.R.",
 "fecha": "2026-09-21T09:01:18"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Árbol delante del Centro Cívico Lakua",
@@ -722,7 +755,8 @@
 "autor": "Árbol",
 "fecha": "2026-09-21T09:19:40"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Landatxo Kiroldegiko sareak",
@@ -744,7 +778,8 @@
 "autor": "Ni",
 "fecha": "2026-09-21T10:44:13"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Plaga mosquitos Parque del Norte",
@@ -761,7 +796,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Oreitiasolo parece un desguace",
@@ -783,7 +819,8 @@
 "autor": "M.B.V.",
 "fecha": "2026-09-21T11:44:23"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Mal sorteo de actividades",
@@ -805,7 +842,8 @@
 "autor": "M.D.D",
 "fecha": "2026-09-21T12:09:49"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "aparcamiento en san antonio kalea",
@@ -827,7 +865,8 @@
 "autor": "J.I.A.",
 "fecha": "2026-09-21T12:13:57"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Sorteo de actividades",
@@ -849,7 +888,8 @@
 "autor": "Y.R.M.",
 "fecha": "2026-09-21T12:23:09"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Parque en mal estado",
@@ -871,7 +911,8 @@
 "autor": "IAE",
 "fecha": "2026-09-21T12:15:16"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Columpio Vicente Goicoechea",
@@ -888,7 +929,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Parque infantil 132 vandalizado",
@@ -910,7 +952,8 @@
 "autor": "M.A.J.",
 "fecha": "2026-09-21T12:29:09"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Mal estado parques de madera",
@@ -932,7 +975,8 @@
 "autor": "P.D.R.",
 "fecha": "2026-09-21T12:51:02"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Cristales en la plaza de Pº Iliada con Gabriel Mtnez",
@@ -954,7 +998,8 @@
 "autor": "P.D.R.",
 "fecha": "2026-09-21T12:59:32"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Dobles Filas Avenida Varsovia",
@@ -976,7 +1021,8 @@
 "autor": "X.A.B",
 "fecha": "2026-09-21T13:09:42"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Personas con baldes de agua.",
@@ -1006,7 +1052,8 @@
 "autor": "P.D.R.",
 "fecha": "2026-09-21T13:19:18"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Peligro en vía de salida por Armentia",
@@ -1028,7 +1075,8 @@
 "autor": "xulfami",
 "fecha": "2026-09-21T13:30:10"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Calle Iruña Veleia",
@@ -1050,7 +1098,8 @@
 "autor": "xulfami",
 "fecha": "2026-09-21T13:30:40"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Foto para Policía Cientifica",
@@ -1072,7 +1121,8 @@
 "autor": "Josefra",
 "fecha": "2026-09-21T13:46:31"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "GARAGE INUNDADO POR ROTURA DE TUBERIA DE AMVISA",
@@ -1094,7 +1144,8 @@
 "autor": "J.N.F.",
 "fecha": "2026-09-21T13:51:04"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Las Conchas a oscuras",
@@ -1116,7 +1167,8 @@
 "autor": "E.A.L.",
 "fecha": "2026-09-21T16:02:37"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Parque de Las Conchas (Sab Martin)",
@@ -1142,14 +1194,15 @@
 "autor": "E.A.L.",
 "fecha": "2026-09-21T16:06:26"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Columpios San Martín",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=381364&claveAsuntoGestorCom=814802&claveAreaCom=",
 "fecha": "2026-09-21T16:08:41",
 "animo": "muy_triste",
-"extracto": "Ejemplo e columpios adaptados a niños de 3-4 años, se aprecian ciertas diferencias con lo instalado por el consistorio. &iquest;Es tan difícil usar la...",
+"extracto": "Ejemplo e columpios adaptados a niños de 3-4 años, se aprecian ciertas diferencias con lo instalado por el consistorio. ¿Es tan difícil usar la...",
 "respuesta_ayto": true,
 "tema": "Mobiliario urbano",
 "area": "Espacio público",
@@ -1164,7 +1217,8 @@
 "autor": "E.A.L.",
 "fecha": "2026-09-21T16:08:41"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Patinetes electricos",
@@ -1190,7 +1244,8 @@
 "autor": "Con miedo a ser atropellado",
 "fecha": "2026-09-21T16:31:18"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bici abandonada en Avenida de los Huetos",
@@ -1212,7 +1267,8 @@
 "autor": "A.M.G.",
 "fecha": "2026-09-21T17:40:52"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bici abandonada en parking verde HUA",
@@ -1234,7 +1290,8 @@
 "autor": "A.M.G.",
 "fecha": "2026-09-21T17:48:13"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ríos Zabalgana",
@@ -1256,7 +1313,8 @@
 "autor": "DN",
 "fecha": "2026-09-21T18:49:11"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Limpieza en general",
@@ -1278,7 +1336,8 @@
 "autor": "V.G.",
 "fecha": "2026-09-21T19:02:31"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "BUENA RESPUESTA Y SOLUCIÓN",
@@ -1300,14 +1359,15 @@
 "autor": "Silvia",
 "fecha": "2026-09-21T19:45:39"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "ASUNTO: Solicitud de retirada de bicicletas abandonadas en el aparcabicis de la Calle Cuadrilla de Laguardia – Rioja Alavesa 50-52",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383439&claveAsuntoGestorCom=817691&claveAreaCom=",
 "fecha": "2026-09-21T19:47:06",
 "animo": "triste",
-"extracto": "Las vecinas de los números 50-52 de la Calle Cuadrilla de Laguardia &ndash; Rioja Alavesa venimos poniendo en conocimiento del Ayuntamiento y de la Policía...",
+"extracto": "Las vecinas de los números 50-52 de la Calle Cuadrilla de Laguardia – Rioja Alavesa venimos poniendo en conocimiento del Ayuntamiento y de la Policía...",
 "respuesta_ayto": false,
 "tema": "Retirada de vehículos",
 "area": "Movilidad y transporte",
@@ -1322,7 +1382,8 @@
 "autor": "Y.A.D.",
 "fecha": "2026-09-21T19:47:06"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "RUIDOS MOLESTOS CALLE SAN MIGUEL DE ATXA 1",
@@ -1344,7 +1405,8 @@
 "autor": "L.F.R.",
 "fecha": "2026-09-21T19:50:03"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Sorteo actividades a peor",
@@ -1366,7 +1428,8 @@
 "autor": "Cambio a peor, fraude",
 "fecha": "2026-09-21T20:05:39"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "ruido bastante fuerte zona michelin",
@@ -1388,7 +1451,8 @@
 "autor": "Javi",
 "fecha": "2026-09-21T21:25:12"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Guardias domingos 13:00 - 19:00",
@@ -1410,7 +1474,8 @@
 "autor": "Revisar",
 "fecha": "2026-09-22T00:16:19"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "4 santas bicicletas abandonadas en Plaza de Leizaola",
@@ -1432,7 +1497,8 @@
 "autor": "D.A.P.O.",
 "fecha": "2026-09-22T05:17:06"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bicicleta con sillita detrás",
@@ -1454,7 +1520,8 @@
 "autor": "D.A.P.O.",
 "fecha": "2026-09-22T05:26:13"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Cambio de horario sin previo aviso",
@@ -1480,7 +1547,8 @@
 "autor": "A.C.",
 "fecha": "2026-09-22T08:21:02"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Campaña urgente de retirada de bicicletas e implantación de matrículas",
@@ -1502,7 +1570,8 @@
 "autor": "L.U.I.",
 "fecha": "2026-09-22T08:26:46"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Postes y rampa",
@@ -1528,7 +1597,8 @@
 "autor": "Yo",
 "fecha": "2026-09-22T08:30:41"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Caquitas del perrito en la calle Larrabazterra número 3",
@@ -1550,7 +1620,8 @@
 "autor": "O.L.R.",
 "fecha": "2026-09-22T08:53:24"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ridículo señalizacion",
@@ -1572,7 +1643,8 @@
 "autor": "S.A.",
 "fecha": "2026-09-22T09:32:32"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Basura después de fiestas zaramaga",
@@ -1594,7 +1666,8 @@
 "autor": "V.V.",
 "fecha": "2026-09-22T08:47:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Suciedad",
@@ -1611,7 +1684,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Olarizu no tiene Gautxori",
@@ -1628,7 +1702,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Mala conexión con Arambizkarra",
@@ -1645,7 +1720,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Ampliar frecuencia y recorrido linea 11",
@@ -1662,7 +1738,8 @@
 "n_participantes": 10,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Noches sábado",
@@ -1679,7 +1756,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Horario línea 9",
@@ -1696,7 +1774,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "BEI A",
@@ -1713,7 +1792,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Tubisa linea 5",
@@ -1730,7 +1810,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Linea 11",
@@ -1752,7 +1833,8 @@
 "autor": "J.G.A.",
 "fecha": "2026-09-22T09:57:04"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Línea 6 Zabalgana",
@@ -1769,7 +1851,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Gautxori G2 Olárizu paradas 'morea'",
@@ -1786,7 +1869,8 @@
 "n_participantes": 7,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Bux",
@@ -1803,7 +1887,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Bux",
@@ -1820,7 +1905,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Suciedad",
@@ -1837,7 +1923,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "3 Patinadores electricos, 3.",
@@ -1859,7 +1946,8 @@
 "autor": "Josefra",
 "fecha": "2026-09-22T10:44:28"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ropa tirada por doquier",
@@ -1876,7 +1964,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "barredora calle gorbea",
@@ -1898,7 +1987,8 @@
 "autor": "a.m.",
 "fecha": "2026-09-22T10:57:59"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Los barrenderos se encargan de la limpieza de soportales?",
@@ -1915,7 +2005,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Suciedad infinita",
@@ -1932,7 +2023,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Hasta cuando tendremos maleza en las aceras",
@@ -1949,7 +2041,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "CARRILES BICIS LLENOS DE CASTAÑAS, ERIZOS Y HOJAS",
@@ -1966,7 +2059,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Green Capital o Pig Capital?",
@@ -1983,7 +2077,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Semáforos Beato Tomás de Zumárraga",
@@ -2009,7 +2104,8 @@
 "autor": "A.B.C.",
 "fecha": "2026-09-22T11:26:01"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Semáforo Henry Morton Stanley",
@@ -2031,7 +2127,8 @@
 "autor": "L.M.",
 "fecha": "2026-09-22T11:26:43"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "plaza juan ayala",
@@ -2053,7 +2150,8 @@
 "autor": "a.m.",
 "fecha": "2026-09-22T10:59:16"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Suciedad y botellas",
@@ -2070,7 +2168,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Parque de Borinbizkarra",
@@ -2092,7 +2191,8 @@
 "autor": "Diego",
 "fecha": "2026-09-22T10:42:23"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Parque de Borinbizkarra",
@@ -2114,7 +2214,8 @@
 "autor": "L.M.",
 "fecha": "2026-09-22T09:42:11"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ramas para sacarte un ojo",
@@ -2136,7 +2237,8 @@
 "autor": "E.A.L.",
 "fecha": "2026-09-22T09:35:21"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Arboles en carril bici",
@@ -2162,7 +2264,8 @@
 "autor": "Yo.",
 "fecha": "2026-09-22T11:33:29"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "SUCIEDAD CALLE FUEROS",
@@ -2179,7 +2282,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Falta de taxis y deficiencias graves en el servicio de Vitoria-Gasteiz",
@@ -2201,7 +2305,8 @@
 "autor": "AZ",
 "fecha": "2026-09-22T11:39:25"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Caseta abandonada",
@@ -2218,7 +2323,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Mantenimiento parques infantiles",
@@ -2240,7 +2346,8 @@
 "autor": "Y.P.B.",
 "fecha": "2026-09-22T12:20:30"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Formulario de marcha de la semana de movilidad no funciona",
@@ -2257,7 +2364,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Señalización/ barreras por zona peatonal de honduras",
@@ -2279,7 +2387,8 @@
 "autor": "C.B.J.",
 "fecha": "2026-09-22T12:36:04"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Caquitas del perrito en la calle Larrabazterra número 3",
@@ -2305,7 +2414,8 @@
 "autor": "O.L.R.",
 "fecha": "2026-09-22T13:34:21"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Baldosas sueltas",
@@ -2327,7 +2437,8 @@
 "autor": "La calle no se calla",
 "fecha": "2026-09-22T13:33:42"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Terrazas en judimendi",
@@ -2349,7 +2460,8 @@
 "autor": "Ooo",
 "fecha": "2026-09-22T13:39:25"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Iluminación parque de Arriaga",
@@ -2371,7 +2483,8 @@
 "autor": "La calle no se calla",
 "fecha": "2026-09-22T13:40:21"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Parque de Judimendi",
@@ -2393,7 +2506,8 @@
 "autor": "La calle no se calla",
 "fecha": "2026-09-22T13:42:08"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Los asientos reservados deben estar libres",
@@ -2415,7 +2529,8 @@
 "autor": "Hartos",
 "fecha": "2026-09-22T12:19:24"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bancos",
@@ -2437,7 +2552,8 @@
 "autor": "La calle no se calla",
 "fecha": "2026-09-22T13:42:52"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Perros sueltos",
@@ -2459,14 +2575,15 @@
 "autor": "La calle no se calla",
 "fecha": "2026-09-22T13:49:36"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Zona de las Universidades",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383534&claveAsuntoGestorCom=817828&claveAreaCom=",
 "fecha": "2026-09-22T13:50:02",
 "animo": "normal",
-"extracto": "- Piden arreglar los columpios de la zona de las universidades. &Aacute;rea 63 La calle no se",
+"extracto": "- Piden arreglar los columpios de la zona de las universidades. Área 63 La calle no se",
 "respuesta_ayto": false,
 "tema": "Mobiliario urbano",
 "area": "Espacio público",
@@ -2481,7 +2598,8 @@
 "autor": "La calle no se calla",
 "fecha": "2026-09-22T13:50:02"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Tuvisa",
@@ -2498,7 +2616,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Línea 11",
@@ -2520,7 +2639,8 @@
 "autor": "La calle no se calla",
 "fecha": "2026-09-22T13:36:01"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Queja autobús 58",
@@ -2537,7 +2657,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Queja por denegación de embarque y reincidencia – BEI (Línea A)",
@@ -2554,7 +2675,8 @@
 "n_participantes": 4,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Queja por denegación de embarque y reincidencia – BEI (Línea A)",
@@ -2571,7 +2693,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Transporte público tercermundista",
@@ -2588,7 +2711,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Línea 5 Jundiz",
@@ -2605,7 +2729,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Queja sobre el servicio BUX y la atención telefónica",
@@ -2622,7 +2747,8 @@
 "n_participantes": 4,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Queja al BEI",
@@ -2639,7 +2765,8 @@
 "n_participantes": 12,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Calle Dolores Ibarruri Gomez",
@@ -2669,7 +2796,8 @@
 "autor": "M.M.",
 "fecha": "2026-09-22T14:19:26"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Enlace desactualizado 'Catálogo online' de bibliotecas",
@@ -2686,7 +2814,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Iluminación en los aparcabicis",
@@ -2703,7 +2832,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Gautxori G6",
@@ -2720,7 +2850,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Gautxori G2",
@@ -2737,7 +2868,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Queja por un autobús lineal 6",
@@ -2754,7 +2886,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Impunidad patinetes y bicis",
@@ -2776,7 +2909,8 @@
 "autor": "D.G.G.",
 "fecha": "2026-09-22T14:24:30"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "gautxori G2",
@@ -2793,7 +2927,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Peligro Victoria Kent - Iruña Veleia",
@@ -2810,7 +2945,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Mala educación",
@@ -2827,7 +2963,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Casi atropellado por el BEI Línea 4",
@@ -2844,7 +2981,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Municipales sobrados",
@@ -2866,7 +3004,8 @@
 "autor": "D.G.G.",
 "fecha": "2026-09-22T14:47:07"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Cruce Av. Zabalgana con C/ Jerónimo Roure",
@@ -2883,7 +3022,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "PROVISIÓN2025",
@@ -2900,7 +3040,8 @@
 "n_participantes": 96,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "APARCAMIENTO MOTOS MANUEL IRADIER - FREMAP",
@@ -2922,7 +3063,8 @@
 "autor": "M.A.",
 "fecha": "2026-09-22T08:41:29"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Aparcamiento de necesidad en zona verde",
@@ -2939,7 +3081,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Página web: Preguntas frecuentes sobre la Oficina de la Síndica–Defensoría Vecinal",
@@ -2956,7 +3099,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "15 minutos gratis = mentira",
@@ -2973,7 +3117,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "OTA de nueva creación en barrios periféricos",
@@ -2990,7 +3135,8 @@
 "n_participantes": 4,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Invasión sistemática e impune de plazas reservadas PMR en Vitoria-Gasteiz",
@@ -3012,7 +3158,8 @@
 "autor": "iOS",
 "fecha": "2026-09-22T15:36:18"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Vestuario 8 Lakua 03",
@@ -3034,7 +3181,8 @@
 "autor": "RugbyZale",
 "fecha": "2026-09-22T00:28:30"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Aparcar zona OTA",
@@ -3051,7 +3199,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Mal identificado el aparcamiento",
@@ -3068,7 +3217,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Más aparcabicis en Marías y Urkide",
@@ -3090,7 +3240,8 @@
 "autor": "P.P.M.",
 "fecha": "2026-09-22T15:50:05"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "El Salvador",
@@ -3112,7 +3263,8 @@
 "autor": "La calle no se calla",
 "fecha": "2026-09-22T13:43:51"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Plaza minusválidos",
@@ -3129,7 +3281,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Aparcamiento regulado",
@@ -3146,7 +3299,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Aparcamiento regulado",
@@ -3163,7 +3317,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Parada de bus escolar en la calle Campo de Los Palacios",
@@ -3189,7 +3344,8 @@
 "autor": "K.C.V.",
 "fecha": "2026-09-22T16:34:07"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "plaza OTA para residentes",
@@ -3206,7 +3362,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Solicitud de bonificación de la OTA para vehículos de 0 emisiones",
@@ -3223,7 +3380,8 @@
 "n_participantes": 4,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Aparcabicis en la estación de autobuses",
@@ -3245,7 +3403,8 @@
 "autor": "Eva",
 "fecha": "2026-09-22T17:02:13"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Aparcabicis",
@@ -3267,7 +3426,8 @@
 "autor": "Unai",
 "fecha": "2026-09-22T17:11:33"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bache en bide-gorri en la C/Duque de Wellington",
@@ -3289,7 +3449,8 @@
 "autor": "Kiri",
 "fecha": "2026-09-22T19:02:52"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Robo bicicletas",
@@ -3311,7 +3472,8 @@
 "autor": "L.F.L.",
 "fecha": "2026-09-22T20:17:05"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bar Los nuevo conde",
@@ -3333,7 +3495,8 @@
 "autor": "J.F.S.",
 "fecha": "2026-09-22T20:36:52"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Duda sobre nuevo sistema de sorteo",
@@ -3359,7 +3522,8 @@
 "autor": "M.L.M.",
 "fecha": "2026-09-22T22:42:59"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Actividades Centros Civicosy Bizan",
@@ -3381,7 +3545,8 @@
 "autor": "M.L.M.",
 "fecha": "2026-09-22T22:51:20"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Por un apoyo real: menos limosna y más trabajo social",
@@ -3403,7 +3568,8 @@
 "autor": "Fuera limosnas",
 "fecha": "2026-09-23T07:32:07"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Estanque bajo",
@@ -3420,7 +3586,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Arbol con ramas muy bajas que impiden el paso",
@@ -3437,7 +3604,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Columpios en mal estado",
@@ -3459,7 +3627,8 @@
 "autor": "L.B.D.",
 "fecha": "2026-09-23T07:33:38"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Caquitas del perrito en la calle Larrabazterra número 3",
@@ -3481,7 +3650,8 @@
 "autor": "O.L.R.",
 "fecha": "2026-09-23T07:48:23"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Columpio vandalizado para los más pequeños, da gusto ir al parque...",
@@ -3498,7 +3668,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Paso de peatones en calle Mexico",
@@ -3520,7 +3691,8 @@
 "autor": "M.G.A.",
 "fecha": "2026-09-23T07:49:43"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Perdida de agua en boca de riego",
@@ -3542,7 +3714,8 @@
 "autor": "E.T.R.",
 "fecha": "2026-09-23T07:50:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Acceso a la calle Zapateria con vehiculo",
@@ -3564,7 +3737,8 @@
 "autor": "E.B.L.",
 "fecha": "2026-09-23T07:58:07"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Terminar obras en la Avenida Gasteiz Número 50 y 53",
@@ -3586,7 +3760,8 @@
 "autor": "E.S.E.",
 "fecha": "2026-09-23T08:27:54"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Incívica ocupación de asientos reservados",
@@ -3603,7 +3778,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Contenedor orgánico",
@@ -3620,7 +3796,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "QUEJAS",
@@ -3637,7 +3814,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Linea 4 insuficiente a las 7.35 desde Calle Iruña-Veleia",
@@ -3654,7 +3832,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Falta de presión de agua",
@@ -3671,7 +3850,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Baloncesto en el Campillo",
@@ -3693,7 +3873,8 @@
 "autor": "Markus Howard",
 "fecha": "2026-09-23T09:59:42"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "BICICLETA ABANDONADA",
@@ -3715,7 +3896,8 @@
 "autor": "A.P.F.",
 "fecha": "2026-09-23T10:01:25"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Contenedor de orgánico roto",
@@ -3732,7 +3914,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "APARCAMOTOS EN BEATO TOMAS DE ZUMARRAGA 1",
@@ -3749,7 +3932,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Contenedor de orgánico c/ Txistularis",
@@ -3766,7 +3950,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Contenedor ropa",
@@ -3783,7 +3968,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "contenedor de basura mezcla sin recoger a las 12.00 del lunes",
@@ -3800,7 +3986,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Aparcamiento para PMR",
@@ -3817,7 +4004,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Basuras en plaza bilbao",
@@ -3834,7 +4022,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Contenedor en mal estado",
@@ -3851,7 +4040,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "vandalismo",
@@ -3873,7 +4063,8 @@
 "autor": "Isabel",
 "fecha": "2026-09-23T08:37:16"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "AVENIDA 8 DE MARZO. Franja de césped sin riego.",
@@ -3895,7 +4086,8 @@
 "autor": "L.L.M.",
 "fecha": "2026-09-23T08:47:17"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "PASEO DE ESTRASBURGO. Parterres sin riego.",
@@ -3917,7 +4109,8 @@
 "autor": "L.L.M.",
 "fecha": "2026-09-23T08:21:54"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Contenedor orgánico no abre",
@@ -3934,7 +4127,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "jardín amarillo no ...lo siguiente",
@@ -3956,7 +4150,8 @@
 "autor": "ehu",
 "fecha": "2026-09-23T07:55:37"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Proyecto feminista",
@@ -3978,7 +4173,8 @@
 "autor": "Jaxsa",
 "fecha": "2026-09-23T10:21:38"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Linea 11",
@@ -3995,7 +4191,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Aparcamiento motos sin uso",
@@ -4012,7 +4209,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Suciedad en circuito de patinaje",
@@ -4034,7 +4232,8 @@
 "autor": "Speedy",
 "fecha": "2026-09-23T07:32:32"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Botellas por doquier",
@@ -4051,7 +4250,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Queja por falta de limpieza",
@@ -4068,7 +4268,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Suciedad",
@@ -4085,7 +4286,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Situación insostenible de estacionamiento en calle Bolivia y alrededores",
@@ -4102,7 +4304,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Tarifas para personas con discapacidad",
@@ -4119,7 +4322,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Apartamentos",
@@ -4136,7 +4340,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Limpieza C/Cuenca del Deba",
@@ -4158,7 +4363,8 @@
 "autor": "Noizko",
 "fecha": "2026-09-23T10:04:59"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Impuesto circulación vehículos ECO",
@@ -4175,7 +4381,8 @@
 "n_participantes": 7,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Camión orgánico",
@@ -4197,7 +4404,8 @@
 "autor": "M.G.B.",
 "fecha": "2026-09-23T11:07:53"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "pasarela los astronomos",
@@ -4219,7 +4427,8 @@
 "autor": "imanol",
 "fecha": "2026-09-23T11:20:40"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Árboles con ramas muy bajas en C/. Donostia",
@@ -4241,7 +4450,8 @@
 "autor": "M.V.L.",
 "fecha": "2026-09-23T09:46:11"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Vandalismo en arbolado - Rama arrancada en Domingo Beltrán 42 y 41",
@@ -4263,7 +4473,8 @@
 "autor": "M.I.U.",
 "fecha": "2026-09-23T11:22:32"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Carril Bicis Avenida",
@@ -4285,7 +4496,8 @@
 "autor": "J.L.F.",
 "fecha": "2026-09-23T11:39:30"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Falta de limpieza, balizamiento y escombros edificio Niza",
@@ -4307,7 +4519,8 @@
 "autor": "C.G.H.",
 "fecha": "2026-09-23T11:42:32"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Invasión árboles adosado privado calle Larrabazterra",
@@ -4341,7 +4554,8 @@
 "autor": "I.C.S.",
 "fecha": "2026-09-23T11:47:05"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "daños repetititovos de obras durante años goikolarra",
@@ -4363,7 +4577,8 @@
 "autor": "masproblemas",
 "fecha": "2026-09-23T11:54:50"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Área juego 159 Zabalgana",
@@ -4380,7 +4595,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "ESTORNINOS EN CALLE RONCESVALLES",
@@ -4402,7 +4618,8 @@
 "autor": "I.F.G.",
 "fecha": "2026-09-23T11:48:23"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Parque descuidado meses",
@@ -4419,7 +4636,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "REPARACIÓN URGENTE DEL TOBOGAN DEL PARQUE DE LA CALLE ANTONI TAPIES",
@@ -4436,7 +4654,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Reclamación parque infantil roto",
@@ -4453,7 +4672,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Bulevar de Mariturri con Portal de Zuazo",
@@ -4470,7 +4690,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "C/ Sta. Mª Josefa del Corazón de Jesús - Baldosas levantadas y rotas",
@@ -4487,7 +4708,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Solicitud de creación de zonas de esparcimiento canino acotadas (parques para perros vallados)",
@@ -4537,7 +4759,8 @@
 "autor": "L.J.N.",
 "fecha": "2026-09-23T12:01:39"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "consulta 02-04-2026 - segundo intento",
@@ -4554,7 +4777,8 @@
 "n_participantes": 4,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "¿Error en app Telpark o en señalización?",
@@ -4571,7 +4795,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Página web: Objetos perdidos",
@@ -4593,7 +4818,8 @@
 "autor": "M.P.A.",
 "fecha": "2026-09-23T12:11:14"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "PLAGA DE RATAS DEN SALBURUA Y LLEVAN MESES",
@@ -4610,7 +4836,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Levantan la mano pero no para",
@@ -4632,7 +4859,8 @@
 "autor": "Bertha",
 "fecha": "2026-09-23T12:15:30"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Rata enorme",
@@ -4649,7 +4877,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Plaza Valladolid 10",
@@ -4666,7 +4895,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Bancos Plaza Zaldiaran",
@@ -4683,7 +4913,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Bancos sin mantenimiento.",
@@ -4700,7 +4931,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Queja TUVISA",
@@ -4722,7 +4954,8 @@
 "autor": "Maria",
 "fecha": "2026-09-22T16:26:51"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Autobuses sin aire acondicionado",
@@ -4739,7 +4972,8 @@
 "n_participantes": 6,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Baldosas rotas y levantadas en Castillo de Buradón",
@@ -4756,7 +4990,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "MADERAS ESTROPEADAS",
@@ -4773,7 +5008,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Bancos en mal estado Plaza Ignacio Aldecoa",
@@ -4790,7 +5026,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Línea 1 no ha pasado a las 7:02 por Catedral",
@@ -4807,7 +5044,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Retraso Linea 10",
@@ -4824,7 +5062,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Vallado roto y suciedad en zona ajardinada",
@@ -4841,7 +5080,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Autobuses viejos y sin aire acondicionado",
@@ -4858,7 +5098,8 @@
 "n_participantes": 7,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Suelo maderas C/ La Eneida",
@@ -4875,7 +5116,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Respaldo de banco roto en C/ Portal de Zuazo",
@@ -4892,7 +5134,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Linea 6 no recoge en la parads",
@@ -4909,7 +5152,8 @@
 "n_participantes": 4,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Deterioro de bancos y pavimento de madera en la Plaza de la Antonia",
@@ -4926,7 +5170,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "daños en pasarela",
@@ -4943,7 +5188,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Bancos parque infantil Larrein",
@@ -4960,7 +5206,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Autobus Linea 6 tarde como siempre",
@@ -4977,7 +5224,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "BANCO CON TORNILLO PELIGRO LAS NEVERAS BULEVAR DE SALBURUA",
@@ -4994,7 +5242,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Fuente atascada Coronela Ibaibarriaga Kalea",
@@ -5011,7 +5260,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Parque de la Florida",
@@ -5033,7 +5283,8 @@
 "autor": "Ainhoa",
 "fecha": "2026-09-23T12:53:35"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Agujero en acera",
@@ -5050,7 +5301,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Bicicletas abandonadas en Plaza de la Provincia",
@@ -5072,7 +5324,8 @@
 "autor": "D.A.P.O.",
 "fecha": "2026-09-23T13:05:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Obras paralizadas",
@@ -5094,7 +5347,8 @@
 "autor": "J.L.F.",
 "fecha": "2026-09-23T13:11:57"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Alcorques vacíos PPUranga",
@@ -5116,7 +5370,8 @@
 "autor": "C.S.P.",
 "fecha": "2026-09-23T13:24:18"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Calle ceferino de urien bloqueada por arbusto",
@@ -5138,7 +5393,8 @@
 "autor": "I.E.R.",
 "fecha": "2026-09-23T12:59:55"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Denuncias de OTA ilegales en parking Renfe",
@@ -5155,7 +5411,8 @@
 "n_participantes": 4,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "aparcamientos sansomendi",
@@ -5172,7 +5429,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Parque de Santa Barbara",
@@ -5189,7 +5447,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Linea 7",
@@ -5211,7 +5470,8 @@
 "autor": "B. .",
 "fecha": "2026-09-23T14:03:55"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Poda",
@@ -5233,7 +5493,8 @@
 "autor": "M.D.H.",
 "fecha": "2026-09-23T13:58:45"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Es posible cubrir ??",
@@ -5255,7 +5516,8 @@
 "autor": "Alberto",
 "fecha": "2026-09-23T13:59:23"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Actuación reprochable Servicio Ambulancias",
@@ -5272,7 +5534,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Césped del parque de Borinbizkarra",
@@ -5294,7 +5557,8 @@
 "autor": "Diego",
 "fecha": "2026-09-23T14:28:40"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Poda",
@@ -5316,7 +5580,8 @@
 "autor": "A.M.M.",
 "fecha": "2026-09-23T14:47:39"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "POCA VISIBILIDAD PASO CEBRA Y APARCAMIENTOS",
@@ -5338,7 +5603,8 @@
 "autor": "G.C.R.",
 "fecha": "2026-09-23T14:48:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Nueva Fuera, Seguimos con el compostable",
@@ -5360,7 +5626,8 @@
 "autor": "j.r.",
 "fecha": "2026-09-23T14:53:19"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "APARTAMENTO PARA MOTOS",
@@ -5377,7 +5644,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Lo k paso en la calle la oaz",
@@ -5399,7 +5667,8 @@
 "autor": "P.C.B.",
 "fecha": "2026-09-23T14:58:18"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "contenedores",
@@ -5421,7 +5690,8 @@
 "autor": "M.A.M",
 "fecha": "2026-09-23T15:16:33"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "pasos de peatones",
@@ -5443,7 +5713,8 @@
 "autor": "M.A.M",
 "fecha": "2026-09-23T15:21:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Agua del grifo rara",
@@ -5460,7 +5731,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Semaforo para calle Maltzaga 1-2",
@@ -5482,7 +5754,8 @@
 "autor": "M.A.M",
 "fecha": "2026-09-23T15:23:43"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Agua con olor a cloro",
@@ -5504,7 +5777,8 @@
 "autor": "R.G.L.",
 "fecha": "2026-09-23T13:16:54"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Barrio de Coronación en el próximo Plan de movilidad sostenible",
@@ -5521,7 +5795,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Señal vertical de aparcamiento",
@@ -5538,7 +5813,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "OTA",
@@ -5555,14 +5831,15 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Aparcamiento vecinos imposible en zona Txagorritxu colindante Avenida",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=369451&claveAsuntoGestorCom=799311&claveAreaCom=",
 "fecha": "2026-09-23T16:00:55",
 "animo": "muy_triste",
-"extracto": "&iquest;Ampliar más zonas de OTA? ampliar el desastre más todavía, corregir la metedura de pata haciendo San Martín zona OTA, o mejor, hacer Vitoria ENTERA...",
+"extracto": "¿Ampliar más zonas de OTA? ampliar el desastre más todavía, corregir la metedura de pata haciendo San Martín zona OTA, o mejor, hacer Vitoria ENTERA...",
 "respuesta_ayto": true,
 "tema": "Coches y aparcamiento",
 "area": "Movilidad y transporte",
@@ -5581,7 +5858,8 @@
 "autor": "ciudadano",
 "fecha": "2026-09-23T16:00:55"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "IDENTIFICAR EN ASFALTO PLAZA DE APARCAMIENTO RESERVADA",
@@ -5598,7 +5876,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Solicitud de creación de nuevas plazas de aparcamiento para motocicletas en Avda. Naciones Unidas - Bulevar de Mariturri",
@@ -5615,7 +5894,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Imposible aparcar en Zaramaga",
@@ -5632,7 +5912,8 @@
 "n_participantes": 5,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Plaza motos",
@@ -5649,7 +5930,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "SAD Más caro y también, basuras. ¡Cómo no!",
@@ -5671,7 +5953,8 @@
 "autor": "Dejad de robar y todo mejorará.",
 "fecha": "2026-09-23T18:05:11"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Agradecimiento policia local PPP",
@@ -5693,7 +5976,8 @@
 "autor": "L",
 "fecha": "2026-09-23T18:18:02"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Anulación parking Mendizorrotza en partidos de fútbol",
@@ -5715,7 +5999,8 @@
 "autor": "M.L.P.",
 "fecha": "2026-09-23T19:23:30"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Confirmación de plano",
@@ -5753,7 +6038,8 @@
 "autor": "Hartos de los que NO se integran.",
 "fecha": "2026-09-23T20:31:05"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Alternativa a la subida general de precio",
@@ -5775,7 +6061,8 @@
 "autor": "D.A.P.O.",
 "fecha": "2026-09-23T22:22:49"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Sugerencia zonas verdes",
@@ -5797,7 +6084,8 @@
 "autor": "D.A.P.O.",
 "fecha": "2026-09-23T22:40:38"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Suciedad permanente en barrio de Coronación",
@@ -5823,7 +6111,8 @@
 "autor": "M.U.",
 "fecha": "2026-09-23T23:47:40"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bicis abandonadas",
@@ -5845,7 +6134,8 @@
 "autor": "L.U.I.",
 "fecha": "2026-09-23T23:49:22"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Horarios de salida zabalgana",
@@ -5871,7 +6161,8 @@
 "autor": "M.Y.F.",
 "fecha": "2026-09-23T23:55:07"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Linea A BEI",
@@ -5893,7 +6184,8 @@
 "autor": "J.T.R.",
 "fecha": "2026-09-24T07:55:13"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Reasfaltado de las calles Alibarra y Avenida del Zadorra",
@@ -5915,7 +6207,8 @@
 "autor": "E.L.C.",
 "fecha": "2026-09-24T08:28:08"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "farolas en calle Irati",
@@ -5937,7 +6230,8 @@
 "autor": "S.G.L.",
 "fecha": "2026-09-24T08:39:55"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "PARADA DISCAPACIDAD AVENIDA REINA SOFÍA N1",
@@ -5959,7 +6253,8 @@
 "autor": "G.T.G.",
 "fecha": "2026-09-24T08:34:37"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "PARADA SIN ILUMINACIÓN",
@@ -5997,7 +6292,8 @@
 "autor": "R.R.",
 "fecha": "2026-09-24T08:41:13"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Arranca la reforma integral de la calle San Antonio para convertirla en un espacio más verde y con mayor protagonismo peatonal",
@@ -6019,7 +6315,8 @@
 "autor": "m.....",
 "fecha": "2026-09-24T08:47:19"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Alquiler social",
@@ -6057,7 +6354,8 @@
 "autor": "Hartos de los que NO se integran.",
 "fecha": "2026-09-24T08:50:25"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ruido de arquetas calle la esperanza",
@@ -6079,7 +6377,8 @@
 "autor": "I.M.A.",
 "fecha": "2026-09-24T09:12:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Normas para parques",
@@ -6096,7 +6395,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Plaza de los Goros 11-12 no se limpia nunca",
@@ -6118,7 +6418,8 @@
 "autor": "E.M.R.",
 "fecha": "2026-09-24T08:34:42"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Velocidad y atención a madres",
@@ -6135,7 +6436,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Sad,tirar la basura",
@@ -6152,7 +6454,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "OTA zona 2",
@@ -6169,7 +6472,8 @@
 "n_participantes": 5,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "El deterioro de la limpieza y la imagen turística en el Casco Viejo y Centro",
@@ -6186,7 +6490,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Queja por el cambio de dos educadoras tras el periodo de adaptación en Haurtzaro",
@@ -6208,7 +6513,8 @@
 "autor": "A.M.",
 "fecha": "2026-09-24T10:42:29"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "carril bici Avenida Huetos",
@@ -6230,7 +6536,8 @@
 "autor": "Arkaitz",
 "fecha": "2026-09-24T10:50:49"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Farolas fundidas",
@@ -6252,7 +6559,8 @@
 "autor": "E.A.L.",
 "fecha": "2026-09-24T11:17:42"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Calle en muy mal estado",
@@ -6274,7 +6582,8 @@
 "autor": "M.R.F.",
 "fecha": "2026-09-24T11:38:42"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Aspersores regando fuera del tiesto",
@@ -6296,7 +6605,8 @@
 "autor": "E.A.L.",
 "fecha": "2026-09-24T11:23:37"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Farolas entre árboles",
@@ -6318,7 +6628,8 @@
 "autor": "E.A.L.",
 "fecha": "2026-09-24T11:16:12"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Los cortadores de cesped",
@@ -6340,7 +6651,8 @@
 "autor": "M.G.O.",
 "fecha": "2026-09-24T09:40:25"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Obras Portal Villarreal",
@@ -6357,7 +6669,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Nadie paga el BEI?",
@@ -6374,7 +6687,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "OBRAS C/ GAMARRA MAYOR",
@@ -6391,7 +6705,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Paso de peatones en Avenida de los Huetos 75, edificio azucarera",
@@ -6413,7 +6728,8 @@
 "autor": "C.S.O.",
 "fecha": "2026-09-24T12:17:55"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Avenida Gasteiz 53, solicita se de una solución por quitar plazas de aparcamiento",
@@ -6430,7 +6746,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "OBRAS DE CARRIL BICI EN CALLE SERAFÍN AJURÍA",
@@ -6447,7 +6764,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Portal de Legutiano",
@@ -6464,7 +6782,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Gafas con retrovisores",
@@ -6498,7 +6817,8 @@
 "autor": "Con miedo a ser atropellado",
 "fecha": "2026-09-24T12:43:36"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Coche de la etb",
@@ -6515,7 +6835,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "CARRIL BICI AVENIDA GASTEIZ Y PARADAS DE AUTOBUSES",
@@ -6537,7 +6858,8 @@
 "autor": "M.R.C.",
 "fecha": "2026-09-24T13:03:33"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Contenedor en Vicente Goikoetxea nº 2",
@@ -6554,7 +6876,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Recuperen la policía a pie: el barrio ya no se cuida solo",
@@ -6576,7 +6899,8 @@
 "autor": "Citizen Cained",
 "fecha": "2026-09-24T13:08:44"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "linea 10 tuvisa",
@@ -6606,7 +6930,8 @@
 "autor": "Usuaria",
 "fecha": "2026-09-24T13:17:21"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Botella rota en jardín",
@@ -6628,7 +6953,8 @@
 "autor": "E.A.L.",
 "fecha": "2026-09-24T11:34:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Aparcamiento arambizcarra",
@@ -6650,7 +6976,8 @@
 "autor": "I.H.H.",
 "fecha": "2026-09-24T12:29:35"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Atención a la ciudadanía",
@@ -6667,7 +6994,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Poda árboles",
@@ -6689,7 +7017,8 @@
 "autor": "ASA",
 "fecha": "2026-09-24T13:30:32"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Vandalismo y destrozo de árboles en la ciudad",
@@ -6711,7 +7040,8 @@
 "autor": "O.P.",
 "fecha": "2026-09-24T14:02:59"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "punto de recogida de basura Roncesvalles con Estella Lizarra",
@@ -6733,7 +7063,8 @@
 "autor": "ELISABETH FABA",
 "fecha": "2026-09-24T14:12:38"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "MAL ESTADO DE LAS ACERAS EN EL PASEO DE LA ZUMAQUERA",
@@ -6759,7 +7090,8 @@
 "autor": "N.F.V",
 "fecha": "2026-09-24T14:15:36"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "farola parque salinillas de buradon",
@@ -6776,7 +7108,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Farola con zumbido",
@@ -6793,7 +7126,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Sin luz",
@@ -6815,7 +7149,8 @@
 "autor": "P.O.M.",
 "fecha": "2026-09-24T12:44:36"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Farola fundida PPUranga 2",
@@ -6841,7 +7176,8 @@
 "autor": "R.E.T.",
 "fecha": "2026-09-23T21:16:26"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Farola fundida en C/. Hondarribia, 2",
@@ -6858,7 +7194,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Estolden zarata",
@@ -6880,7 +7217,8 @@
 "autor": "M.L.L.",
 "fecha": "2026-09-24T14:26:49"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "papeleras",
@@ -6902,7 +7240,8 @@
 "autor": "M.O.Z.",
 "fecha": "2026-09-24T14:26:30"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bicicletas abandonadas en el aparcabicis de Av. Santiago 44",
@@ -6924,7 +7263,8 @@
 "autor": "S.A.",
 "fecha": "2026-09-24T14:56:51"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Deterioro de las canchas de la calle Logroño/Los Herrán",
@@ -6946,7 +7286,8 @@
 "autor": "S.A.",
 "fecha": "2026-09-24T15:08:12"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "zona deportiva junto al barco pirata",
@@ -6968,7 +7309,8 @@
 "autor": "j.A.M.S",
 "fecha": "2026-09-24T15:23:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "barco pirata deteriorado",
@@ -6990,7 +7332,8 @@
 "autor": "j.A.M.S",
 "fecha": "2026-09-24T15:25:27"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Solicitud de medidas preventivas urgentes contra la ocupación en lonjas vacías",
@@ -7012,14 +7355,15 @@
 "autor": "H.U.",
 "fecha": "2026-09-24T16:27:55"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Sugerencia de revisión de bases para las futuras VPO.",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383830&claveAsuntoGestorCom=818207&claveAreaCom=",
 "fecha": "2026-09-24T16:45:06",
 "animo": "normal",
-"extracto": "Considero necesario que se dé un peso prioritario al criterio de antig&uuml;edad y residencia continuada en el municipio. Es frustrante ver cómo la mera...",
+"extracto": "Considero necesario que se dé un peso prioritario al criterio de antigüedad y residencia continuada en el municipio. Es frustrante ver cómo la mera...",
 "respuesta_ayto": false,
 "tema": "Vivienda",
 "area": "Urbanismo - Vivienda",
@@ -7034,7 +7378,8 @@
 "autor": "N.O.",
 "fecha": "2026-09-24T16:45:06"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Paso de cebra y semáforo en la calle Zurrupieta",
@@ -7056,7 +7401,8 @@
 "autor": "A.L.A.",
 "fecha": "2026-09-24T18:27:55"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ocupación por Restaurante Provenza de espacio público que no le corresponde",
@@ -7082,14 +7428,15 @@
 "autor": "SFG",
 "fecha": "2026-09-24T21:04:51"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Obras tranvía línea 10",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383852&claveAsuntoGestorCom=818229&claveAreaCom=",
 "fecha": "2026-09-24T21:19:04",
 "animo": "normal",
-"extracto": "Buenas noches, cuando la obra del tranvía de la calle Naciones Unidas llegue a la parada de la línea 10 Naciones Unidas/salvador Dalí, &iquest;dónde se va...",
+"extracto": "Buenas noches, cuando la obra del tranvía de la calle Naciones Unidas llegue a la parada de la línea 10 Naciones Unidas/salvador Dalí, ¿dónde se va...",
 "respuesta_ayto": false,
 "tema": "TUVISA. Autobuses urbanos",
 "area": "Movilidad y transporte",
@@ -7104,14 +7451,15 @@
 "autor": "E.I.S.",
 "fecha": "2026-09-24T21:19:04"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Control bicis",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383853&claveAsuntoGestorCom=818230&claveAreaCom=",
 "fecha": "2026-09-24T21:22:30",
 "animo": "muy_triste",
-"extracto": "Buenas noches, &iquest;&iquest;no hay nadie que pueda controlar el buen uso de los bidegorris?? Ejemplo: naciones unidas zona de la ikastola Zabalgana&hellip; sacaron el...",
+"extracto": "Buenas noches, ¿¿no hay nadie que pueda controlar el buen uso de los bidegorris?? Ejemplo: naciones unidas zona de la ikastola Zabalgana… sacaron el...",
 "respuesta_ayto": false,
 "tema": "Moverse en bicicleta",
 "area": "Movilidad y transporte",
@@ -7126,7 +7474,8 @@
 "autor": "E.I.S.",
 "fecha": "2026-09-24T21:22:30"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "ampliación de la videovigilancia",
@@ -7148,7 +7497,8 @@
 "autor": "L.O.L.",
 "fecha": "2026-09-24T21:41:41"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Pivote calle Behenafarroa, salida y entrada ikastola Odon de Apraiz",
@@ -7170,7 +7520,8 @@
 "autor": "Odon",
 "fecha": "2026-09-24T21:42:19"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "PELIGRO DE ATROPELLO - Falta de señalización en cruce de carril bici (A-2124 con C/ Iturritxu)",
@@ -7192,7 +7543,8 @@
 "autor": "S.M.C.",
 "fecha": "2026-09-24T22:10:07"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Poco sentido común en TUVISA",
@@ -7230,7 +7582,8 @@
 "autor": "X.X.X.",
 "fecha": "2026-09-24T23:37:04"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "lonja ocupada en Bruno Villarreal desde hace tres años",
@@ -7252,7 +7605,8 @@
 "autor": "R.M.",
 "fecha": "2026-09-25T00:33:22"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Iturritxu 1 rotonda paso de bicis",
@@ -7274,7 +7628,8 @@
 "autor": "Anónimo",
 "fecha": "2026-09-25T06:37:04"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Contaminación visual",
@@ -7296,14 +7651,15 @@
 "autor": "Yo mismo",
 "fecha": "2026-09-25T08:16:38"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "CONCIERTOS DE BARES EN VIA PUBLICA",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383878&claveAsuntoGestorCom=818255&claveAreaCom=",
 "fecha": "2026-09-25T08:24:13",
 "animo": "normal",
-"extracto": "El &ldquo;concierto&rdquo; que comentas no lo ha organizado ningún bar.",
+"extracto": "El “concierto” que comentas no lo ha organizado ningún bar.",
 "respuesta_ayto": false,
 "tema": "Ocupación de la vía pública",
 "area": "Espacio público",
@@ -7322,7 +7678,8 @@
 "autor": "lasaitu",
 "fecha": "2026-09-25T08:24:13"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Familia con menor en la calle",
@@ -7339,7 +7696,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Estorninos en Calle Roncesvalles",
@@ -7361,7 +7719,8 @@
 "autor": "ELISABETH FABA",
 "fecha": "2026-09-25T08:41:25"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Calle Aragón",
@@ -7378,7 +7737,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Obras tranvía naciones unidas",
@@ -7400,7 +7760,8 @@
 "autor": "E.I.S.",
 "fecha": "2026-09-25T08:51:41"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Retrasos Línea 7 Tuvisa",
@@ -7426,7 +7787,8 @@
 "autor": "b.b.c.",
 "fecha": "2026-09-25T08:52:28"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Gai",
@@ -7448,7 +7810,8 @@
 "autor": "IM",
 "fecha": "2026-09-25T08:52:46"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Kotxeak bizikleta bidean",
@@ -7470,7 +7833,8 @@
 "autor": "IM",
 "fecha": "2026-09-25T08:52:46"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Mal olor alcantarillado.",
@@ -7492,7 +7856,8 @@
 "autor": "R.M.",
 "fecha": "2026-09-25T08:54:12"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Barrendero que hace bien su trabajo en zona beato con san martin, plaza de san martin y alrededores",
@@ -7509,7 +7874,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Contenedores de orgánico",
@@ -7526,7 +7892,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Contenedor azul de Domingo Beltrán 29",
@@ -7543,7 +7910,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Gai",
@@ -7565,7 +7933,8 @@
 "autor": "S.M.",
 "fecha": "2026-09-25T09:55:38"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "TRAFICO CALLE LA PALOMA",
@@ -7587,7 +7956,8 @@
 "autor": "I.G.A.",
 "fecha": "2026-09-25T09:59:41"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Rejilla de desagüe rota y levantada",
@@ -7604,7 +7974,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Solicitud de parking para motos Antonio Amat Maiz 14",
@@ -7621,7 +7992,8 @@
 "n_participantes": 4,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Caminos trinquete astrónomos",
@@ -7651,7 +8023,8 @@
 "autor": "M.M.",
 "fecha": "2026-09-25T10:21:41"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Deterioro Parque infantil Ibaiondo 123",
@@ -7673,7 +8046,8 @@
 "autor": "S.M.",
 "fecha": "2026-09-25T09:55:38"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "GRIETA EN LA PLAZA ARANTZABELA",
@@ -7695,7 +8069,8 @@
 "autor": "Vecino",
 "fecha": "2026-09-25T11:37:09"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bache en paso de cebra desde fuente de la plaza Constitución hacia esquina Goiener (plaza Constitución 1)",
@@ -7717,7 +8092,8 @@
 "autor": "A.G.O.",
 "fecha": "2026-09-25T11:36:57"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "insalubridad palomas",
@@ -7743,7 +8119,8 @@
 "autor": "ibiltari",
 "fecha": "2026-09-25T11:49:10"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "abandono",
@@ -7773,7 +8150,8 @@
 "autor": "M.M.",
 "fecha": "2026-09-25T11:51:39"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Aldabe Gizarte etxeko aparkalekua",
@@ -7790,7 +8168,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Falta de etiquetado obligatorio y procedencia en fruterías",
@@ -7816,7 +8195,8 @@
 "autor": "L.R.M.",
 "fecha": "2026-09-25T12:48:45"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "inspección higiénico-sanitaria y control de ocupación de vía pública en fruterías de la zona Coronación",
@@ -7842,7 +8222,8 @@
 "autor": "L.R.M.",
 "fecha": "2026-09-25T12:49:29"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Arqueta en mal estado",
@@ -7864,7 +8245,8 @@
 "autor": "M.P.",
 "fecha": "2026-09-25T12:51:22"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Contenedor orgánico estropeado",
@@ -7886,7 +8268,8 @@
 "autor": "J.S.P.",
 "fecha": "2026-09-25T13:39:31"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Gran premio C/ Las Arenas",
@@ -7920,7 +8303,8 @@
 "autor": "Con miedo a ser atropellado",
 "fecha": "2026-09-25T13:41:51"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Frutería calle Donosti, saca mobiliario y realiza tertulias en vía pública",
@@ -7946,7 +8330,8 @@
 "autor": "Moss",
 "fecha": "2026-09-25T13:49:14"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Peligros en las aceras",
@@ -7968,7 +8353,8 @@
 "autor": "E.I.A.",
 "fecha": "2026-09-25T13:53:21"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Suciedsd",
@@ -7990,7 +8376,8 @@
 "autor": "L.T.",
 "fecha": "2026-09-25T14:00:07"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Suciedad",
@@ -8012,7 +8399,8 @@
 "autor": "L.T.",
 "fecha": "2026-09-25T14:03:58"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Suciedad",
@@ -8034,7 +8422,8 @@
 "autor": "L.T.",
 "fecha": "2026-09-25T14:07:04"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bidegorri anulado",
@@ -8056,7 +8445,8 @@
 "autor": "E.I.S.",
 "fecha": "2026-09-25T14:07:56"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Contenedor azul lleno",
@@ -8078,7 +8468,8 @@
 "autor": "P.O.",
 "fecha": "2026-09-25T14:10:44"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Botellas en el banco",
@@ -8100,7 +8491,8 @@
 "autor": "J.I.",
 "fecha": "2026-09-25T14:19:56"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Señalización Campo de Tiro y Perrera Municipal",
@@ -8122,7 +8514,8 @@
 "autor": "L.G.",
 "fecha": "2026-09-25T14:25:24"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Farolas Aranzabela",
@@ -8144,7 +8537,8 @@
 "autor": "J.P.A.",
 "fecha": "2026-09-25T13:36:57"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Alumbrado",
@@ -8166,7 +8560,8 @@
 "autor": "I.F.G.",
 "fecha": "2026-09-25T08:16:56"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Luz farolas",
@@ -8188,7 +8583,8 @@
 "autor": "A.I.B.",
 "fecha": "2026-09-25T06:59:27"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "FAROLA FUNDIDA",
@@ -8205,7 +8601,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Kale argia lurrean, arriskutsua",
@@ -8222,7 +8619,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "futura de una farola",
@@ -8239,7 +8637,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Farola rota",
@@ -8256,7 +8655,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Furgones en la calle Raimundo Olabide y permisividad de La OTA",
@@ -8273,7 +8673,8 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "APARCAMIENTO CALLE SEBASTIAN FERNANDEZ DE LECETA",
@@ -8290,7 +8691,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Avispa velutina en bebedero habitual",
@@ -8312,7 +8714,8 @@
 "autor": "D.A.P.O.",
 "fecha": "2026-09-25T15:05:39"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Zonas de velutina",
@@ -8334,7 +8737,8 @@
 "autor": "D.A.P.O.",
 "fecha": "2026-09-25T15:12:12"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Denuncias por ocupación de plazas PMR",
@@ -8356,7 +8760,8 @@
 "autor": "iOS",
 "fecha": "2026-09-25T15:18:28"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bolsa de empleo de Limpieza Ayuntamiento",
@@ -8373,7 +8778,8 @@
 "n_participantes": 25,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "APARCAMIENTO DISCAPACITADOS",
@@ -8390,7 +8796,8 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"fecha_aprox": false
 },
 {
 "titulo": "Baches",
@@ -8412,7 +8819,8 @@
 "autor": "F.G.E.",
 "fecha": "2026-09-25T15:37:49"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "SPEIS-2022 Convocatoria de oferta de empleo público.",
@@ -8434,7 +8842,8 @@
 "autor": "A.E",
 "fecha": "2026-09-25T13:28:30"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Moto tirada por coche en Juntas Generales",
@@ -8456,7 +8865,8 @@
 "autor": "gomo",
 "fecha": "2026-09-25T15:54:12"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "carteles en chiquita 16",
@@ -8478,7 +8888,8 @@
 "autor": "A.P.G.",
 "fecha": "2026-09-25T15:56:22"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Pintadas",
@@ -8500,7 +8911,8 @@
 "autor": "A.P.G.",
 "fecha": "2026-09-25T16:03:28"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "22-24ko LEP. Lan Eskaintza Publikoa / OPE22-24. Oferta Pública de Empleo.",
@@ -8550,7 +8962,8 @@
 "autor": "Jtk",
 "fecha": "2026-09-25T16:46:03"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Circulación calle esperanza",
@@ -8572,14 +8985,15 @@
 "autor": "J.J.V.",
 "fecha": "2026-09-25T16:55:28"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "OBRAS CARRIL BICI",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383979&claveAsuntoGestorCom=818388&claveAreaCom=",
 "fecha": "2026-09-25T17:01:00",
 "animo": "triste",
-"extracto": "AV D&Iacute;A DE HOY 25 DE SPTIEMBRE NO HAN FINALIZADO LAS OBRAS PARA ADECUAR LA AVENIDA GASTEIZ AL NUEVO CARRIL BICI.A LA ALTURA DEL N&Uacute;MERO 65 Y 67 SIGUE...",
+"extracto": "AV DÍA DE HOY 25 DE SPTIEMBRE NO HAN FINALIZADO LAS OBRAS PARA ADECUAR LA AVENIDA GASTEIZ AL NUEVO CARRIL BICI.A LA ALTURA DEL NÚMERO 65 Y 67 SIGUE...",
 "respuesta_ayto": false,
 "tema": "Obras en vía pública",
 "area": "Espacio público",
@@ -8594,7 +9008,8 @@
 "autor": "M.F.R.",
 "fecha": "2026-09-25T17:01:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Rocódromo Abetxuko",
@@ -8616,7 +9031,8 @@
 "autor": "A.L",
 "fecha": "2026-09-25T17:39:33"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Veladores",
@@ -8638,7 +9054,8 @@
 "autor": "Yo mismo",
 "fecha": "2026-09-25T18:14:01"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "C/La paz, línea 6 no para",
@@ -8660,7 +9077,8 @@
 "autor": "M Jose",
 "fecha": "2026-09-25T18:48:45"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Paso de cebra en mal estado",
@@ -8682,7 +9100,8 @@
 "autor": "IOL",
 "fecha": "2026-09-25T19:22:02"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Falta de adoquines en acera",
@@ -8704,7 +9123,8 @@
 "autor": "IOL",
 "fecha": "2026-09-25T19:28:19"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Vestuarios planta baja de Hegoalde",
@@ -8726,7 +9146,8 @@
 "autor": "J.M.G.",
 "fecha": "2026-09-25T19:54:52"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Solicitud de más papeleras y mayor frecuencia de vaciado en el merendero del parque de Borinbizkarra",
@@ -8748,7 +9169,8 @@
 "autor": "A.G.O.",
 "fecha": "2026-09-25T19:56:33"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "¿Quién protege a nuestros mayores?",
@@ -8790,7 +9212,8 @@
 "autor": "J.R.",
 "fecha": "2026-09-25T21:04:48"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "RATAS EN JARDINES",
@@ -8812,7 +9235,8 @@
 "autor": "J.G.T.",
 "fecha": "2026-09-25T21:09:46"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "RATAS EN JARDINES",
@@ -8834,7 +9258,8 @@
 "autor": "J.G.T.",
 "fecha": "2026-09-25T21:09:55"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Ez dago argirik",
@@ -8856,7 +9281,8 @@
 "autor": "M.V.T.",
 "fecha": "2026-09-25T21:27:22"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Calle Badaya",
@@ -8878,7 +9304,8 @@
 "autor": "H.J.",
 "fecha": "2026-09-25T22:12:42"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Calle Diputación extremadamente sucia",
@@ -8900,7 +9327,8 @@
 "autor": "H.J.",
 "fecha": "2026-09-25T22:22:30"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Deterioro parque infantil esquina de Loreto Arriola con José Domingo Olarte",
@@ -8922,7 +9350,8 @@
 "autor": "A.A.V.",
 "fecha": "2026-09-25T22:43:15"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Calle Doce de Octubre: aceras envejecidas y sucias",
@@ -8944,7 +9373,8 @@
 "autor": "B.G.L.",
 "fecha": "2026-09-26T10:13:14"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Pinchazos por obras en calle Leza",
@@ -8966,7 +9396,8 @@
 "autor": "A.D.H.",
 "fecha": "2026-09-26T11:19:40"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "BICIS Y PATINETES OCUPANDO ACERA POR OBRAS TRANCIA",
@@ -9000,7 +9431,8 @@
 "autor": "Moreno",
 "fecha": "2026-09-26T14:16:29"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Parking Zaldiaran y cargadores",
@@ -9022,7 +9454,8 @@
 "autor": "J.J.B.",
 "fecha": "2026-09-26T14:25:11"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Contenedores Beethoven 8",
@@ -9044,7 +9477,8 @@
 "autor": "M.A.O.",
 "fecha": "2026-09-26T16:00:53"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Frecuencia linea 11",
@@ -9070,7 +9504,8 @@
 "autor": "Mohamed",
 "fecha": "2026-09-26T16:37:24"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Tasa turística",
@@ -9100,7 +9535,8 @@
 "autor": "ciudadano",
 "fecha": "2026-09-26T16:58:42"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Deterioro caminos anillo verde",
@@ -9122,7 +9558,8 @@
 "autor": "S.M.R.",
 "fecha": "2026-09-26T17:00:41"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bar Los nuevo conde",
@@ -9144,7 +9581,8 @@
 "autor": "I.A.A.",
 "fecha": "2026-09-26T17:50:01"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Bici abandonada en Mauricio Valdivielso 5",
@@ -9166,7 +9604,8 @@
 "autor": "M.B.",
 "fecha": "2026-09-26T17:54:36"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "FALTA DE LIMPIEZA",
@@ -9188,7 +9627,8 @@
 "autor": "N.A.C.",
 "fecha": "2026-09-26T19:48:25"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Biblioteca nocturna",
@@ -9258,7 +9698,8 @@
 "autor": "O.C.L.",
 "fecha": "2026-09-26T19:53:41"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Parking Iradier Arena",
@@ -9280,7 +9721,8 @@
 "autor": "S.F.A.",
 "fecha": "2026-09-26T20:06:59"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Queremos una solución porque el sorteo de actividades en CC no ha funcionado bien",
@@ -9302,7 +9744,8 @@
 "autor": "E.D.",
 "fecha": "2026-09-26T20:54:06"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Calle Barrenkale sucia",
@@ -9324,7 +9767,8 @@
 "autor": "M.C.C.",
 "fecha": "2026-09-26T22:28:20"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Olor a vómito",
@@ -9346,7 +9790,8 @@
 "autor": "Vecino",
 "fecha": "2026-09-27T01:43:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Queja pir acumulación persistente de residuos fuera de los contenedores en cruce Calle Estella Lizarra con Roncesvalles",
@@ -9368,33 +9813,8 @@
 "autor": "ELISABETH FABA",
 "fecha": "2026-09-27T07:50:00"
 }
-]
-},
-{
-"titulo": "Recogida de basuras un Domingo a las 6.20 AM??",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384022&claveAsuntoGestorCom=818431&claveAreaCom=",
-"fecha": "2026-09-27T08:17:00",
-"animo": "muy_triste",
-"extracto": "La verdad es que sí, las horas que propones son ideales, además con los horarios propuestos, los trabajadores se librarían de tener que aguantar las...",
-"respuesta_ayto": false,
-"tema": "Limpieza pública",
-"area": "Medio ambiente y sostenibilidad",
-"autor": "PiensoEnMi",
-"ultimo_ayto": false,
-"n_comentarios": 2,
-"n_participantes": 2,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "A.T.N.",
-"fecha": "2026-09-27T06:28:00"
-},
-{
-"autor": "PiensoEnMi",
-"fecha": "2026-09-27T08:17:00"
-}
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Recogida de basuras un Domingo a las 6.20 AM??",
@@ -9420,7 +9840,8 @@
 "autor": "PiensoEnMi",
 "fecha": "2026-09-27T08:17:04"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Mal olor en calle Siervas de Jesús",
@@ -9450,7 +9871,8 @@
 "autor": "r",
 "fecha": "2026-09-27T09:17:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "cambio de titular",
@@ -9472,7 +9894,8 @@
 "autor": "Javier",
 "fecha": "2026-09-27T10:43:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Puente las neveras",
@@ -9498,14 +9921,15 @@
 "autor": "Fer",
 "fecha": "2026-09-27T11:07:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Aperturas orgánico",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384025&claveAsuntoGestorCom=818434&claveAreaCom=",
 "fecha": "2026-09-27T11:10:00",
 "animo": "normal",
-"extracto": "Buenos días. A la hora de calcular la tasa de basuras y las bonificaciones por apertura del contenedor orgánico &iquest;Qué fechas se tienen en...",
+"extracto": "Buenos días. A la hora de calcular la tasa de basuras y las bonificaciones por apertura del contenedor orgánico ¿Qué fechas se tienen en...",
 "respuesta_ayto": false,
 "tema": "Impuestos, tasas y precios públicos",
 "area": "Hacienda",
@@ -9520,7 +9944,8 @@
 "autor": "M.M.",
 "fecha": "2026-09-27T11:10:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "calle.pintor doublang 2-12/ eskivel",
@@ -9542,7 +9967,8 @@
 "autor": "r.g.",
 "fecha": "2026-09-27T11:56:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Situaciones campos de Lakua03",
@@ -9564,29 +9990,8 @@
 "autor": "C.S.",
 "fecha": "2026-09-27T11:58:00"
 }
-]
-},
-{
-"titulo": "Pavimentos sin terminar",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384028&claveAsuntoGestorCom=818437&claveAreaCom=",
-"fecha": "2026-09-27T12:04:00",
-"animo": "triste",
-"extracto": "Buenos días, el pavimento de la acera entre arkaiabidea y avenida de Bruselas lleva más de tres meses sin terminar.",
-"respuesta_ayto": false,
-"tema": "Obras en vía pública",
-"area": "Espacio público",
-"autor": "P.G.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "P.G.",
-"fecha": "2026-09-27T12:04:00"
-}
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Pavimentos sin terminar",
@@ -9608,7 +10013,8 @@
 "autor": "P.G.",
 "fecha": "2026-09-27T12:04:38"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Limpieza incompleta Barrenkale",
@@ -9630,29 +10036,8 @@
 "autor": "M.C.C.",
 "fecha": "2026-09-27T12:15:00"
 }
-]
-},
-{
-"titulo": "PLAGA EN LOS ÁRBOLES CALLE FLANDES",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=381728&claveAsuntoGestorCom=815269&claveAreaCom=",
-"fecha": "2026-09-27T12:56:00",
-"animo": "muy_triste",
-"extracto": "Pero seguimos igual tras este aviso y varias llamadas telefónicas incidiendo en lo mismo. En la foto, cientos de pulgones de un día tras barrer un...",
-"respuesta_ayto": true,
-"tema": "Zonas verdes",
-"area": "Espacio público",
-"autor": "O.B.J.",
-"ultimo_ayto": false,
-"n_comentarios": 3,
-"n_participantes": 2,
-"canal": "web",
-"reactivado": true,
-"vecinos": [
-{
-"autor": "O.B.J.",
-"fecha": "2026-09-27T12:56:00"
-}
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "PLAGA EN LOS ÁRBOLES CALLE FLANDES",
@@ -9674,29 +10059,8 @@
 "autor": "O.B.J.",
 "fecha": "2026-09-27T12:56:03"
 }
-]
-},
-{
-"titulo": "ACCESO A PRÉSTAMO DE LIBROS A",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=382285&claveAsuntoGestorCom=816001&claveAreaCom=",
-"fecha": "2026-09-27T13:06:00",
-"animo": "muy_triste",
-"extracto": "Totalmente de acuerdo. La nueva aplicación de acceso al catálogo de libros es una locura y un desastre. Aparte de haber muchas cuestiones que nada...",
-"respuesta_ayto": false,
-"tema": "Instalaciones socioculturales",
-"area": "Ocio y cultura",
-"autor": "J.A.M.",
-"ultimo_ayto": false,
-"n_comentarios": 3,
-"n_participantes": 3,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "J.A.M.",
-"fecha": "2026-09-27T13:06:00"
-}
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "ACCESO A PRÉSTAMO DE LIBROS A",
@@ -9718,49 +10082,8 @@
 "autor": "J.A.M.",
 "fecha": "2026-09-27T13:06:07"
 }
-]
-},
-{
-"titulo": "Olor insoportable contenedor organico",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383886&claveAsuntoGestorCom=818266&claveAreaCom=",
-"fecha": "2026-09-27T14:15:00",
-"animo": "normal",
-"extracto": "Lleva días , expulsando este líquido mal oliente.",
-"respuesta_ayto": true,
-"tema": "Reciclaje de residuos",
-"area": "Medio ambiente y sostenibilidad",
-"autor": "Silvestre",
-"ultimo_ayto": false,
-"n_comentarios": 7,
-"n_participantes": 4,
-"canal": "web",
-"reactivado": true,
-"vecinos": [
-{
-"autor": "Vecino",
-"fecha": "2026-09-25T08:48:17"
-},
-{
-"autor": "Vecino",
-"fecha": "2026-09-26T10:48:45"
-},
-{
-"autor": "Vecino",
-"fecha": "2026-09-26T11:57:26"
-},
-{
-"autor": "ciudadano",
-"fecha": "2026-09-26T14:04:12"
-},
-{
-"autor": "Silvestre",
-"fecha": "2026-09-27T14:10:00"
-},
-{
-"autor": "Silvestre",
-"fecha": "2026-09-27T14:15:00"
-}
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Olor insoportable contenedor organico",
@@ -9786,7 +10109,8 @@
 "autor": "Silvestre",
 "fecha": "2026-09-27T14:15:27"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Falta de limpieza en C/ Sta Isabel 1 y resto de a calle",
@@ -9808,14 +10132,15 @@
 "autor": "M.L.M.",
 "fecha": "2026-09-27T14:27:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Farola Con Electricidad Defectuosa",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384037&claveAsuntoGestorCom=818446&claveAreaCom=",
 "fecha": "2026-09-27T15:20:00",
 "animo": "normal",
-"extracto": "En la calle José Domingo Olarte, N&deg;14/18 (en frente del bar Vafer), hay una farola con la electricidad defectuosa, que se apaga y enciende...",
+"extracto": "En la calle José Domingo Olarte, N°14/18 (en frente del bar Vafer), hay una farola con la electricidad defectuosa, que se apaga y enciende...",
 "respuesta_ayto": false,
 "tema": "Mobiliario urbano",
 "area": "Espacio público",
@@ -9830,7 +10155,8 @@
 "autor": "Pablo",
 "fecha": "2026-09-27T15:20:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Autobuses",
@@ -9852,7 +10178,8 @@
 "autor": "L.P.",
 "fecha": "2026-09-27T15:21:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Asfalto en Mal estado",
@@ -9874,7 +10201,8 @@
 "autor": "Pablo",
 "fecha": "2026-09-27T15:27:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Carreritas",
@@ -9896,33 +10224,8 @@
 "autor": "L.P.O.",
 "fecha": "2026-09-27T15:27:00"
 }
-]
-},
-{
-"titulo": "Carriles tuvisa",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384036&claveAsuntoGestorCom=818445&claveAreaCom=",
-"fecha": "2026-09-27T15:55:00",
-"animo": "normal",
-"extracto": "No es un carril bus,es un carril exclusivo de TUVISA. Si fuese carril bus,pondria carril bus.Pero como no es para autobuses,pues pone TUVISA. Si se...",
-"respuesta_ayto": false,
-"tema": "TUVISA. Autobuses urbanos",
-"area": "Movilidad y transporte",
-"autor": "M.Y.F.",
-"ultimo_ayto": false,
-"n_comentarios": 2,
-"n_participantes": 2,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "L.P.",
-"fecha": "2026-09-27T15:14:00"
-},
-{
-"autor": "M.Y.F.",
-"fecha": "2026-09-27T15:55:00"
-}
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Carriles tuvisa",
@@ -9948,7 +10251,8 @@
 "autor": "M.Y.F.",
 "fecha": "2026-09-27T15:55:07"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Parque Pirata Lakua",
@@ -9970,33 +10274,8 @@
 "autor": "I.U.M.",
 "fecha": "2026-09-27T16:26:00"
 }
-]
-},
-{
-"titulo": "Es normal que la chofer del bus",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384020&claveAsuntoGestorCom=818429&claveAreaCom=",
-"fecha": "2026-09-27T16:39:00",
-"animo": "triste",
-"extracto": "Se nota que no hiciste uso de el los primeros días de fiestas de vitoria, sobre todo, los días 4 y 5 de agosto a la noche donde íbamos como sardinas...",
-"respuesta_ayto": false,
-"tema": "TUVISA. Autobuses urbanos",
-"area": "Movilidad y transporte",
-"autor": "x.x.x.",
-"ultimo_ayto": false,
-"n_comentarios": 2,
-"n_participantes": 2,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "Alberto",
-"fecha": "2026-09-26T23:54:10"
-},
-{
-"autor": "x.x.x.",
-"fecha": "2026-09-27T16:39:00"
-}
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Es normal que la chofer del bus",
@@ -10018,7 +10297,8 @@
 "autor": "x.x.x.",
 "fecha": "2026-09-27T16:39:48"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Carteles en Calle chiquita 16",
@@ -10040,7 +10320,8 @@
 "autor": "A.P.G.",
 "fecha": "2026-09-27T16:53:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Fachada chiquita 16",
@@ -10062,7 +10343,8 @@
 "autor": "A.P.G.",
 "fecha": "2026-09-27T17:46:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Suciedad en la zona verde del Paseo de Eskibel con Derechos Humanos",
@@ -10084,7 +10366,8 @@
 "autor": "Jesus Rojo de San Jose",
 "fecha": "2026-09-27T18:14:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Peligro por piedras situadas sobre un toldo en zona de juegos infantiles",
@@ -10106,14 +10389,15 @@
 "autor": "A.M.B.",
 "fecha": "2026-09-27T18:14:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Hoy ya Vamos TRES...",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384047&claveAsuntoGestorCom=818455&claveAreaCom=",
 "fecha": "2026-09-27T18:18:00",
 "animo": "muy_triste",
-"extracto": "Vuelvo del PAC debido a TROPIEZO BALDOSA/PERFIL LEVANTADOS,como RESULTADO LUXACI&Oacute;N en DEDO PIE,MUY DOLOROSO y TIEMPO estimado de CURACI&Oacute;N + de 1...",
+"extracto": "Vuelvo del PAC debido a TROPIEZO BALDOSA/PERFIL LEVANTADOS,como RESULTADO LUXACIÓN en DEDO PIE,MUY DOLOROSO y TIEMPO estimado de CURACIÓN + de 1...",
 "respuesta_ayto": false,
 "tema": "Desperfectos en vía pública",
 "area": "Espacio público",
@@ -10128,36 +10412,15 @@
 "autor": "M.M.M.",
 "fecha": "2026-09-27T18:18:00"
 }
-]
-},
-{
-"titulo": "Obras vecino",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=368954&claveAsuntoGestorCom=798510&claveAreaCom=",
-"fecha": "2026-09-27T19:29:00",
-"animo": "normal",
-"extracto": "En la calle Bueno Monreal 2 y 4 llevan A&Ntilde;OS renovando pisos, trabajando únicamente los fines de semana a partir del sábado a las 14 horas. Raro el...",
-"respuesta_ayto": true,
-"tema": "Obras en edificios",
-"area": "Urbanismo - Vivienda",
-"autor": "Vecino",
-"ultimo_ayto": false,
-"n_comentarios": 10,
-"n_participantes": 6,
-"canal": "web",
-"reactivado": true,
-"vecinos": [
-{
-"autor": "Vecino",
-"fecha": "2026-09-27T19:29:00"
-}
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Obras vecino",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=368954&claveAsuntoGestorCom=798510&claveAreaCom=",
 "fecha": "2026-09-27T19:29:35",
 "animo": "normal",
-"extracto": "En la calle Bueno Monreal 2 y 4 llevan A&Ntilde;OS renovando pisos, trabajando únicamente los fines de semana a partir del sábado a las 14 horas. Raro el...",
+"extracto": "En la calle Bueno Monreal 2 y 4 llevan AÑOS renovando pisos, trabajando únicamente los fines de semana a partir del sábado a las 14 horas. Raro el...",
 "respuesta_ayto": true,
 "tema": "Obras en edificios",
 "area": "Urbanismo - Vivienda",
@@ -10172,7 +10435,8 @@
 "autor": "Vecino",
 "fecha": "2026-09-27T19:29:35"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Alcorques sin árboles",
@@ -10194,33 +10458,8 @@
 "autor": "S.G.d.",
 "fecha": "2026-09-27T19:35:00"
 }
-]
-},
-{
-"titulo": "Alumbrado Dolores Ibarruri-Arkaiabidea",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384051&claveAsuntoGestorCom=818459&claveAreaCom=",
-"fecha": "2026-09-27T19:46:00",
-"animo": "triste",
-"extracto": "Otra mas",
-"respuesta_ayto": false,
-"tema": "Alumbrado público",
-"area": "Espacio público",
-"autor": "M.M.",
-"ultimo_ayto": false,
-"n_comentarios": 2,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "M.M.",
-"fecha": "2026-09-27T19:46:00"
-},
-{
-"autor": "M.M.",
-"fecha": "2026-09-27T19:46:00"
-}
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Alumbrado Dolores Ibarruri-Arkaiabidea",
@@ -10246,29 +10485,8 @@
 "autor": "M.M.",
 "fecha": "2026-09-27T19:46:57"
 }
-]
-},
-{
-"titulo": "No es normal",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384052&claveAsuntoGestorCom=818460&claveAreaCom=",
-"fecha": "2026-09-27T20:00:00",
-"animo": "muy_triste",
-"extracto": "No es normal que se pida un libro a otra biblioteca y tarde casi un mes en llegar. Ni que viniese de otro país.",
-"respuesta_ayto": false,
-"tema": "Instalaciones socioculturales",
-"area": "Ocio y cultura",
-"autor": "M.R.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "M.R.",
-"fecha": "2026-09-27T20:00:00"
-}
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "No es normal",
@@ -10290,7 +10508,8 @@
 "autor": "M.R.",
 "fecha": "2026-09-27T20:00:24"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Presencia de residuos y suciedad en el cauce del río Perretxin",
@@ -10312,7 +10531,8 @@
 "autor": "Jesus Rojo de San Jose",
 "fecha": "2026-09-27T20:09:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Molestias peleas y ruidos excesivos de música",
@@ -10338,7 +10558,8 @@
 "autor": "ciudadano",
 "fecha": "2026-09-27T20:48:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Linea 11",
@@ -10368,7 +10589,8 @@
 "autor": "Maru",
 "fecha": "2026-09-27T21:24:00"
 }
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Papelera en parque Borinbizkarra",
@@ -10390,37 +10612,8 @@
 "autor": "B.S.C.",
 "fecha": "2026-09-27T22:08:00"
 }
-]
-},
-{
-"titulo": "Mala actitud conductora L6",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=382114&claveAsuntoGestorCom=815790&claveAreaCom=",
-"fecha": "2026-09-27T22:19:00",
-"animo": "alegre",
-"extracto": "Salgo al paso y debo decir que todas las conductoras con las que he viajado han sido muy amables.",
-"respuesta_ayto": true,
-"tema": "TUVISA. Autobuses urbanos",
-"area": "Movilidad y transporte",
-"autor": "Josu",
-"ultimo_ayto": false,
-"n_comentarios": 6,
-"n_participantes": 5,
-"canal": "movil",
-"reactivado": true,
-"vecinos": [
-{
-"autor": "H.P.M.",
-"fecha": "2026-09-27T16:14:00"
-},
-{
-"autor": "M.H.",
-"fecha": "2026-09-27T20:49:00"
-},
-{
-"autor": "Josu",
-"fecha": "2026-09-27T22:19:00"
-}
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Mala actitud conductora L6",
@@ -10450,95 +10643,8 @@
 "autor": "Josu",
 "fecha": "2026-09-27T22:19:08"
 }
-]
-},
-{
-"titulo": "Pasarela Los ASTRONOMOS",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384057&claveAsuntoGestorCom=818465&claveAreaCom=",
-"fecha": "2026-09-27T22:21:06.741977",
-"animo": "muy_triste",
-"extracto": "Según la acta de la mesa contratación del Ayuntamiento Vitoria Gasteiz del 24 de MARZO 2026 La mesa contratación proponer la adjudicación a una...",
-"respuesta_ayto": false,
-"tema": "Obras en vía pública",
-"area": "Espacio público",
-"autor": "UOAP",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "UOAP",
-"fecha": "2026-09-27T22:21:06.741977"
-}
-]
-},
-{
-"titulo": "Pasarela Los ASTRONOMOS",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384057&claveAsuntoGestorCom=818465&claveAreaCom=",
-"fecha": "2026-09-27T22:23:34.307867",
-"animo": "muy_triste",
-"extracto": "Según la acta de la mesa contratación del Ayuntamiento Vitoria Gasteiz del 24 de MARZO 2026 La mesa contratación proponer la adjudicación a una...",
-"respuesta_ayto": false,
-"tema": "Obras en vía pública",
-"area": "Espacio público",
-"autor": "UOAP",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "UOAP",
-"fecha": "2026-09-27T22:23:34.307867"
-}
-]
-},
-{
-"titulo": "Pasarela Los ASTRONOMOS",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384057&claveAsuntoGestorCom=818465&claveAreaCom=",
-"fecha": "2026-09-27T22:48:39.063485",
-"animo": "muy_triste",
-"extracto": "Según la acta de la mesa contratación del Ayuntamiento Vitoria Gasteiz del 24 de MARZO 2026 La mesa contratación proponer la adjudicación a una...",
-"respuesta_ayto": false,
-"tema": "Obras en vía pública",
-"area": "Espacio público",
-"autor": "UOAP",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "UOAP",
-"fecha": "2026-09-27T22:48:39.063485"
-}
-]
-},
-{
-"titulo": "Pasarela Los ASTRONOMOS",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384057&claveAsuntoGestorCom=818465&claveAreaCom=",
-"fecha": "2026-09-27T22:56:17.000177",
-"animo": "muy_triste",
-"extracto": "Según la acta de la mesa contratación del Ayuntamiento Vitoria Gasteiz del 24 de MARZO 2026 La mesa contratación proponer la adjudicación a una...",
-"respuesta_ayto": false,
-"tema": "Obras en vía pública",
-"area": "Espacio público",
-"autor": "UOAP",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "UOAP",
-"fecha": "2026-09-27T22:56:17.000177"
-}
-]
+],
+"fecha_aprox": false
 },
 {
 "titulo": "Pasarela Los ASTRONOMOS",
@@ -10560,6 +10666,7 @@
 "autor": "UOAP",
 "fecha": "2026-09-27T23:02:33.953362"
 }
-]
+],
+"fecha_aprox": true
 }
 ]
