@@ -3790,7 +3790,10 @@
 "autor": "J.D.",
 "fecha": "2026-11-26T00:51:28"
 }
-]
+],
+"espera_desde": "2026-11-26T00:51:28",
+"respuestas_h": [],
+"texto": "Plaza zaldiaran 9. Se ha avisado ya como 10 veces pero nada que ahi sigue roto igual que el de la calle samaniego frente a la entrada de la hacienda foral. Los ciudadanos tambien vamos a pagar los impuestos cuando nos apetezca como hace este ayuntamiento que aunque avisamos por el unico medio que tenemos las cosas siguen sin arreglarse meses y meses. Ver archivo adjunto"
 },
 {
 "titulo": "Farolas calle La Ribera",
@@ -3813,7 +3816,10 @@
 "autor": "Vecino",
 "fecha": "2026-11-26T08:08:04"
 }
-]
+],
+"espera_desde": "2026-11-26T08:08:04",
+"respuestas_h": [],
+"texto": "Hay dos farolas en la calle La Ribera, a la altura de los portales 1 A y 1 B que están fundidas. Además falta una farola que retiraron por un golpe y no se ha repuesto. Ver archivo adjunto"
 },
 {
 "titulo": "APAGON",
@@ -3831,7 +3837,12 @@
 "n_participantes": 4,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+14.0
+],
+"texto": "En la plaza de los Goros tenemos apagón de farolas, todo a oscuras..."
 },
 {
 "titulo": "terrazas",
@@ -3854,7 +3865,10 @@
 "autor": "mikel",
 "fecha": "2026-11-26T08:20:07"
 }
-]
+],
+"espera_desde": "2026-11-26T08:20:07",
+"respuestas_h": [],
+"texto": "el rincón de amal en la calle el salvador 4 y el bar Vitoria en la misma calle pero número 6, instala incorrectamente las terrazas como se ve en la imagen Ver archivo adjunto"
 },
 {
 "titulo": "Memoriaguneak",
@@ -3872,7 +3886,12 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+92.0
+],
+"texto": "Acabo de enterarme de que en el seminario viejo, más o menos donde está el centro de salud del casco viejo, existió un campo de concentración de Franco. Así como el convento del Carmen está señalado como memoriagunea por el mismo motivo, sería bueno señalizar también este lugar, para evitar el desconocimiento de tan terrible pasado a las personas que frecuentamos este sitio. Milesker."
 },
 {
 "titulo": "Basura tirada en calle coronacion 26",
@@ -3890,7 +3909,12 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+46.6
+],
+"texto": "Hola, de nuevo vuelvo a informar y a reclamar que la empresa de residuos y al ayuntamiento, para que realizen su trabajo más frecuentemente, y mas control policial porfavor, sanciones etc. SIEMPRE hay basura depositada en el suelo, de cualquier manera, AÚN ESTANDO EL CONTENEDOR VACÍO, LAS PERSONAS NO TIRAN LA BASURA DENTRO DEL CONTENEDOR, que es su lugar correspondiente. 1* con esto da muy mala imagen a coronacion y a Vitoria-Gasteiz, es insalubre, hace pocos años esta situación nunca sucedía. 2* Hay personas que abren las bolsas de basura, en consecuencia vienen las palomas etc, esparcen todo por la calle, no es la primera vez que pongo una reclamación por este tema. Porfavor, que haya sanciones por parte de la policía o ayuntamiento para las personas incivicas que tiran basura en el suelo y no cumplen con la normativa. Que venga más frecuentemente el servicio de recogida de residuos porfavor, y la policia Iré informando si se vuelve a repetir....gracias Ver archivo adjunto"
 },
 {
 "titulo": "Aviso a Policia Local - The Factory",
@@ -3908,7 +3932,12 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+144.4
+],
+"texto": "La Policía está siendo grabada por una cámara de videovigilancia ilegal, colocada en la fachada de este establecimiento y que incumple todas las normativas respecto al uso de estas, ya que en la fachada no se indica que es una zona videovigilada, graba toda la calle (desde donde accede la policía) y graba también varios portales y mirados. Que sepa la Policía Municipal que el Ayuntamiento tiene constancia de este tema desde hace meses y que, por supuesto, no han hecho nada. Hoy a las 7:55 de la mañana había una chica esperando fuera del local a que le abriesen, pero justo venía una patrulla de la Policía Municipal. Hasta que no han pasado de largo, no le han abierto. Este local tiene una prohibición vigente que les impide poner música, pero la ponen, y como tienen la cámara de videovigilancia fuera, la quitan en cuanto ven llegar a la Policía. El Ayuntamiento tiene conocimiento de esto, pero pasa."
 },
 {
 "titulo": "Limpieza zona San Martín colindante al Ayuntamiento",
@@ -3926,7 +3955,12 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+15.7
+],
+"texto": "Quisiera solicitar que pase el tercer equipo de limpieza para dejar la zona \"decente \". Han pasado los del carrito que solo limpian bordillos alcorques (solo de las zonas no peatonales) y papeleras Ha pasado la barredora que solo limpia las zonas centrales. Las escaleras de las rampas y los alrededores de los parterres y plazas siguen con montones de hojas que claro con el viento retorna al resto de zonas que ya han limpiado ,con lo cual todo sigue SUCIO. No podría plantearse otro tipo de limpieza por zonas y organizada para que algo quede limpio ?"
 },
 {
 "titulo": "me sorprende",
@@ -3944,7 +3978,12 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+15.0
+],
+"texto": "acabo de ver con mis propios ojos que un camión de reciclaje se ha llevado el contenedor azul o sea cartón y papel luego se ha elevado también el mismo camión el contenedor marrón de otros residuos domésticos. todo en el mismo camión, me expliquen"
 },
 {
 "titulo": "Mendizorrotza temperatura ambiente",
@@ -3967,7 +4006,10 @@
 "autor": "J.G.H.",
 "fecha": "2026-11-26T09:28:01"
 }
-]
+],
+"espera_desde": "2026-11-26T09:28:01",
+"respuestas_h": [],
+"texto": "Egunon Hoy es el segunda vez que sufrimos temperaturas de 25 en la piscina cubierta de Mendi. Y digo sufrimos porque es inaguantable estar nadando (la temperatura del agua tambien es baja) y estar tiritando sin poder pararte un segundo a descansar porque te congelas. Las corrientes de las escaleras, la baja temperatura, la temperatura del agua de las duchas también se nota como baja...y así llevamos 3 meses de idas y venidas con el centro en general y con la piscina más concretamente. Quien quiera comprobarlo que vaya y pruebe a ver sin es capaz de hacer ejercicio con esa temperatura ambiente. No sólo van deportistas, van personas mayores, enfermas, vulnerables por patologías...queremos salir mejor de lo que entramos, no peor y enfermos. Como ciudadanos asumimos nuestras responsabilidades, por favor, asuman las que les corresponden y solventen este problema lo antes posible. Saludos."
 },
 {
 "titulo": "ayuda paseo Ilíada rotonda",
@@ -3990,7 +4032,10 @@
 "autor": "nelson",
 "fecha": "2026-11-26T09:33:21"
 }
-]
+],
+"espera_desde": "2026-11-26T09:33:21",
+"respuestas_h": [],
+"texto": "desde que se realizó la obra y movieron todas los plásticos blancos y rojos y los subieron al carril bici, el estrechamiento de carril que se realizo debido al incendio no se respeta,creando confusión en quien tiene prioridad, por favor coloqué lo platicos de nuevo, me refiero a los que se llenan de agua y modifican y cortan el carril"
 },
 {
 "titulo": "Árboles en la Ciudad",
@@ -4013,7 +4058,12 @@
 "autor": "A.H.G.",
 "fecha": "2026-11-26T08:20:30"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+1.5
+],
+"texto": "No se a quien corresponde el cometido ,pero hay montón de arboles que no han sido sustituidos en la Ciudad. Concretamente en Obdulio López de Uralde faltan 11 desde hace años. Hay ramas rotas que no se han retiradas. Hay un descuido total .!!! En el.paseo de la música hay un árbol central que da pena verlo,parece el árbol del.\"ahorcado \" al igual que en otros muchos lugares . Les rogaría ,hagan.algo.alrespecto !!"
 },
 {
 "titulo": "agua de la piscina lúdica de Ibaiondo a primeras horas fría",
@@ -4036,7 +4086,10 @@
 "autor": "j.A.M.S",
 "fecha": "2026-11-26T09:52:46"
 }
-]
+],
+"espera_desde": "2026-11-26T09:52:46",
+"respuestas_h": [],
+"texto": "hablo en representación de las personas que suelen acudir a las piscinas de Ibaiondo concretamente a la lúdica, de ocho a nueve y media.. se queja de que está fría, ha habido numerosas quejas a los monitores durante esta semana y es curioso como a primera hora está fría y hacia las 10 ha cambiado la temperatura siendo la óptima.. podrían hacer que los usuarios que van a primera hora a media jornada o a última tengan la misma temperatura."
 },
 {
 "titulo": "Parkeetan txakurrak lotuta eramateko araudia betearaztea",
@@ -4054,7 +4107,12 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+23.2
+],
+"texto": "Gasteizko hainbat parke eta berdegunetan ohikoa bihurtu da txakurren jabeek parkera iritsi bezain laster animaliak loturatik askatzea, indarrean dagoen araudiak hala egitea baimentzen ez duen arren. Egoera horrek arazoak sortzen dizkigu bizikletaz ibiltzen garen herritarroi. Askotan, txakurrak bizikleten ibilbidean gurutzatzen dira, bat-batean aurrean agertzen zaizkigu edo gure atzetik korrika hasten dira. Horrek erorketak eta istripuak eragin ditzake, bai txirrindularientzat, bai txakurrentzat eta baita gainerako erabiltzaileentzat ere. Urrutira joan gabe, pasa den astean horrelako hiru gertaera bizi izan nituen: Larreingo parkean, Monasteriogurenen eta Aberasturiko baltsetan. Kezkagarriena da, gainera, jabe batzuek ez dutela egoera kontrolatzeko ahaleginik egiten, eta, kexa egiten diegunean, batzuetan errua bizikletaz goazenei egozten digutela. Parkeak guztionak dira: oinezkoenak, txirrindularienak, haurrenak eta txakurren jabeenak. Horregatik, elkarbizitza bermatzeko arauak guztiontzat dira, eta ezin da norberaren erosotasunaren arabera bete edo ez bete. Udalari eskatzen diot araudia betearazteko kontrolak eta zaintza areagotzea, herritarrak kontzientziatzeko kanpainak egitea eta arau-hausteen aurrean dagozkion neurriak hartzea. Segurtasuna eta elkarbizitza ezin dira borondate onaren esku soilik utzi."
 },
 {
 "titulo": "obras Gamarra",
@@ -4072,7 +4130,12 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+25.8
+],
+"texto": "A quien se le ha ocurrido la brillante idea de dejar en un solo carril la entrada y salida de Vitoria al final de la calle portal de Gamarra ? Salida hacia el parque tecnológico de Álava , polígonos industriales como Gohain . Mucho tráfico , obras desde hace meses . Es tedioso día tras día , atasco tras atasco . Piensen !"
 },
 {
 "titulo": "Calle Florida zona centro circulación sin señales de límite de velocidad",
@@ -4095,7 +4158,10 @@
 "autor": "Vecina",
 "fecha": "2026-11-26T10:12:20"
 }
-]
+],
+"espera_desde": "2026-11-25T13:13:55",
+"respuestas_h": [],
+"texto": "Es evidente que los vehículos, camiones, autobuses, coches circulan a velocidad excesiva, porque no hay señales, ni radar, ni policía que controle el exceso de velocidad con radar móvil, en definitiva, sin límites. Hasta cuándo esta permisividad?? Las aceras tan estrechas no permiten ni cruzarse una silla de ruedas con un cochecito de niños. Por qué no se ensanchan las aceras y se deja un solo carril en el centro de la ciudad (cruce con Dato). Severa contaminación acústica, química, etc Y no se toman medidas urgentes? Vitoria es la green capital? Que me pregunten……."
 },
 {
 "titulo": "Obras en parcela Arkaiate",
@@ -4113,7 +4179,12 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+8716.0
+],
+"texto": "Y que es exactamente un alojamiento rotacional?"
 },
 {
 "titulo": "Fuente pierde agua",
@@ -4136,7 +4207,12 @@
 "autor": "Vecino",
 "fecha": "2026-11-26T10:21:26"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+1.2
+],
+"texto": "La fuente situada en el anillo verde a la altura del puente de Abetxuko pierde agua por el grifo. Ver archivo adjunto"
 },
 {
 "titulo": "Falta de respuesta en el Buzón Ciudadano",
@@ -4163,7 +4239,10 @@
 "autor": "Anonimo",
 "fecha": "2026-11-26T11:34:23"
 }
-]
+],
+"espera_desde": "2026-11-26T11:34:23",
+"respuestas_h": [],
+"texto": "Me parece inaceptable que no se responda a las preguntas, quejas o sugerencias que se hacen en el buzón ciudadano. Planteé una pregunta hace 13 días y no ha habido la más mínima respuesta. La atención a la ciudadanía y hasta la más mínima educación exigen que, cuando se te hace una pregunta, al menos des una respuesta, aunque esa respuesta no sea la que espera el interlocutor. Lamento constatar que eso no ocurre cuando el interpelado es el Ayuntamiento."
 },
 {
 "titulo": "ATASCO POR OBRAS",
@@ -4209,7 +4288,12 @@
 "autor": "R.M.O.",
 "fecha": "2026-11-26T10:18:32"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+1.9
+],
+"texto": "Mientras duren las obras en Portal de Legutiano, hasta mayo 2027 previsiblemente, osea, toda la temporada de baloncesto, se podría estudiar un cambio en las paradas de dicha línea, ya que una vez que llegan hasta el cruce de Reyes Católicos con Portal de Arriaga, podrían ir hasta Avenida de Gasteiz, en vez de girar en Portal de Arriaga para llegar hasta la parada de Paz, etc..... O quizás, dejarnos bajar junto a la gasolinera de Reyes Católicos, Para los que nos bajamos en la última parada, es mucha vuelta y mucho tiempo."
 },
 {
 "titulo": "Cierre de puertas cuando una persona está subiendo al bus",
@@ -4227,7 +4311,12 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+16.9
+],
+"texto": "Quiero denunciar que el conductor de BEI B que sobre las 18:35h ha pasado por el HUA de Txagorritxu ha cerrado las puertas pillando a mi padre en medio. Y las puertas no retroceden, se cierran. A ver a qué conductores/as contratamos. A la ida, un frenazo que se nos han venido encima las dos señoras que estaban sentadas enfrente de nosotros. Una velocidad y unos frenazos que no son normales. Y esto último es bastante habitual. Repito, ¿a qué conductores/as de autobús contratamos?"
 },
 {
 "titulo": "Reclamación formal por conducción brusca y riesgo para la seguridad de los pasajeros. Línea 10",
@@ -4245,7 +4334,12 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+24.8
+],
+"texto": "Quiero presentar una reclamación formal por la conducción temeraria y reiteradamente brusca que se produce en los autobuses de la línea 10. Datos del servicio: - Línea: 10. - Dirección: hacia el centro. - Parada de subida: calle Antonio Amat Maiz, número 28. - Fecha: 25 de noviembre de 2026. - Hora aproximada: 9:50 h. - Conductor: hombre. La conducción de los autobuses de esta línea resulta extremadamente brusca. Durante el trayecto se producen volantazos constantes, frenazos repentinos y arrancadas que hacen que los pasajeros tengan que ir agarrándose continuamente para no perder el equilibrio. La sensación es la de ir montado en una carrera, en lugar de utilizar un servicio de transporte público. Lo ocurrido hoy ha sido especialmente grave. El conductor ha iniciado la marcha cuando yo todavía no había terminado de validar mi tarjeta BAT y me encontraba de pie junto a mi hijo pequeño de 3 años. No nos ha dado tiempo ni siquiera a colocarnos correctamente o sujetarnos antes de arrancar, cuando se lo he dicho no ha frenado para dejarnos tiempo a sentarnos y ha seguido con la ruta dificultando aún más el que pudiéramos sentarnos. Ni una disculpa hemos recibido. Me parece una actuación absolutamente irresponsable. Un frenazo o una maniobra brusca en esas circunstancias podría haber provocado que mi hijo o yo cayéramos al suelo y sufrieramos lesiones. Los conductores deben ser conscientes de que transportan personas, no mercancías. Entre los pasajeros hay niños pequeños, personas mayores y personas con movilidad reducida, que necesitan una conducción prudente y unos segundos para poder sentarse o sujetarse antes de iniciar la marcha. Solicito que se investigue lo sucedido, se identifique el servicio correspondiente y se revise la conducción de los autobuses de esta línea. Asimismo, pido que se adopten medidas para evitar que estas situaciones sigan produciéndose y que se garantice la seguridad de todos los usuarios. No considero aceptable tener que viajar con miedo a sufrir una caída debido a una conducción tan brusca. El transporte público debe ofrecer seguridad y confianza, y lo que he vivido hoy está muy lejos de ello. Solicito una respuesta expresa sobre las actuaciones que se van a llevar a cabo a raíz de esta reclamación."
 },
 {
 "titulo": "Solicitud Refuerzo autobuses linea 6 horario escolar",
@@ -4263,7 +4357,12 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+24.9
+],
+"texto": "Asunto: Solicitud de refuerzo de autobuses en la Línea 6 en horario escolar (días laborables) Estimados/as responsables de TUVISA y del Área de Movilidad: Me pongo en contacto con ustedes para trasladar una queja por la saturación que sufre habitualmente la Línea 6 (Zabalgana - Arkaiate) durante los días laborables, coincidiendo con los horarios escolares. En concreto, el servicio resulta insuficiente en dos franjas horarias críticas: • Por la mañana: entre las 07:15 y las 07:45 h • Al mediodía: entre las 14:30 y las 15:00 h. En estos tramos, la alta afluencia de estudiantes y trabajadores provoca que los autobuses circulen al límite de su capacidad, generando importantes aglomeraciones e impidiendo en ocasiones que los viajeros puedan subir en determinadas paradas, con los consiguientes retrasos para llegar a los centros educativos y puestos de trabajo. Por todo ello, solicito que se estudie el aumento de frecuencias o la incorporación de autobuses de refuerzo en la Línea 6 durante estas dos franjas horarias en días lectivos/laborables. Agradeciendo de antemano su atención, quedo a la espera de su respuesta. Atentamente. Beatriz"
 },
 {
 "titulo": "AUTOBUS CONCIERTO BUESA",
@@ -4281,7 +4380,12 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+71.5
+],
+"texto": "Cada vez que hay un evento deportivo o cultural, hay escasez de autobuses. Mucho Green Capital pero al final hay que acabar cogiendo el coche para trasladarse."
 },
 {
 "titulo": "Control velocidad calle Florida",
@@ -4326,7 +4430,12 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+76.5
+],
+"texto": "Buenos días, esta mañana he estado tirada en la marquesina 20 minutos con el frío que hacía y sabiendo que ya llegaba tarde al trabajo, esperando el autobús de la línea 6 que sale de Arcayate y pasa por mi parada de la Avda. de Santiago a las 06:58. El chófer del bus siguiente me ha dicho que él era el de las 07.00 y no sabía. Siempre pasa algo y nadie sabe nada, ya sé que exponiendo esto no consigo nada pero por lo menos me desahogo. He vivido en varias ciudades y en ninguna funciona el servicio de transportes peor que aquí. Gracias."
 },
 {
 "titulo": "Panel publicitario que dificulta la visibilidad del tráfico",
@@ -4353,7 +4462,12 @@
 "autor": "Te aguantas",
 "fecha": "2026-11-26T12:45:27"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+0.0
+],
+"texto": "El panel publicitario situado en la acera de acceso a la rotonda de la Avenida del Mediterráneo esquina con la Avenida de Naciones Unidas dificulta la visión de los vehículos que llegan por la izquierda desde la calle Etxezarra. El panel está situado encima del paso de peatones por lo que oculta cualquier persona que como peatón esté pasando así como los vehículos que acceden a la rotonda desde la calle Etxezarra. Es bastante peligroso"
 },
 {
 "titulo": "Rotonda Txagorritxu :Pavimento de la calzada con desperfectos",
@@ -4376,7 +4490,12 @@
 "autor": "R.M.M.",
 "fecha": "2026-11-26T13:34:13"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+0.0
+],
+"texto": "El pavimento de la rotonda de Txagorritxu en las zonas donde están las vias del tranvía están bastante deterioradas lo que dificulta el tránsito ya de por sí complicado. Sería conveniente efectuar una reparación ."
 },
 {
 "titulo": "Suciedad",
@@ -4399,7 +4518,12 @@
 "autor": "J.D.",
 "fecha": "2026-11-26T12:31:56"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+1.3
+],
+"texto": "Badaya 1 Ver archivo adjunto"
 },
 {
 "titulo": "Suciedad",
@@ -4422,7 +4546,12 @@
 "autor": "J.D.",
 "fecha": "2026-11-26T12:30:36"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+1.3
+],
+"texto": "Basaya 21 Ver archivo adjunto"
 },
 {
 "titulo": "Barra dominadas Hegoalde",
@@ -4491,7 +4620,10 @@
 "autor": "U.R.N.",
 "fecha": "2026-11-26T17:27:44"
 }
-]
+],
+"espera_desde": "2025-03-12T08:55:52",
+"respuestas_h": [],
+"texto": "Hola mi nombre es Franco Cusano y he perdido mi pasaporte italiano. Si alguien lo ha entregado a la policia local que se contacten conmigo por favor.[........]"
 },
 {
 "titulo": "Seguridad vial en Salburua",
@@ -4514,7 +4646,10 @@
 "autor": "VZ",
 "fecha": "2026-11-26T19:09:29"
 }
-]
+],
+"espera_desde": "2025-06-24T09:24:17",
+"respuestas_h": [],
+"texto": "En la calle Boulevard de Salburua la mayor parte de los pasos de peatones se dividen en dos, teniendo que pulsar dos botones diferentes para que se pongan los semáforos en verde (porque no se coordinan automáticamente) y teniendo que quedarse los peatones y bicicletas en un hueco muy estrecho en medio de la carretera a la espera de que el otro semáforo se ponga en verde, con coches por delante y por detrás. Me sorprende que quien lo diseñase no se diera cuenta de lo peligroso que es especialmente para los niños y la gente mayor, cualquier día vamos a tener un accidente si no se hacen pasos de peatones continuos."
 },
 {
 "titulo": "Colocación de semáforo con pulsador en avenida salburua 3 en el cual se ha producido un atropello de una niña de 3 años",
@@ -4537,7 +4672,10 @@
 "autor": "VZ",
 "fecha": "2026-11-26T19:14:29"
 }
-]
+],
+"espera_desde": "2026-11-10T08:25:53",
+"respuestas_h": [],
+"texto": "Llevo llamando muchas veces al 010 para la colocación de un semáforo con pulsador en el único paso peatonal de avenida Salburua 3 que no tiene. Todos los pasos peatonales de la avenida tienen menos ese. Muchas veces he visto y he tenido en primera persona sustos en ese punto. Es una calle con muchísima circulación y después del atropello de una niña de 3 años veo la necesidad inmediata de poner un semáforo. Somos de los que hasta que no pasa nada no se actúa pues , ahora se debe actuar en ese punto negro de avenida salburua 3 ."
 },
 {
 "titulo": "OLORES HORRIBLES EN LA LUDOTECA DEL C.C. HEGOALDE",
@@ -4560,7 +4698,10 @@
 "autor": "J.C.G.",
 "fecha": "2026-11-26T20:20:14"
 }
-]
+],
+"espera_desde": "2026-11-26T20:20:14",
+"respuestas_h": [],
+"texto": "Queremos trasladar nuestra preocupación por los fuertes olores a aguas estancadas que llevamos semanas sufriendo en la ludoteca. Esta situación hace que resulte muy desagradable permanecer en el espacio y disfrutar de las actividades con nuestros hijos e hijas. Precisamente acudimos a la ludoteca para compartir un rato agradable en familia, algo que actualmente se está viendo afectado por este problema. Nos preocupa especialmente que, si la situación continúa, muchas familias acabemos dejando de acudir durante los meses de invierno. Por ello, pedimos al Ayuntamiento que revise el origen de estos olores y tome las medidas necesarias para solucionarlo cuanto antes. Gracias por vuestra atención"
 },
 {
 "titulo": "Arbolado calle Rafael Alberti",
@@ -4583,7 +4724,12 @@
 "autor": "B.B.C.",
 "fecha": "2026-11-26T21:36:27"
 }
-]
+],
+"espera_desde": "2026-11-26T21:36:27",
+"respuestas_h": [
+72.1
+],
+"texto": "Buenos días. Según la Ordenanza de Gestión y Protección del Arbolado Urbano, en su Título 2 \"Normas Básicas de Gestión de Arbolado\", en su artículo 20 Servidumbres (capítulo 2 - Condiciones míninas) menciona en su apartado 1 que \"la distancia mínima del eje del árbol a línea de edificación........ Las copas de los árboles deben respetar, sin invadir. un espacio mínimo de 1 metro a partir de fachadas..... Los Magnolios son árboles de copa ancha cuya distancia mínima a fachadas o miradores debería ser de 4 m. Cosa que no cumplen, al menos, desde los números 2, 4 y 6 de la calle Rafael Alberti y especialmente donde hay miradores. La última poda que se realizó en dicha calle fue el 13-05-2021. Poda que. por cierto se realizó sin ningún tipo de control ya que los magnolios fueron podados dándoles una forma de pino por lo que la punta de los mismos ha crecido sustancialmente. Al día de hoy debo decirles que dichos árboles siguen creciendo, como es natural, y su expansión se está aproximando cada vez mas a los miradores y, lo que es peor, entorpecen la visibilidad nocturna ya que estos magnolios cubren en parte las farolas de la calle. Ruego al Ayuntamiento que se tome en serio el problema ya que no se trata solo de estética, hay también abejas e insectos que acuden a las flores de dichos árboles con lo que resulta muy fácil que se cuelen por las ventanas. Gracias por su atención."
 },
 {
 "titulo": "Baldosas rotas Plaza Porticada",
@@ -4606,7 +4752,10 @@
 "autor": "Javi",
 "fecha": "2026-11-26T22:17:40"
 }
-]
+],
+"espera_desde": "2026-11-26T22:17:40",
+"respuestas_h": [],
+"texto": "Buenos días, Después de poner quejas y pasar tanto tiempo sin hacer nada por fin se han puesto a reparar el hundimiento que hay en Plaza Porticada número 4, Resulta que han puesto 5 baldosas rotas en vez de sustituirlas, vamos que lo han dejado peor, y no es excusa porque ese material es piedra natural y si la pides te la proporcionan. Espero que no dejen la chapuza que estan haciendo. No pongo mas fotos porque no me deja. Ver archivo adjunto"
 },
 {
 "titulo": "Bicis abandonadas",
@@ -4629,7 +4778,10 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-26T22:40:10"
 }
-]
+],
+"espera_desde": "2026-11-26T22:40:10",
+"respuestas_h": [],
+"texto": "Sancho el sabio 17 Ver archivo adjunto"
 },
 {
 "titulo": "Bicis abandonadas",
@@ -4652,7 +4804,10 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-26T22:41:29"
 }
-]
+],
+"espera_desde": "2026-11-26T22:41:29",
+"respuestas_h": [],
+"texto": "Fueros 24 enfrente Ver archivo adjunto"
 },
 {
 "titulo": "Bicis abandonadas",
@@ -4675,7 +4830,10 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-26T22:43:04"
 }
-]
+],
+"espera_desde": "2026-11-26T22:43:04",
+"respuestas_h": [],
+"texto": "Dato 11 esquina general alava 7 Ver archivo adjunto"
 },
 {
 "titulo": "Bicis abandonadas",
@@ -4698,7 +4856,10 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-26T22:44:18"
 }
-]
+],
+"espera_desde": "2026-11-26T22:44:18",
+"respuestas_h": [],
+"texto": "Plaza de la cosntitucion 8 Ver archivo adjunto"
 },
 {
 "titulo": "Bicis abandonadas",
@@ -4721,7 +4882,10 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-26T22:47:32"
 }
-]
+],
+"espera_desde": "2026-11-26T22:47:32",
+"respuestas_h": [],
+"texto": "Ramon y cajal 5 Ver archivo adjunto"
 },
 {
 "titulo": "Bicis abandonadas",
@@ -4744,7 +4908,10 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-26T22:48:54"
 }
-]
+],
+"espera_desde": "2026-11-26T22:48:54",
+"respuestas_h": [],
+"texto": "Fueros 17 Ver archivo adjunto"
 },
 {
 "titulo": "Bicis abandonadas",
@@ -4767,7 +4934,10 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-26T22:52:25"
 }
-]
+],
+"espera_desde": "2026-11-26T22:52:25",
+"respuestas_h": [],
+"texto": "Plaza general loma esquina general alava Ver archivo adjunto"
 },
 {
 "titulo": "Semáforo estropeado o mal regulado",
@@ -4790,7 +4960,10 @@
 "autor": "M.J.N.",
 "fecha": "2026-11-26T23:19:30"
 }
-]
+],
+"espera_desde": "2026-11-26T23:19:30",
+"respuestas_h": [],
+"texto": "Desde hace unos días he observado que el semáforo de Vicente Goicoechea no tiene muñequito rojo, es decir, que los peatones siempre tienen prioridad. Creo que está estropeado o mal regulado. A veces se producen retenciones de vehículos que forman cola hasta la rotonda de Lovaina y también se da el caso de que para que un coche pase se completan varios ciclos de semáforo y aún quedan coches esperando. Algo está mal ahí. Por favor, revisadlo. Gracias"
 },
 {
 "titulo": "Semáforos de la avenida",
@@ -4813,7 +4986,10 @@
 "autor": "A.A.C.",
 "fecha": "2026-11-27T05:40:11"
 }
-]
+],
+"espera_desde": "2026-11-27T05:40:11",
+"respuestas_h": [],
+"texto": "Han modificado todos los semáforos y sus cruces. No es lógico que se queden los vehículos atascados en los cruces incluso llegando a bloquear el paso de los tranvías y recorrer desde Honduras hasta portal de Castilla lo que antes suponía un trayecto de unos 12/13 minutos ahora supere los 30. Genera mucho atasco y cuando se abre uno se cierra el siguiente. Felicitar al ingeniero que ha empeorado su fluidez. Si no quieren que usemos nuestros vehículos privados y usemos el transporte público lo están consiguiendo."
 },
 {
 "titulo": "TERRAZA, SUCIEDAD MÁXIMA Y DEMÁS BAR RON ZARAMAGA",
@@ -4836,7 +5012,10 @@
 "autor": "Harta",
 "fecha": "2026-11-27T06:03:11"
 }
-]
+],
+"espera_desde": "2026-11-27T06:03:11",
+"respuestas_h": [],
+"texto": "Hola. Es vergonzoso que tras varias quejas puestas en este Espacio al igual que en Policía y en el 010 después de muchos meses, nadie haya pasado por dicho bar. Lo próximo es empezar a ver cucarachas. La terraza pegada y sin distancia del edificio, no la barren nunca y hay enseres que van acumulando [Eliminado] y están ahí permanentes. Si todo esto ya está avisado tantas veces, ¿Por qué sigue así?. Hay un problema de incumplimiento por estar pegada a las dos fachadas laterales, hay gente mayor que no puede pasar por ahí, hay una suciedad extrema y si añadimos que toda la zona está recientemente reformada (aunque nadie que pase por ahí por primera vez lo diría). ¿Por qué les permitís ésto? ES UN ASCO y un abandono absoluto."
 },
 {
 "titulo": "Farola fundida en camino de Santa Teresa",
@@ -4859,7 +5038,13 @@
 "autor": "J.M.G.",
 "fecha": "2026-11-26T20:50:47"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+56.9,
+11.1
+],
+"texto": "Informo de una farola fundida en el camino de Santa Teresa. Está ubicada en la zona central, cerca de la verja de entrada a la residencia diocesana, junto al Seminario. Ruego su revisión y reparación, porque es una zona bastante oscura y que es frecuentada por paseantes, ciclistas, etc."
 },
 {
 "titulo": "monopatines",
@@ -4882,7 +5067,10 @@
 "autor": "E.G.",
 "fecha": "2026-11-27T08:19:16"
 }
-]
+],
+"espera_desde": "2026-11-27T08:19:16",
+"respuestas_h": [],
+"texto": "Usuarios generalmente masculinos de negro y con mascarilla tapados hasta los ojos para que no se les pueda identificar cuando hace sus fechorías Es llamativo que casi todos van de la misma facha porque será"
 },
 {
 "titulo": "iluminacion navideña",
@@ -4905,7 +5093,10 @@
 "autor": "enkarna",
 "fecha": "2026-11-27T08:22:11"
 }
-]
+],
+"espera_desde": "2026-11-27T08:22:11",
+"respuestas_h": [],
+"texto": "la megafonia muy mal no se oía en la mitad de la plaza y podíais poner un escenario mas alto. muy bonita la iluminación salvo la avenida gasteiz que sigue igual de fea es una pena que no pongáis otra mas atractiva"
 },
 {
 "titulo": "Vestuario familiar c.c salburua",
@@ -4923,7 +5114,12 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+36.1
+],
+"texto": "Me parece una vergüenza que cada dos por tres el vestuario familiar del centro cívico de salburua esté cerrado,o bien porque supuestamente hay algún problema con las tuberías o no encuentran la llave o a saber qué excusas se inventan. mi hija es pequeña y no puede entrar sola a ningún vestuario. No tiene por qué ir a los vestuarios de hombres acompañada de su padre porque no le queda más remedio. Es una situación que se repite ya muy a menudo desde el año pasado y muchos padres que acompañan a sus hijas se ven afectados."
 },
 {
 "titulo": "TRAFICO POR LA VIRGEN BLANCA",
@@ -4946,7 +5142,10 @@
 "autor": "a.m.n.",
 "fecha": "2026-11-27T08:32:49"
 }
-]
+],
+"espera_desde": "2026-11-27T08:32:49",
+"respuestas_h": [],
+"texto": "Me gustaría trasladar una sugerencia respecto a la seguridad vial en el entorno de la plaza de la Virgen Blanca y la calle Mateo Moraza. En determinados días del año en los que se produce una gran concentración de peatones, considero necesario restringir por completo el tráfico rodado, incluyendo el paso de autobuses urbanos. Debido a la enorme afluencia de gente, muchos viandantes cruzan sin mirar e incluso parecen no percatarse de que por allí discurre una calzada, lo que genera un riesgo elevado de atropello. Cortar la circulación de manera puntual en estas fechas clave garantizaría la seguridad de todos."
 },
 {
 "titulo": "se necesitan un par de monitores o personas en centros bizan",
@@ -4964,7 +5163,12 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+133.3
+],
+"texto": "sería bueno que los centros visan habría un par de personas tipo monitores o personas que puedan socializar con otras que por enfermedad u otras causas se les deja una especie de vacío por parte del resto de las personas y que al final no pueden jugar haciendo de ellas un paria por tener una enfermedad a esto se le podría llamar bullying a una persona mayor"
 },
 {
 "titulo": "Recogida de hojas en las aceras.",
@@ -4982,7 +5186,12 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+192.7
+],
+"texto": "Buenas tardes. Leo en Gasteiz On, que en Vitoria-Gasteiz se disponen de 2 equipos de 5 personas para la recogida de hojas en la ciudad. ¿ Es cierta la noticia ?. De serlo me parece totalmente insuficiente, y me remito a los resultados vistos cotidianamente en las calles, muy peligroso para los transeúntes y vehículos. Incrementen el número de equipos vista su necesidad."
 },
 {
 "titulo": "toneladas de hojas Portal de Foronda impares",
@@ -5032,7 +5241,10 @@
 "autor": "N.Z.M.",
 "fecha": "2026-11-27T09:11:17"
 }
-]
+],
+"espera_desde": "2026-11-24T08:05:51",
+"respuestas_h": [],
+"texto": "Bicis? Sería un sueño cuando era obligatorio llevarla porque absolutamente nadie las lleva a las 8 de la mañana"
 },
 {
 "titulo": "C/ Portal de Gamarra, se va a cerrar la salida",
@@ -5055,7 +5267,10 @@
 "autor": "belen",
 "fecha": "2026-11-27T09:25:01"
 }
-]
+],
+"espera_desde": "2026-11-27T09:25:01",
+"respuestas_h": [],
+"texto": "Comunica al Servicio 010 que en C/ Portal de Gamarra, se va a cerrar la salida que utiliza mucha gente para ir a trabajar. Solicita saber a que hora se va a cerrar y abrir el paso. Además, informa que no hay nada publicado en la web. Solicita saber por parte del ayuntamiento esta información en la web."
 },
 {
 "titulo": "limpieza bidegorri Iturritxu y calle Raimundo Olabide",
@@ -5078,7 +5293,12 @@
 "autor": "N.Z.M.",
 "fecha": "2026-11-27T09:15:39"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+0.3
+],
+"texto": "Ha pasado más de una semana desde el aviso de limpieza de hojas de estos 2 bidegorris en VG garbi, y siguen igual, de manera que con las últimas lluvias se anegan los sumideros y dejan inutilizable el propio bidegorri. Poca eficacia !"
 },
 {
 "titulo": "Feria del trueque de libros. Día de las bibliotecas",
@@ -5096,7 +5316,12 @@
 "n_participantes": 4,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+766.1
+],
+"texto": "Teníamos mucha ilusión por ir a la feria del trueque. Llevamos 6 libros y tras mirar los stand de libros infantiles de 0 a 7 años y de 8 a 12 , decidimos dejar solo 3 libros. Fuimos el domingo. Una desilusión ya que había muchos libros en las cajas y las mesas estaban repletas de libros que no interesaban a las criaturas. Estuvimos 1 hora y medía, hubiera estado genial que si al cabo de 30 minutos se observa que los libros que hay no llaman la atención se pudieran retirar y poner nuevos o actualizar poniendo los que estaban en las cajas. Libros bastante viejos, cómics en francés y chino y guías de hábitos saludables para criaturas en las mesas de 0 a 7 años. La sensación fue la de regalar libros más que hacer trueques justos. Los libros que depositamos nada mas entregarlos la chica que amablemente nos atendió nos comentó que estaban en muy buen estado y eran buenos. ( El grufalo, Búsqueda de Wally, etc). Salimos bastante desilusionados con los libros que vimos, nada actuales."
 },
 {
 "titulo": "Descalce",
@@ -5119,7 +5344,12 @@
 "autor": "Josu",
 "fecha": "2026-11-27T10:57:40"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+0.8
+],
+"texto": "Aviso al Servicio de Parques que hay un árbol descalzado ya seco frente a la gasolinera Onaindia, junto a la rotonda de Portal de Arriaga. Añado foto. Gracias. Ver archivo adjunto"
 },
 {
 "titulo": "Bache peligroso",
@@ -5137,7 +5367,10 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [],
+"texto": "Hay un bache peligroso profundo en la calle Fontecha como para provocar un reventón de neumatico o una avería mayor en la dirección de un vehículo o la caída de un viandante y de noche lo ves cuando lo has pisado circulando."
 },
 {
 "titulo": "Parque Arriaga",
@@ -5160,7 +5393,10 @@
 "autor": "Arturo",
 "fecha": "2026-11-27T12:43:20"
 }
-]
+],
+"espera_desde": "2026-11-27T12:43:20",
+"respuestas_h": [],
+"texto": "Debajo un pino junto a la entrada del parking y carga eléctrica hay personas q pernoctan Ver archivo adjunto"
 },
 {
 "titulo": "Área recreativa Infantil n156",
@@ -5178,7 +5414,10 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [],
+"texto": "Hola: Al puente de los columpios de madera de este área recreativa infantil, le falta una madera quedando un agujero peligroso para los niños. Solicito arreglen el desperfecto. Gracias Ver archivo adjunto"
 },
 {
 "titulo": "Página web: El Buzón ciudadano, paso a paso",
@@ -5201,7 +5440,10 @@
 "autor": "Una ciudadana agradecida",
 "fecha": "2026-11-27T12:45:34"
 }
-]
+],
+"espera_desde": "2026-11-27T12:45:34",
+"respuestas_h": [],
+"texto": "Agradecimiento a todas las personal de los Servicios Públicos que prestaron asistencia el pasado viernes 20 de noviembre en la ubicación Plaza de La Provincia 12: Bomberos, Policía Municipal, Ertzaintza, Sanitarios... Todo un despliegue de medios pero sobre todo de GRANDES PERSONAS que hicieron que una intervención dirigida a personas mayores (con lo que para ellas puede suponer) se quedara en su subconsciente tan solo como \"una anécdota para contar a los nietos...\" MILA ESKER DENOI."
 },
 {
 "titulo": "Bancos",
@@ -5219,7 +5461,10 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [],
+"texto": "Piden poner bancos nuevos en Sansomendi en la calle Alfonso de Sarria"
 },
 {
 "titulo": "Bolardo en mal estado",
@@ -5237,7 +5482,10 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [],
+"texto": "En la calle Aretxabaleta, a la altura del número 58 hay tres bolardos que impiden el paso de vehículos hacia la calle Larrea. El bolardo central está doblado y pese a estar abierto no se puede sacar, parece que algún vehículo lo ha golpeado y doblado. En el caso de que algún vehículo de emergencias tuviese que acceder a las viviendas situadas en la calle Aretxabaleta justo antes de los bolardos no podría hacerlo, hay que tener en cuenta que el acceso para vehículos grandes como un camión de bomberos, solo podría hacerse por ahí puesto que hay un estrechamiento de la vía que impide que se acceda desde la dirección contraria."
 },
 {
 "titulo": "Señal que se cae en parque infantil",
@@ -5255,7 +5503,10 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [],
+"texto": "En Salburua, en el campo de futbol de gabriela mistral, hay una señal inclinada que está a punto de caer. Los chavales se apoyan y tiene mucho movimiento e inclinacion. La base está muy inestable. Hay riesgo de que le caiga a alguien encima. Ruego vayan lo antes posible. Gracias. Ver archivo adjunto"
 },
 {
 "titulo": "Deterioro de las canchas de la calle Logroño/Los Herrán",
@@ -5273,7 +5524,12 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+695.3
+],
+"texto": "Las canchas de fútbol sala y baloncesto de la calle Logroño/Los Herrán, conocidas como las canchas negras y verdes por el color de su suelo, están muy deterioradas. Las vallas que están detrás de las porterías están todas rotas, los postes metálicos de las porterías también, las redes de las canastas no existen, la pintura de los campos ha desaparecido, etc. Por todo ello solicito su reparación. También solicito, ya que últimamente un colectivo amplio de gente utiliza lugares no aptos en ese lugar para jugar al voleibol, que se instalen soportes y pinten campos para jugar al voleibol en dicho parque. Gracias"
 },
 {
 "titulo": "columpios del parque de Arriaga así como barco pirata de Ibaiondo",
@@ -5291,7 +5547,10 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [],
+"texto": "me gustaría saber si se van a arreglar los parques infantiles que están situados en Ibaiondo el llamado barco pirata así como la zona infantil del parque de Arriaga que está muy deteriorada y con mucho peligro para los chavales con astillajes puntas salidas etcétera"
 },
 {
 "titulo": "Baldosa",
@@ -5309,7 +5568,10 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [],
+"texto": "Simon de anda 1 Ver archivo adjunto"
 },
 {
 "titulo": "Colocación de un vallado peligroso",
@@ -5332,7 +5594,10 @@
 "autor": "M.M.P.",
 "fecha": "2026-11-27T13:41:36"
 }
-]
+],
+"espera_desde": "2026-11-27T13:41:36",
+"respuestas_h": [],
+"texto": "Orri honen bidez gure kexa adierazi nahi dugu: Adineko eliztar talde bat gara, eta \"Gure Aita\" elizan, Luis Heintz kalean, Gaztela kaletik nahiko hurbil dagoena, meza hartzen dugu larunbatero, gaueko zazpietan. Gaztela kaletik elizara jotaen garenok aurreko larunbatean ezin izan genuen Luis Heintz kalerantz hartu, izkina hori hesitu dutelako, espaloi osoa eta errepidearen zati bat hartuz. Ez dute ezer jarri oinezkoak pasatu ahal izateko eta horregatilk arrisku larrian jarri behar dugu elizara iristeko. Pertsona helduak gara, batzuk mugikortasun- zailtasunekin. Arazo eta arrisku hau zabaltzen zaie bizilagun askori. Arren eskatzen dizuegu arazo honetaz arduratzea eta lehenbailehen konpontzea."
 },
 {
 "titulo": "FAROLAS",
@@ -5359,7 +5624,10 @@
 "autor": "a",
 "fecha": "2026-11-27T14:06:40"
 }
-]
+],
+"espera_desde": "2026-11-25T15:18:13",
+"respuestas_h": [],
+"texto": "Las farolas que hay en la calle SIERRA DE ANDIA ( lakuabizkarra) tienen más de 35 años, no les parece tiempo suficiente para cambiarlas, modernizarlas y que tengan la utilidad que corresponde ...osea que ALUMBREN pq da miedo lo oscura que está la calle y no es la única en este barrio, pónganse las pilas ( y nunca mejor dicho)"
 },
 {
 "titulo": "en respuesta",
@@ -5382,7 +5650,12 @@
 "autor": "Xavi",
 "fecha": "2026-11-26T15:00:13"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+23.2
+],
+"texto": "recibo una contestación suya que no es posible lo que yo he dicho y que no tienen ni calle ni número de calle la calle es Castrillo quejana número 60, y si es cierto que el camión se llevó los dos contenedores, lástima no haberlo grabado, pero su respuesta a la mía creo que es de mala educación., y el GPS Para que lo tengo activado. contenedor azul y contenedor marrón mismo camión y mismo momento"
 },
 {
 "titulo": "portería suelta en el campo de fútbol junto al centro cívico Lakua de sansomendi",
@@ -5405,7 +5678,10 @@
 "autor": "j.A.M.S",
 "fecha": "2026-11-27T14:14:11"
 }
-]
+],
+"espera_desde": "2026-11-23T08:27:30",
+"respuestas_h": [],
+"texto": "una de las porterías que está en el campo de fútbol junto al centro cívico Lakua de sansomendi está totalmente inclinada no está anclada con el consiguiente peligro de que algún chaval se cuelgue y se le caiga encima por favor pasen a anclarla. la portería en concreto está saliendo de los vestuarios"
 },
 {
 "titulo": "pintada denigrante",
@@ -5428,7 +5704,12 @@
 "autor": "jon",
 "fecha": "2026-11-27T10:05:49"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+4.2
+],
+"texto": "En parque salinillas de buradon v (42.8428378, -2.7061336) Ver archivo adjunto"
 },
 {
 "titulo": "¿Para cuando un sistema de control para polizones en el BEI?",
@@ -5451,7 +5732,12 @@
 "autor": "Un usuario",
 "fecha": "2026-11-27T07:34:17"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+7.0
+],
+"texto": "Llevamos ya años disfrutando del BEI en nuestra ciudad. Sin embargo, aún no es posible controlar a todos los y las (mayoría) estudiantes nacionales y no nacionales que hacen alarde incluso de no pagar por un servicio que reciben. En horario de 7:30 hasta las 8:30 y en el de vuelta sobre las 14:00, la minoría somos los que pagamos. ¿Para cuándo el sistema de control? Luego sale en la radio una persona responsable de TUVISA indicando que el número de personas que no pagan es \"residual\". Esa persona está claro que no viaja en urbano. Por favor, implanten ya un sistema, el que sea, y con lo recaudado, sigan actualizando la flota de autobuses, que hay algunos vehículos en un estado lamentable. Gracias"
 },
 {
 "titulo": "Ratas en las basuras",
@@ -5501,7 +5787,12 @@
 "autor": "Elena",
 "fecha": "2026-11-26T17:32:30"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+21.1
+],
+"texto": "Buenas tardes, nos acaba de dejar en la parada, de Landaberde, a dos personas la línea 4, después de llevar más de 10 minutos esperando. Nos ha indicado (no ha abierto ni la puerta) que venía otro detrás. Han pasado otros 5 minutos y no aparece ninguno. Por qué nos ha dejado tiradas y nos ha recogido? Si ya iba con un retraso de 8 min y se ha parado a dejar gente."
 },
 {
 "titulo": "SPEIS-2022 Convocatoria de oferta de empleo público.",
@@ -5574,7 +5865,12 @@
 "autor": "S.C.D.",
 "fecha": "2026-11-27T14:50:59"
 }
-]
+],
+"espera_desde": "2026-11-27T14:50:59",
+"respuestas_h": [
+4.9
+],
+"texto": "Pido por favor que pasen algún día las barredoras por mi calle que llevan más de semana y media que no las veo pasar cuando antes pasaban a diario, y está de vergüenza, que hasta yo he tenido que barrer la acera de delante de mi casa porque sino no podía entrar en mi casa y está otra vez que da asco, las hojas tb se depositan en la carretera por donde pasamos los vecinos y esta que parece un barrizal Pido por favor al ayuntamiento y a la señora alcaldesa que los vecinos de ibaiondo tb pagamos rigurosamente los impuestos o es que se han estropeado todas las barredoras de la ciudad o es que no llegan a mi barrio Un saludo"
 },
 {
 "titulo": "Examen de Euskera",
@@ -5619,7 +5915,12 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": []
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+174.9
+],
+"texto": "Desde hace aproximadamente tres meses permanecen abandonados sobre un parterre ajardinado en la calle Navarro Villoslada, 1 (en las inmediaciones de los establecimientos de hostelería situados en dicho tramo), diversos objetos y enseres, entre los que se encuentran una lona de gran tamaño y una escalera. La presencia de este material provoca un evidente deterioro de la zona verde, genera insalubridad y suciedad y supone un uso indebido del espacio público. Con anterioridad a este escrito se ha puesto en conocimiento en reiteradas ocasiones mediante llamadas telefónicas al servicio 010, envío de fotografías a los canales de atención ciudadana y avisos a la Policíal, habiéndose producido una derivación de responsabilidades entre departamentos sin que, transcurridos tres meses, se haya procedido ni a la identificación del titular ni a la retirada subsidiaria de los enseres. Pasen a retirar. Foto Ver archivo adjunto"
 },
 {
 "titulo": "Riesgos en el urbano",
@@ -5642,7 +5943,12 @@
 "autor": "R.G.67",
 "fecha": "2026-11-27T08:53:31"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+6.2
+],
+"texto": "Los dos casos corresponden a hoy, viernes, 27 de noviembre. 1.- Línea 5A Astegieta. [Eliminado] Al entrar olía a gasóleo. El pasillo estaba sucio de esa sustancia y patinaba. Una usuaria se lo ha hecho saber al conductor. Le ha negado la mayor. Desconozco cómo se limpian los urbanos, pero igual sería conveniente hacer un repaso antes de comenzar el servicio. Y un poquito de civismo por parte del chófer, por aquella campaña de las buenas prácticas... 2.- Línea 8 Unibertsitatea. Urbano que ha llegado a las 8:30 al Campus. ¿Está permitido que el chófer lleve auriculares? ¿No supone un riesgo para la seguridad de los pasajeros?"
 },
 {
 "titulo": "Queja por omisión de una parada en la línea 11",
@@ -5669,7 +5975,12 @@
 "autor": "H.D.S.",
 "fecha": "2026-11-26T08:57:24"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+30.6
+],
+"texto": "Hoy, 26 de noviembre, a las 08:02 de la mañana el conductor de la línea 11 no ha recogido a cinco personas en la parada de Naciones Unidas. Los pasajeros estábamos al borde de la plataforma y el conductor, que nos ha visto perfectamente, no ha parado."
 },
 {
 "titulo": "Vergüenza linea 9 7:15 de la mañana",
@@ -5692,7 +6003,13 @@
 "autor": "Vecino",
 "fecha": "2026-11-26T15:46:02"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+42.7,
+23.4
+],
+"texto": "Es una vergüenza la línea 9 que sale de goikolarra todos los días a las 7:15, bueno eso dice la teoría, la mitad de los días llega TARDE sin cartel puesto y lo peor de todo es que no viene de dar otra vuelta en la que pueden surgir retrasos ES LA PRIMERA VUELTA y viene de su casa. Es vergonzoso que todas las semanas estemos igual, que son horas en las que la gente coge el autobús para ir a trabajar o ir al colegio. A ver si tenemos un poco más de fundamento…. No es normal que esté en la parada el bus que sale a las 7:35 y que no esté el de las 7:15."
 },
 {
 "titulo": "Tuvisa y conductores",
@@ -5715,7 +6032,12 @@
 "autor": "M.N.N.yo",
 "fecha": "2026-11-26T06:36:04"
 }
-]
+],
+"espera_desde": null,
+"respuestas_h": [
+32.7
+],
+"texto": "Día 24 a las dos y cuarto en la calle avenida de zabalgana subi al autobús 129 el conductor acelera de repente cuando estoy en el pasillo para sentarme y me caigo al suelo el conductor sigue su marcha sin importale como estoy y sin levantarme del suelo Me quieren ayudar unas chicas y no podían ni ayudarme porque el conductor sigue su marcha Ya le digo que pare para incorporarme y me dice que ruede hasta los asientos y me agarre que el no tiene que parar Este conductor tiene muy malas formas al hablar con los usuarios tuve que pedirle que parase porfavor para incorporarme Si no está agusto en su puesto que se quede en su casa pero que no nos trate cómo ganado somos personas y no animales..."
 },
 {
 "titulo": "Baldosa caida en acera",
@@ -5788,7 +6110,12 @@
 "autor": "Sonia",
 "fecha": "2026-11-27T16:38:28"
 }
-]
+],
+"espera_desde": "2026-11-27T16:38:28",
+"respuestas_h": [
+27.0
+],
+"texto": "En una ciudad como Gasteiz, en la que estamos escuchando continuamente que se utilice el transporte público, creo que a veces, hay conductores de tuvisa que se agarran a las normas estrictamente y digo esto porque concretamente el día 19 de diciembre a las 17,02 horas, como todos los martes, mi hijo y yo nos dispusimos a coger el autobus para ir al centro, el conductor debería tener un mal día porque no se fijó más que en que el niño llevaba un patinete que no se pliega, por lo tanto no podíamos subir. Y ahí nos plantó y llegamos tarde a todos los sitios. Probablemente esa norma exista, pero no me parece tan importante lo que subas al autobús como el respeto que tengas con el resto de pasajeros y nosotros hasta el momento hemos cogido muchos autobuses con patinete incluído y no hemos tenido ni una sola queja. Lo mismo que el patinete, también puede molestar la funda con la trompeta que yo llevaba, el carro de la compra de fulanito, la silleta plegada de mi hermana o el paraguas mojado de la pasajera de enfrente.. Por favor, soy usuaria del transporte público a diario y realmente suelo pensar que los conductores tienen una santa paciencia pero desde luego ese día no era el caso."
 },
 {
 "titulo": "Paso de peatones Nadine gordimer",
@@ -5811,7 +6138,10 @@
 "autor": "GTD",
 "fecha": "2026-11-27T17:43:48"
 }
-]
+],
+"espera_desde": "2026-07-28T21:47:18",
+"respuestas_h": [],
+"texto": "Hola, Me gustaría que se valorase la ejecución de un paso de peatones en la calle Nadine gordimer cercano al numero 9. Seria la continuación del bonito paseo arbolado que comienza en la calle Toni morrison y que serviría para calmar el cuantioso tráfico de esta calle que encambio si se calma mas adelante con una zona peatonal y varios pasos de peatones. Muchas gracias. Eskerrik asko!!"
 },
 {
 "titulo": "Farolas sin luz",
@@ -5834,7 +6164,10 @@
 "autor": "D.R.B.",
 "fecha": "2026-11-27T18:16:36"
 }
-]
+],
+"espera_desde": "2026-11-27T18:16:36",
+"respuestas_h": [],
+"texto": "Que pasa con las farolas de la calle Dolores Ibarruri Gomez 2? Todas nuevas alumbrando hace mas de medio año pero 2 de ellas inservibles, sin encender....arreglen el alumbrado que para eso se paga, no se ve nada cusndo pasas por esa zona Ver archivo adjunto"
 },
 {
 "titulo": "OTA",
@@ -5857,7 +6190,10 @@
 "autor": "M.O.F.",
 "fecha": "2026-11-27T18:25:10"
 }
-]
+],
+"espera_desde": "2026-11-27T18:25:10",
+"respuestas_h": [],
+"texto": "Siendo residente no puedo aparcar en mi calle.Desde que no se pone la etiqueta yo creo que hay más coches a las noches."
 },
 {
 "titulo": "Queja por falta de atención en el 092 y por colgarme el teléfono",
@@ -5880,7 +6216,10 @@
 "autor": "F.L.B.",
 "fecha": "2026-11-27T18:29:05"
 }
-]
+],
+"espera_desde": "2026-11-27T18:29:05",
+"respuestas_h": [],
+"texto": "Hoy, 23 de noviembre de 2026, sobre las 20:00 horas, he tenido que llamar cuatro veces al 092 para conseguir que la Policía Local atendiera mi llamada. El motivo era solicitar la intervención de la grúa municipal por un vehículo que estaba obstaculizando un vado. Considero inadmisible que un servicio público como el 092 no atienda hasta el cuarto intento. Cuando una persona llama, los agentes desconocen si se trata de un problema de estacionamiento, una violación, una agresión, un robo o cualquier otra situación de emergencia en la que la rapidez de respuesta pueda ser fundamental. Además, cuando finalmente me han atendido y he manifestado mi malestar por la falta de respuesta, el agente ha mostrado una actitud desagradable. Al plantearle qué habría ocurrido si se tratara de una violación, una agresión o un robo, el agente me ha colgado el teléfono mientras yo estaba hablando, dando por terminada la conversación de forma unilateral. Me parece una falta de respeto y de profesionalidad impropia de un servicio público al que los ciudadanos acudimos cuando necesitamos ayuda. Aunque el agente ha recogido la matrícula del vehículo que obstaculizaba el vado, eso no justifica ni la falta de atención a las llamadas anteriores ni que me haya colgado el teléfono. Solicito que se revisen los registros de las cuatro llamadas realizadas hoy, los tiempos de respuesta y la actuación del agente que me ha atendido, incluida la finalización de la llamada. Asimismo, solicito una explicación de lo sucedido, una respuesta por escrito y que se adopten las medidas necesarias para garantizar una atención telefónica adecuada y respetuosa a los ciudadanos. Entiendo que pueda haber falta de personal, exceso de trabajo o escasez de medios, pero esas circunstancias no son responsabilidad de los ciudadanos ni justifican una atención deficiente. Si existen problemas de organización o de recursos, deben solucionarse internamente, sin trasladar las consecuencias a quienes llamamos solicitando un servicio público. Mucho menos justifican una actitud desagradable o que un agente cuelgue el teléfono a un ciudadano que está expresando una queja legítima. Los ciudadanos merecemos una atención profesional, eficaz y respetuosa, independientemente de las dificultades internas del servicio."
 },
 {
 "titulo": "Reciclaje sensores de glucosa",
@@ -5926,7 +6265,10 @@
 "autor": "F.L.B.",
 "fecha": "2026-11-27T18:32:31"
 }
-]
+],
+"espera_desde": "2026-11-27T18:32:31",
+"respuestas_h": [],
+"texto": "Paseando con mi perro en el parque de la Catedral Nueva he divisado debajo de un árbol algo brillante que parecía un cuchillo. Lo arrastré hacia a mi para ver como era, pensaba que era una navaja pero es de cocina aunque parece afilado. No debería haberlo ni sacado ni tocado pero lo volví a meter debajo del árbol. No se si debería haber avisado a la policia local pero bueno, lo aviso por aqui. Se encuentra debajo del ese pinar suelto. No me deja clickar en el mapa desde el movil! Ver archivo adjunto"
 },
 {
 "titulo": "autobuses al Buesa Arena",
@@ -5999,7 +6341,10 @@
 "autor": "E.A.H.",
 "fecha": "2026-11-27T20:41:56"
 }
-]
+],
+"espera_desde": "2026-11-27T20:41:56",
+"respuestas_h": [],
+"texto": "Lleva semanas una farola fundida en la Avenida Capital de Euskadi. Es una farola que está al lado del paso del tren encima del paso peatonal que una Arkaia con Arkaiate."
 },
 {
 "titulo": "VÍA PEATONAL SIN ALUMBRADO",
@@ -6022,7 +6367,10 @@
 "autor": "E.A.H.",
 "fecha": "2026-11-27T20:53:24"
 }
-]
+],
+"espera_desde": "2026-11-27T20:53:24",
+"respuestas_h": [],
+"texto": "El camino peatonal que conecta Arkaia con Arkaiate junto al río Santo Tomás que va desde el tunel de debajo del paso del tren a Arkaiate está completamente oscuro una vez que se pone el sol hasta que amanece debido a la ausencia de alumbrado público. Es un camino que es cinturón verde de la ciudad, camino de Santiago y que es utilizado diariamente por los vecinos de Arkaia para pasar al barrio de Salburua. Solicito que se instale alumbrado público en el mismo ya que además de estar completamente oscuro es un punto negro que genera una sensación enorme de inseguridad."
 },
 {
 "titulo": "Vulnerables",
@@ -6180,7 +6528,10 @@
 "autor": "A.G.R.",
 "fecha": "2026-11-28T05:54:47"
 }
-]
+],
+"espera_desde": "2026-11-28T05:54:47",
+"respuestas_h": [],
+"texto": "Hola buenos dias. Devido a las obras del tranvía en la calle Adriano VI, os quería proponer que la calle Madre Bedruna sea de doble sentido hasta la Avenida Gasteiz, ya que Adriano VI va a ser de un solo sentido. Ahora mismo hay que girar hacia Koldo Mitxelena. Ese trozo hasta la Avenida es carril bici solo. Yo creo que el tráfico sería más fluido. Igual ya lo han valorado. Un saludo Ver archivo adjunto"
 },
 {
 "titulo": "Centralita de radio taxis",
@@ -6203,7 +6554,10 @@
 "autor": "A.S.G.",
 "fecha": "2026-11-28T07:38:38"
 }
-]
+],
+"espera_desde": "2026-08-27T14:55:38",
+"respuestas_h": [],
+"texto": "Dar un toque de atención a la persona que coje el teléfono,hoy día 7de julio de 2023,a la tarde, por mal educada,no saber estar en una centralita atendiendo al público, creo que al ser una empresa pública gestionada por una privada estará mal pagada pero los usuarios no tenemos la culpa,decirle que la tiene el ayuntamiento"
 },
 {
 "titulo": "Gafas con retrovisores",
@@ -6238,7 +6592,10 @@
 "autor": "Con miedo a ser atropellado",
 "fecha": "2026-11-28T09:22:22"
 }
-]
+],
+"espera_desde": "2026-09-18T09:30:17",
+"respuestas_h": [],
+"texto": "Es la quinta vez que me borrais el comentario sobre ese tema auténticos censores y estomagos bien agradecidos si no sois capaces de hacer vuestro trabajo lo que podéis hacer es iros todos en casa sino sois capaces habrá gente competente que intente y solucionar este tema que cada vez se va de las las manos no se puede circular tranquilamente en esta ciudad por las aceras los peatones estamos en constante peligro por vuestra ineficacia. tenemos una policía ineficaz vaga que no se baja del coche por si se fatiga y unos políticos que no valen para nada más y para cobrar Sois un auténtica vergüenza como en todo esta Vitoria que da pena por vuestra ineficaz colaboración en querer arreglar algo."
 },
 {
 "titulo": "uno más",
@@ -6261,7 +6618,10 @@
 "autor": "mikel",
 "fecha": "2026-11-28T10:10:36"
 }
-]
+],
+"espera_desde": "2026-11-28T10:10:36",
+"respuestas_h": [],
+"texto": "el restaurante sultana, situado en calle Martín de olave 2, tiene una pizarra y mesas y sillas sin respetar la distancia con la fachada y pongo en duda que tenga licencia de terraza Ver archivo adjunto"
 },
 {
 "titulo": "salón de juegos stendhal",
@@ -6284,7 +6644,10 @@
 "autor": "mikel",
 "fecha": "2026-11-28T10:45:33"
 }
-]
+],
+"espera_desde": "2026-11-28T10:45:33",
+"respuestas_h": [],
+"texto": "Adriano vi 22, tiene mobiliario sin separar decl fachada, además los salones de juegos no tienen licencia para instalar terraza, el ayuntamiento hace meses tiene constancia de ello y pasa , hasta cuando Maider?8 Ver archivo adjunto"
 },
 {
 "titulo": "Autobus Arkaiate",
@@ -6311,7 +6674,12 @@
 "autor": "Casiopea",
 "fecha": "2026-11-28T10:49:54"
 }
-]
+],
+"espera_desde": "2026-11-28T10:49:54",
+"respuestas_h": [
+30.8
+],
+"texto": "Tengo que coger cada día el autobús de las 7.50 en la parada de Arkaiate, en la salida. Nunca llega. No entiendo por qué las salidas son cada diez minutos excepto a esta hora. Siempre se solapa con el de las 8.00 y a veces nos equivocamos entrando al de las 8.00. Ruego por favor se solucione esto."
 },
 {
 "titulo": "Discoteca Flamingo suciedad",
@@ -6426,7 +6794,10 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-28T12:59:07"
 }
-]
+],
+"espera_desde": "2026-11-28T12:59:07",
+"respuestas_h": [],
+"texto": "Domingo beltran 65 esquina calle peru Ver archivo adjunto"
 },
 {
 "titulo": "Bancos zabalgana",
@@ -6472,7 +6843,10 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-28T13:01:05"
 }
-]
+],
+"espera_desde": "2026-11-28T13:01:05",
+"respuestas_h": [],
+"texto": "Domingo beltran 64 Ver archivo adjunto"
 },
 {
 "titulo": "Suciedad y más suciedad",
@@ -6564,7 +6938,10 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-28T15:17:39"
 }
-]
+],
+"espera_desde": "2026-11-28T15:17:39",
+"respuestas_h": [],
+"texto": "Venezuela 1 y 2 Ver archivo adjunto"
 },
 {
 "titulo": "Hojss",
@@ -6683,7 +7060,10 @@
 "autor": "Imanol Basañez Martínez de Guereñu",
 "fecha": "2026-11-28T18:43:21"
 }
-]
+],
+"espera_desde": "2026-11-28T18:43:21",
+"respuestas_h": [],
+"texto": "mucha espera para ponerse en rojo para circular con la bici o andando ya sea con circulación de coches o sin circulación hasta una espera de mínimo 5 minutos. Ver archivo adjunto"
 },
 {
 "titulo": "Retrasos inadmisibles",
@@ -6718,7 +7098,10 @@
 "autor": "N.C.D.",
 "fecha": "2026-11-28T18:50:04"
 }
-]
+],
+"espera_desde": "2026-11-28T12:21:54",
+"respuestas_h": [],
+"texto": "Otra vez. Estoy en la parada de Gamarra. El bus debería salir a las 12:15 y como es habitual llega tarde. Está llegando ahora. Son las 12:20. 5 minutos de retraso. La frecuencia de esta línea por ser sábado es de 30 minutos que se ha convertido en 35. Vergüenza"
 },
 {
 "titulo": "Semáforo rotonda Lovaina",
@@ -6741,7 +7124,10 @@
 "autor": "A.G.R.",
 "fecha": "2026-11-28T20:13:07"
 }
-]
+],
+"espera_desde": "2026-11-28T20:13:07",
+"respuestas_h": [],
+"texto": "Desde hace varios días, el semáforo de la rotonda de la calle Lovaina, que regula la entrada al aparcamiento de la catedral no está sincronizado. Hoy por ejemplo, largas, colas y esperas de hasta 9 minutos. Por favor revísenlo."
 },
 {
 "titulo": "Alumbrado Lubiana-Toni Morrison",
@@ -6764,7 +7150,10 @@
 "autor": "M.M.",
 "fecha": "2026-11-28T21:38:08"
 }
-]
+],
+"espera_desde": "2026-11-28T21:38:08",
+"respuestas_h": [],
+"texto": "Buenas noches. En la zona indicada, hacia el MacDonalds no hay luz. Varias farolas apagadas y zonas en las que no se ha instalado alumbrado. Otra más en el ambulatorio, donde la parada del autobús. Añadan otra bajando de la zona del trinquete hacia los huertos de Salburua. Gracias"
 },
 {
 "titulo": "Carriles rotonda Arkaiate",
@@ -6837,7 +7226,10 @@
 "autor": "L.U.I.",
 "fecha": "2026-11-28T22:20:39"
 }
-]
+],
+"espera_desde": "2026-11-28T22:20:39",
+"respuestas_h": [],
+"texto": "Ramiro de maeztu 24 Ver archivo adjunto"
 },
 {
 "titulo": "Propuesta aparcamiento motocicletas en Alto de Armentia.",
@@ -6860,7 +7252,10 @@
 "autor": "Gorka",
 "fecha": "2026-11-28T22:36:30"
 }
-]
+],
+"espera_desde": "2026-11-28T22:36:30",
+"respuestas_h": [],
+"texto": "Saludos, me dirijo al Buzón Ciudadano para solicitar la creación y señalización de una zona reservada de estacionamiento para motocicletas en la calle Alto de Armentia Kalea, nº 6. En la zona de los concesionarios de BMW, Opel, Citroën etc Esta petición está motivada por las necesidades diarias de movilidad y por un problema recurrente de seguridad vial derivado de las características de este tramo de la vía: • Alta demanda de usuarios de motocicletas: En los números contiguos de esta calle se concentra una gran actividad comercial dedicada a la automoción, con numerosos trabajadores que acuden diariamente a las instalaciones en vehículos de dos ruedas. Actualmente no existen plazas específicas reservadas para motocicletas en las proximidades inmediatas de este punto. • Incidentes y daños materiales en el estacionamiento general: Al verse obligados a aparcar en las plazas compartidas con turismos, se pueden producir fácilmente incidentes con los coches que, al realizar maniobras de estacionamiento en línea, golpean involuntariamente las motocicletas debido a la falta de visibilidad o al ajustado espacio, tirándolas con facilidad al suelo. • Invasión de zonas peatonales: Para evitar que los coches tiren sus motos en la calzada, muchos conductores optan por estacionar temporalmente subidos a la acera. Esta práctica satura el espacio peatonal, genera incomodidad a los viandantes y deteriora la ordenación urbana que promueve este Ayuntamiento. Consideramos que la reconversión de una o dos plazas de turismo en varias plazas exclusivas para motos solucionaría de forma óptima el conflicto de espacio, previniendo los choques contra las motocicletas y liberando por completo el tránsito peatonal en las aceras. Agradeciendo de antemano su atención y con la confianza de que esta medida mejorará la ordenación y seguridad de la zona, quedo a la espera de su valoración técnica. Atentamente, Gorka"
 },
 {
 "titulo": "Propuesta viable Mercadillo Zabalgana",
@@ -6929,7 +7324,10 @@
 "autor": "M.G.F.",
 "fecha": "2026-11-29T11:22:06"
 }
-]
+],
+"espera_desde": "2026-11-29T11:22:06",
+"respuestas_h": [],
+"texto": "Quiero expresar mi disconformidad al responsable de este tema, en este caso el Ayuntamiento de Vitoria, por el servicio de bailables en el Palacio Europa que se está prestando a la personas mayores. Se trata de un servicio muy importante para mucha personas mayores de nuestra ciudad, que encuentran en este espacio un poco de ocio, diversión y relación social. Sin embargo, no se ofrece de manera adecuada, su funcionamiento es irregular, con aperturas y cierres de manera intermitente y sin la continuidad que merece (por no decir que durante los bailables no hay ninguna posibilidad de tomar una bebida o refresco). Esta situación genera desconcierto y malestar y una falta de consideración hacia las personas que cuentan con este espacio para su tiempo de bienestar y diversión. Este colectivo merece respeto, atención y servicios públicos que funcionen correctamente, no es suficiente con ofrecer únicamente los centros Bizan, también es necesario otros espacios de esparcimiento. Por ello solicito que se tenga en cuenta la importancia de estos espacios de ocio para nuestros mayores y se preste de manera adecuada y digna."
 },
 {
 "titulo": "Contenedor basura 'fracción resto' Reyes Católicos 36",
@@ -7044,7 +7442,10 @@
 "autor": "E.A.F.",
 "fecha": "2026-11-29T13:05:43"
 }
-]
+],
+"espera_desde": "2026-11-29T13:05:43",
+"respuestas_h": [],
+"texto": "La calle Martín Luther King es una calle con poco tráfico (no tiene salida), pero a diario pasa muchísima gente, padres/madres con niños y estudiantes que van a distintos centros escolares. Hay también mucho tránsito de bicicletas que van por la por acera, que es muy estrecha, pudiendo interferir con los peatones y los vecinos que salen de los portales. No habría problema en que las bicis fueran por la carretera (hay muy pocos coches), pero el problema es que al principio de la calle donde las bicicletas tendrían que subir al bidegorri del Paseo Esquibel no hay rebaje y el bordillo es bastante alto, por lo que las bicicletas van por la acera para no tener que subir el bordillo. Lo que propongo hacer un rebaje para que las bicis puedan incorporarse al carril del Paseo Esquivel (el río Armentia) reduciendo el número de bicicletas que pasan por la acera estrecha y el peligro que ello conlleva."
 },
 {
 "titulo": "Farolas puente Calle Santiago",
@@ -7090,7 +7491,10 @@
 "autor": "M.U.E.",
 "fecha": "2026-11-29T13:18:48"
 }
-]
+],
+"espera_desde": "2026-11-29T13:18:48",
+"respuestas_h": [],
+"texto": "Soy un vecino de la calle Bustaldea de Aretxabaleta Vitoria y quisiera me aclarasen lo siguiente: Hace aproximadamente un año, hicieron una travesía paralela a Bustaldea y que ha unido las calles de Aretxabaleta con Asparrena. Al lado izquierdo de esta travesía, pusieron flores, arboles e hierva. Al lado derecho hicieron una especie de ladera, por estar más alta Bustaldea que la travesía y en la cual pusieron riego automático y sembraron algo parecido a las lechugas. Este año han venido varias veces los jardineros y solo han arreglado la parte izquierda. Al preguntarles porque no hacían nada en la parte derecha la contestación de estos fue: A nosotros nos han ordenado que en ese lado no hagamos nada, porque es privado y el mantenimiento les corresponde a los vecinos de Bustaldea. Esta es la aclaración que necesitamos los vecinos de Bustaldea y lo más pronto posible, porque de no ser así, abra que mirar si es legar que el Ayuntamiento, por ser quien es, puede entrar en unos terrenos privados y hacer lo que a ellos les parezca bien sin contar con el consentimiento de nadie."
 },
 {
 "titulo": "LOSETAS PELIGROSAS,",
@@ -7136,7 +7540,10 @@
 "autor": "J.L.G.",
 "fecha": "2026-11-29T13:44:31"
 }
-]
+],
+"espera_desde": "2026-11-29T13:44:31",
+"respuestas_h": [],
+"texto": "En el colegio electoral de Armentia, las papeletas NO ESTÁN PROTEGIDAS POR UNA CORTINA. Por lo tanto cualquier elector se halla expuesto a la observación de otras personas y a la identificación de sus votos: ESTA SITUACIÓN ES MUY IRREGULAR Y DEBERÍA SER CONTROLADA."
 },
 {
 "titulo": "aparcamientos ilegales",
@@ -7259,7 +7666,10 @@
 "autor": "L.G.",
 "fecha": "2026-11-29T16:15:44"
 }
-]
+],
+"espera_desde": "2026-11-29T14:28:14",
+"respuestas_h": [],
+"texto": "Una cuadrilla en Gamarra hoy con el volumen a tope y bebiendo alcohol como haciendo botellón.Es legal beber alcohol en Gamarra? NO SON CHAVALES SON ADULTOS"
 },
 {
 "titulo": "Más plazas de moto en Mercedes",
@@ -7282,7 +7692,10 @@
 "autor": "Oskar",
 "fecha": "2026-11-29T17:35:22"
 }
-]
+],
+"espera_desde": "2026-11-29T17:35:22",
+"respuestas_h": [],
+"texto": "Es de agradecer el espacio que se está destinando como aparcamiento reservado para motocicletas y ciclomotores entorno a Mercedes Benz, pero a mi entender es insuficiente. En estos meses invernales se llenan día tras día, obligando a los trabajadores a aparcar indebidamente en otros espacios. Les ruego amplíen esos espacios antes el verano donde la afluencia al trabajo en estos vehículos aumenta considerablemente. Véase la entrada principal de fábrica en la C/ Las arenas como ejemplo de saturación."
 },
 {
 "titulo": "Colegio electoral Aldabe inadecuado",
@@ -7305,7 +7718,10 @@
 "autor": "V.S.G.",
 "fecha": "2026-11-29T17:55:34"
 }
-]
+],
+"espera_desde": "2026-11-29T17:55:34",
+"respuestas_h": [],
+"texto": "El CC Aldabe como colegio electoral deja mucho que desear. En un barrio envejecido como Coronación, establecer un colegio electoral en una primera planta con acceso por escaleras o un único ascensor es un castigo para las personas mayores y un obstáculo insufrible para ejercer su derecho al voto, al que supongo que muchos y muchas renunciaran por esta causa. Hoy he visto colas interminables tanto para subir como para bajar en el ascensor. Multitud de sillas de ruedas y andadores en una fila que avanzaba muy lentamente y con largas esperas de pie sin posibilidad de sentarse en planta baja y bancos de gimnasio de baja altura en la primera, en los que he visto sentarse a una señora que no aguantaba más y después no era capaz de levantarse, le han tenido que ayudar. Ruego al ayuntamiento, por humanidad y respeto a las personas mayores de nuestra ciudad, que para la próxima convocatoria de elecciones busque una alternativa accesible y cómoda para garantizar el derecho al voto de todos y todas."
 },
 {
 "titulo": "FAROLA TAPADA POR LOS ARBOLES SEMAFORO LOS HERRAN 10",
@@ -7328,7 +7744,10 @@
 "autor": "VSG",
 "fecha": "2026-11-29T18:05:04"
 }
-]
+],
+"espera_desde": "2026-11-29T18:05:04",
+"respuestas_h": [],
+"texto": "Buenos días Durante el verano se podaron los arboles para despejar la farolas y garantizar la iluminación entre los números 2 y 10 de la calle Los Herrán. Sin embargo, el primer árbol situado junto al semáforo no se debió podar lo suficiente y sigue tapando la iluminación de la farola. Dejando la zona cercana y la mitad del paso con iluminación deficiente con el riesgo que conlleva en un punto tan crítico. Les agradecería que enviasen a alguien a revisarlo."
 },
 {
 "titulo": "Recogida de hoja calles Lima y Caracas",
@@ -7374,7 +7793,10 @@
 "autor": "O.B.L.",
 "fecha": "2026-11-29T18:52:55"
 }
-]
+],
+"espera_desde": "2026-11-29T18:52:55",
+"respuestas_h": [],
+"texto": "Es una vergüenza que con el espacio disponible hayamos estado hacinados a la hora de votar con colas de más de treinta minutos y espacio insuficiente para la gente, gente en silla de ruedas, gente con andadores y carritos de bebé. Se deben plantear lugares más accesibles. Si hubiese pasado algo, se estaría lamentando a estas horas."
 },
 {
 "titulo": "Farola fundida en calle Buztintxuri",
