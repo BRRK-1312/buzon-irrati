@@ -25,7 +25,17 @@ llegar al período pedido, lee los hilos con varios mensajes y genera
 `docs/index.html`, que GitHub Actions publica en Pages.
 
 La página agrupa los comentarios por día y permite filtrar por tema, estado
-de ánimo y texto libre, marcar comentarios para el programa y copiarlos.
+de ánimo, idioma y texto libre, marcar comentarios para el programa y copiarlos.
+
+- **Idioma:** se detecta en la propia página contando palabras frecuentes de
+  cada lengua en el título y el extracto. *Euskera* incluye los hilos
+  bilingües (etiqueta «elebiduna»).
+- **Por interés:** ordena por una puntuación sencilla: +3 por cada persona
+  distinta que escribe en el hilo esta semana (a partir de la segunda), +1 por
+  mensaje de vecinos esta semana (máx. 8), hasta +4 por lo largo que es el hilo
+  (log2 de participantes), +4 si vuelven a escribir tras la respuesta
+  municipal y +3 / +1 si el ánimo es muy triste / triste. Se ajusta en la
+  función `interes()` de `scripts/scrape.py`.
 
 ## Histórico
 

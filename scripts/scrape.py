@@ -508,7 +508,7 @@ body{font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:15px;
 .tools input[type=search],.tools select{font:inherit;font-size:.85rem;
  border:1px solid var(--linea);background:#fff;color:var(--tinta);
  padding:.4rem .6rem;border-radius:2px;outline:none}
-.tools input[type=search]{width:220px}
+.tools input[type=search]{width:190px}
 .tools input:focus,.tools select:focus{border-color:var(--verde);
  box-shadow:0 0 0 2px rgba(58,175,45,.16)}
 .pill{font:inherit;font-size:.8rem;border:1px solid var(--linea);background:#fff;
@@ -592,6 +592,8 @@ body{font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:15px;
 .aut:hover{color:var(--verde-h);text-decoration:underline;text-underline-offset:2px}
 .tag{font-size:.64rem;border:1px solid currentColor;padding:0 .25rem;
  border-radius:2px;color:var(--oro)}
+.eus{color:var(--verde-h);border:1px solid currentColor;padding:0 .3rem;
+ border-radius:2px;font-size:.68rem}
 .react{color:var(--m-muy);border:1px solid currentColor;padding:0 .3rem;
  border-radius:2px;font-size:.68rem}
 
@@ -630,6 +632,36 @@ function guardar(){try{localStorage.setItem('buzon_marcados',
   JSON.stringify([...marcados]))}catch(e){}}
 
 let soloMarcados=false, soloReact=false, temaSel='';
+
+/* ── Idioma: recuento de palabras frecuentes de cada lengua ── */
+const EU=new Set(('eta da dago ez bat hau hori dira du dute ere egin baina zen zuen dela gure '
+  +'zure nire beste oso bakarrik behar ahal izan dut dugu daude dauden duen duten edo hemen '
+  +'han nola zergatik zer non noiz eskerrik asko kaixo egun mesedez udala udalak').split(' '));
+const ES=new Set(('el la de que y en los las por con para una un no es se del al lo como más '
+  +'pero su sus le ya muy hay está este esta son han ser desde sin sobre también').split(' '));
+const SUF=/(tzen|tzeko|tzea|aren|etan|ekin|arekin|ean|ako|tik|rik|ren)$/;
+function idioma(d){
+  const w=(d.titulo+' '+(d.extracto||'')).toLowerCase().match(/[a-zñáéíóúü]+/g)||[];
+  let eu=0,es=0;
+  for(const x of w){ if(EU.has(x))eu++; else if(x.length>4&&SUF.test(x))eu+=.5;
+    if(ES.has(x))es++; }
+  if(eu>=2 && eu>es*1.5) return 'eu';
+  if(eu>=2 && eu>=es*.3) return 'eu+es';   /* bilingüe */
+  return 'es';
+}
+
+/* ── Interés: más personas y mensajes esta semana, hilos largos (con tope),
+   insistencia tras la respuesta municipal y peor ánimo puntúan más ── */
+const P_ANIMO={muy_triste:3,triste:1};
+function interes(d){
+  const v=d.vecinos||[], personas=new Set(v.map(x=>x.autor)).size;
+  return 3*Math.max(0,personas-1)
+    + Math.min(v.length,8)
+    + Math.min(Math.floor(Math.log2(Math.max(1,d.n_participantes))),4)
+    + (d.reactivado?4:0)
+    + (P_ANIMO[d.animo]||0);
+}
+for(const d of D){d.idioma=idioma(d); d.interes=interes(d);}
 
 const $=id=>document.getElementById(id);
 const diaKey=d=>d.slice(0,10);
@@ -679,16 +711,20 @@ function pintarTemas(){
 
 /* ── Filtrado y lista ── */
 function filtrados(){
-  const q=$('q').value.toLowerCase().trim(), m=$('m').value;
+  const q=$('q').value.toLowerCase().trim(), m=$('m').value, idi=$('idi').value;
   const v=D.filter(d=>{
     if(soloMarcados && !marcados.has(d.url)) return false;
     if(soloReact && !d.reactivado) return false;
     if(temaSel && d.tema!==temaSel) return false;
     if(m && d.animo!==m) return false;
+    if(idi==='eu' && d.idioma==='es') return false;
+    if(idi==='es' && d.idioma==='eu') return false;
     if(q && !(d.titulo+' '+(d.extracto||'')+' '+d.tema+' '+(d.vecinos||[]).map(v=>v.autor).join(' ')).toLowerCase().includes(q))
       return false;
     return true;});
   /* D llega ordenado del más antiguo al más reciente */
+  if($('ord').value==='int')
+    return v.sort((a,b)=>b.interes-a.interes||b.fecha.localeCompare(a.fecha));
   return $('ord').value==='desc' ? v.reverse() : v;
 }
 
@@ -708,14 +744,17 @@ function render(){
     return;}
 
   let h='',prev='';
+  const porInteres=$('ord').value==='int';
   for(const d of v){
     const k=diaKey(d.fecha);
-    if(k!==prev){
+    if(!porInteres && k!==prev){
       const n=v.filter(x=>diaKey(x.fecha)===k).length;
       h+=`<h3 class="dia" id="d-${k}">${fmtDia(d.fecha)}
           <b class="mono">${n}</b></h3>`;
       prev=k;}
-    const hora=d.fecha_aprox?'<span title="El buzón solo indica «hace N días/horas»">≈</span>'
+    const hora=porInteres
+      ?`<span title="${fmtDia(d.fecha)} · interés ${d.interes}">${k.slice(8)}/${k.slice(5,7)}</span>`
+      :d.fecha_aprox?'<span title="El buzón solo indica «hace N días/horas»">≈</span>'
       :new Date(d.fecha).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
     const on=marcados.has(d.url);
     h+=`<article class="it">
@@ -729,6 +768,7 @@ function render(){
         <p class="mt"><span>${esc(d.tema)}</span><span>${MOOD[d.animo]||d.animo}</span>
           <span>${d.ultimo_ayto?'última palabra: Ayuntamiento':esc(d.autor)}</span>
           ${d.n_comentarios>1?`<span class="mono">${d.n_comentarios} mensajes · ${d.n_participantes} personas</span>`:''}
+          ${d.idioma!=='es'?`<span class="eus">${d.idioma==='eu'?'euskaraz':'elebiduna'}</span>`:''}
           ${d.reactivado?'<span class="react">vuelve a escribir</span>':''}
           ${d.respuesta_ayto?'<span class="resp">respondido</span>':''}</p>
         ${d.extracto?`<p class="ex">${esc(d.extracto)}</p>`:''}
@@ -743,6 +783,7 @@ function render(){
 /* ── Acciones ── */
 $('q').oninput=render;
 $('m').onchange=render;
+$('idi').onchange=render;
 $('ord').onchange=render;
 $('btnMarc').onclick=()=>{
   soloMarcados=!soloMarcados;
@@ -877,9 +918,15 @@ pintarStrip(); pintarTemas(); pintarResumen(); render();
       <option value="normal">Normal</option>
       <option value="alegre">Alegre</option>
     </select>
+    <select id="idi" aria-label="Filtrar por idioma">
+      <option value="">Idioma</option>
+      <option value="eu">Euskera</option>
+      <option value="es">Castellano</option>
+    </select>
     <select id="ord" aria-label="Ordenar por fecha">
-      <option value="asc">Del más antiguo al más reciente</option>
-      <option value="desc">Del más reciente al más antiguo</option>
+      <option value="asc">Más antiguos primero</option>
+      <option value="desc">Más recientes primero</option>
+      <option value="int">Por interés</option>
     </select>
     <button class="pill" id="btnMarc" aria-pressed="false">Ver solo marcados</button>
     <button class="pill" id="btnCopiar">Copiar selección</button>
