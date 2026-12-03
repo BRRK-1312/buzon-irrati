@@ -193,7 +193,7 @@ def parse_asuntos(html):
     return asuntos
 
 def parse_hilo(html):
-    """Mensajes de la página de un hilo: [(autor, fecha, es_ayto, aprox)]."""
+    """Mensajes de la página de un hilo: [(autor, fecha, es_ayto, aprox, texto)]."""
     out = []
     for m in re.finditer(r'<li(?:\s+class="([^"]*)")?\s+id="CM\d+">([\s\S]*?)</li>', html):
         pie = re.search(r'<p class="pie">([\s\S]*?)</p>', m[2])
@@ -206,7 +206,8 @@ def parse_hilo(html):
         corte = re.search(r"\d{2}/\d{2}/\d{4}|\b(?:ayer|hoy)\s+\d|hace\s", txt, re.I)
         autor = txt[:corte.start()].strip() if corte else txt
         es_ayto = "respuesta" in (m[1] or "") or autor == "El Ayuntamiento"
-        out.append((autor, fecha, es_ayto, fecha_aprox(txt)))
+        texto = limpiar(m[2][:pie.start()])
+        out.append((autor, fecha, es_ayto, fecha_aprox(txt), texto))
     return out
 
 def tiene_siguiente(html):
@@ -334,8 +335,8 @@ def main():
     print(f"\nTotal: {len(todos)} comentarios")
 
     # Mensajes de vecinos dentro del período (el listado solo enseña el último)
-    hilos = [a for a in todos if a["n_comentarios"] > 1 or a["fecha_aprox"]]
-    print(f"Leyendo {len(hilos)} hilos (varios mensajes o fecha aproximada)…")
+    hilos = todos   # todos: texto completo, fechas exactas y respuestas municipales
+    print(f"Leyendo {len(hilos)} hilos…")
     for a in todos:
         a["vecinos"] = ([{"autor": a["autor"], "fecha": a["fecha"]}]
                         if a["n_comentarios"] <= 1 and a["autor"] else [])
@@ -346,14 +347,19 @@ def main():
             print(f"  ⚠ {a['url']}: {e}", file=sys.stderr)
             mensajes = []
         a["vecinos"] = [{"autor": au, "fecha": f.isoformat()}
-                        for au, f, es_ayto, _ in mensajes
+                        for au, f, es_ayto, _, _ in mensajes
                         if not es_ayto and desde <= f <= hasta]
+        a.update(silencio(mensajes, desde, hasta))
+        if mensajes and not mensajes[0][2]:
+            a["texto"] = mensajes[0][4][:3000]   # mensaje que abre el hilo
         # Si el listado solo daba "hace N días", usar la fecha exacta del hilo
         if a["fecha_aprox"] and mensajes and not mensajes[-1][3]:
-            a["fecha"] = max(f for _, f, _, _ in mensajes).isoformat()
+            a["fecha"] = max(m[1] for m in mensajes).isoformat()
             a["fecha_aprox"] = False
         if not mensajes and a["autor"]:          # fallback: lo que dice el listado
             a["vecinos"] = [{"autor": a["autor"], "fecha": a["fecha"]}]
+        if not mensajes and not a["ultimo_ayto"]:
+            a["espera_desde"] = a["fecha"]
         time.sleep(PAUSA)
 
     todos.sort(key=lambda x: x["fecha"])   # tras corregir fechas en los hilos
@@ -363,6 +369,23 @@ def main():
     Path("docs").mkdir(exist_ok=True)
     Path("docs/index.html").write_text(render(todos, desde, hasta, resumen), encoding="utf-8")
     print("docs/index.html generado ✓")
+
+def silencio(mensajes, desde, hasta):
+    """Espera y tiempos de respuesta municipal en un hilo.
+    espera_desde: primer mensaje vecinal tras la última respuesta del
+      Ayuntamiento (o desde el inicio si nunca respondió); None si la última
+      palabra es municipal.
+    respuestas_h: horas que tardó cada respuesta municipal dada en el período."""
+    espera, resp = None, []
+    for autor, f, es_ayto, _, _ in mensajes:
+        if es_ayto:
+            if espera and desde <= f <= hasta:
+                resp.append(round((f - espera).total_seconds() / 3600, 1))
+            espera = None
+        elif espera is None:
+            espera = f
+    return {"espera_desde": espera.isoformat() if espera else None,
+            "respuestas_h": resp}
 
 # ── Histórico y comparativas ───────────────────────────────────────────────────
 
@@ -448,8 +471,30 @@ def analizar(todos, hist, desde, dias):
     lista.sort(key=lambda x: (-x["mensajes"], x["autor"]))
     total_msj = sum(x["mensajes"] for x in lista)
 
+    # Crónicos: semanas ISO distintas (últimas 8) con actividad en el mismo hilo
+    limite = desde - timedelta(weeks=8)
+    semanas = {}
+    for a in hist + todos:
+        f = datetime.fromisoformat(a["fecha"])
+        if f >= limite:
+            semanas.setdefault(a["url"], set()).add(f.isocalendar()[:2])
+    cronicos = {a["url"]: len(semanas[a["url"]]) for a in todos
+                if len(semanas.get(a["url"], ())) >= 3}
+
+    # Tiempo de respuesta municipal por tema (respuestas dadas en el período)
+    por_t = {}
+    for a in todos:
+        por_t.setdefault(a["tema"], []).extend(a.get("respuestas_h", []))
+    def mediana(v):
+        v = sorted(v); n = len(v)
+        return v[n // 2] if n % 2 else (v[n // 2 - 1] + v[n // 2]) / 2
+    respuesta = sorted(({"tema": t, "n": len(v), "mediana_h": round(mediana(v), 1)}
+                        for t, v in por_t.items() if len(v) >= 3),
+                       key=lambda x: -x["mediana_h"])
+
     return {"temas": temas, "n_previas": len(previas),
-            "autores": lista, "total_mensajes": total_msj}
+            "autores": lista, "total_mensajes": total_msj,
+            "cronicos": cronicos, "respuesta": respuesta}
 
 # ── Render HTML ────────────────────────────────────────────────────────────────
 
@@ -571,7 +616,7 @@ body{font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:15px;
  font-size:.74rem;color:var(--gris)}
 
 /* ── Resumen semanal ──────────────────────────────── */
-.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem;
  margin-bottom:2rem;padding-bottom:1.4rem;border-bottom:2px solid var(--tinta)}
 .res h2{font-size:.74rem;font-weight:600;color:var(--gris);
  padding-bottom:.45rem;border-bottom:1px solid var(--linea);margin-bottom:.35rem;
@@ -592,6 +637,11 @@ body{font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:15px;
 .aut:hover{color:var(--verde-h);text-decoration:underline;text-underline-offset:2px}
 .tag{font-size:.64rem;border:1px solid currentColor;padding:0 .25rem;
  border-radius:2px;color:var(--oro)}
+.sil{color:var(--m-triste);border:1px solid currentColor;padding:0 .3rem;
+ border-radius:2px;font-size:.68rem}
+.lug{color:var(--tinta-2);font-weight:500}
+.ex.largo{cursor:pointer} .ex.abierto{-webkit-line-clamp:unset;overflow:visible;white-space:pre-line}
+.lugar[aria-pressed=true]{font-weight:600;color:var(--verde-h)}
 .eus{color:var(--verde-h);border:1px solid currentColor;padding:0 .3rem;
  border-radius:2px;font-size:.68rem}
 .react{color:var(--m-muy);border:1px solid currentColor;padding:0 .3rem;
@@ -631,7 +681,7 @@ try{marcados=new Set(JSON.parse(localStorage.getItem('buzon_marcados')||'[]'))}c
 function guardar(){try{localStorage.setItem('buzon_marcados',
   JSON.stringify([...marcados]))}catch(e){}}
 
-let soloMarcados=false, soloReact=false, temaSel='';
+let soloMarcados=false, soloReact=false, soloSil=false, temaSel='', lugarSel='';
 
 /* ── Idioma: recuento de palabras frecuentes de cada lengua ── */
 const EU=new Set(('eta da dago ez bat hau hori dira du dute ere egin baina zen zuen dela gure '
@@ -641,7 +691,7 @@ const ES=new Set(('el la de que y en los las por con para una un no es se del al
   +'pero su sus le ya muy hay está este esta son han ser desde sin sobre también').split(' '));
 const SUF=/(tzen|tzeko|tzea|aren|etan|ekin|arekin|ean|ako|tik|rik|ren)$/;
 function idioma(d){
-  const w=(d.titulo+' '+(d.extracto||'')).toLowerCase().match(/[a-zñáéíóúü]+/g)||[];
+  const w=(d.titulo+' '+(d.texto||d.extracto||'')).toLowerCase().match(/[a-zñáéíóúü]+/g)||[];
   let eu=0,es=0;
   for(const x of w){ if(EU.has(x))eu++; else if(x.length>4&&SUF.test(x))eu+=.5;
     if(ES.has(x))es++; }
@@ -650,8 +700,49 @@ function idioma(d){
   return 'es';
 }
 
+/* ── Lugares: barrios (lista fija) y calles/plazas nombradas en el texto ── */
+/* Nombre y variantes (sin tildes, en minúscula) separadas por "|" */
+const BARRIOS=[['Abetxuko','abetxuko|abechuco'],['Adurtza','adurtza|adurza'],
+ ['Ali-Gobeo','ali-gobeo|gobeo'],['Anglo-Vasco','anglo-vasco|anglo vasco'],
+ ['Aranbizkarra','aranbizkarra|arambizkarra'],['Arantzabela','arantzabela'],
+ ['Aretxabaleta','aretxabaleta|gardelegi'],['Ariznabarra','ariznabarra'],
+ ['Arkaiate','arkaiate'],['Armentia','armentia'],['Arriaga','arriaga'],
+ ['Betoño','betono'],['Casco Viejo','casco viejo|casco medieval|alde zaharra'],
+ ['Coronación','coronacion|koroazioa'],['Desamparados','desamparados'],
+ ['El Batán','batan'],['El Pilar','el pilar|barrio del pilar'],['Elejalde','elejalde'],
+ ['Ensanche','ensanche|zabalgunea'],['Errekaleor','errekaleor'],['Gamarra','gamarra'],
+ ['Gazalbide','gazalbide'],['Ibaiondo','ibaiondo'],['Judimendi','judimendi|judizmendi'],
+ ['Lakua','lakua|lakuabizkarra'],['Lovaina','lovaina'],['Mariturri','mariturri'],
+ ['Mendizorrotza','mendizorrotza|mendizorroza'],['Salburua','salburua'],
+ ['San Cristóbal','san cristobal'],['San Martín','san martin'],['Sansomendi','sansomendi'],
+ ['Santa Lucía','santa lucia'],['Santiago','santiago'],['Txagorritxu','txagorritxu|chagorrichu'],
+ ['Zabalgana','zabalgana'],['Zaramaga','zaramaga']]
+ .map(([n,a])=>[n,new RegExp('\\b(?:'+a+')\\b')]);
+const sinTilde=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const NOM='([A-ZÁÉÍÓÚÑ][a-záéíóúñü]+(?:\\s+(?:de\\s+(?:la\\s+|los\\s+)?)?[A-ZÁÉÍÓÚÑ][a-záéíóúñü]+)?)';
+const VIAS=[[new RegExp('\\b(?:[Cc]alle|C/|c/)\\s*(?:de\\s+(?:la\\s+|los\\s+|las\\s+)?)?'+NOM,'g'),'C/ '],
+ [new RegExp('\\b(?:[Aa]venida|[Aa]vda\\.?)\\s+(?:de\\s+(?:la\\s+|los\\s+)?)?'+NOM,'g'),'Av. '],
+ [new RegExp('\\b[Pp]laza\\s+(?:de\\s+(?:la\\s+|los\\s+)?)?'+NOM,'g'),'Pl. '],
+ [new RegExp('\\b[Pp]ortal\\s+de\\s+'+NOM,'g'),'Portal de '],
+ [new RegExp('\\b[Pp]aseo\\s+(?:de\\s+(?:la\\s+|los\\s+)?)?'+NOM,'g'),'P.º ']];
+const VIAS_EU=/([A-ZÁÉÍÓÚÑ][a-záéíóúñü]+)\s+(?:kalea|kalean|kaleko|kaletik|etorbidea|etorbidean|plazan?)\b/g;
+function lugares(d){
+  const t=d.titulo+' '+(d.texto||d.extracto||''), n=' '+sinTilde(t)+' ', out=new Set();
+  for(const [nom,re] of BARRIOS) if(re.test(n)) out.add(nom);
+  for(const [re,pre] of VIAS) for(const m of t.matchAll(re)) out.add(pre+m[1]);
+  for(const m of t.matchAll(VIAS_EU)) out.add(m[1]+' kalea');
+  return [...out];
+}
+
+/* ── Silencio municipal, temas en pico y hilos crónicos ── */
+const diasEspera=d=>d.espera_desde?Math.floor((Date.now()-new Date(d.espera_desde))/864e5):null;
+const PICOS=new Set(R.temas.filter(x=>x.media!=null && x.ahora>=4
+  && x.ahora>=2*Math.max(x.media,1)).map(x=>x.tema));
+const CRON=R.cronicos||{};
+
 /* ── Interés: más personas y mensajes esta semana, hilos largos (con tope),
-   insistencia tras la respuesta municipal y peor ánimo puntúan más ── */
+   insistencia tras la respuesta municipal y peor ánimo puntúan más; también
+   el tema en pico, el hilo crónico y una semana o más sin respuesta ── */
 const P_ANIMO={muy_triste:3,triste:1};
 function interes(d){
   const v=d.vecinos||[], personas=new Set(v.map(x=>x.autor)).size;
@@ -659,9 +750,10 @@ function interes(d){
     + Math.min(v.length,8)
     + Math.min(Math.floor(Math.log2(Math.max(1,d.n_participantes))),4)
     + (d.reactivado?4:0)
-    + (P_ANIMO[d.animo]||0);
+    + (P_ANIMO[d.animo]||0)
+    + (PICOS.has(d.tema)?2:0) + (CRON[d.url]?2:0) + ((diasEspera(d)??0)>=7?2:0);
 }
-for(const d of D){d.idioma=idioma(d); d.interes=interes(d);}
+for(const d of D){d.idioma=idioma(d); d.lugares=lugares(d); d.interes=interes(d);}
 
 const $=id=>document.getElementById(id);
 const diaKey=d=>d.slice(0,10);
@@ -703,7 +795,8 @@ function pintarTemas(){
     `<button class="tema" data-t="" aria-pressed="${temaSel===''}">
        <em>Todos los temas</em><b class="mono">${D.length}</b></button>`
     +lista.map(([t,n])=>`<button class="tema" data-t="${esc(t)}"
-       aria-pressed="${temaSel===t}"><em>${esc(t)}</em><b class="mono">${n}</b></button>`).join('');
+       aria-pressed="${temaSel===t}"><em>${esc(t)}${PICOS.has(t)?
+         ' <span class="sube" title="Muy por encima de su media de las semanas anteriores">▲</span>':''}</em><b class="mono">${n}</b></button>`).join('');
   $('temas').querySelectorAll('.tema').forEach(b=>b.onclick=()=>{
     temaSel = (temaSel===b.dataset.t) ? '' : b.dataset.t;
     pintarTemas(); render();});
@@ -715,11 +808,13 @@ function filtrados(){
   const v=D.filter(d=>{
     if(soloMarcados && !marcados.has(d.url)) return false;
     if(soloReact && !d.reactivado) return false;
+    if(soloSil && !d.espera_desde) return false;
+    if(lugarSel && !d.lugares.includes(lugarSel)) return false;
     if(temaSel && d.tema!==temaSel) return false;
     if(m && d.animo!==m) return false;
     if(idi==='eu' && d.idioma==='es') return false;
     if(idi==='es' && d.idioma==='eu') return false;
-    if(q && !(d.titulo+' '+(d.extracto||'')+' '+d.tema+' '+(d.vecinos||[]).map(v=>v.autor).join(' ')).toLowerCase().includes(q))
+    if(q && !(d.titulo+' '+(d.texto||d.extracto||'')+' '+d.tema+' '+(d.vecinos||[]).map(v=>v.autor).join(' ')).toLowerCase().includes(q))
       return false;
     return true;});
   /* D llega ordenado del más antiguo al más reciente */
@@ -769,15 +864,21 @@ function render(){
           <span>${d.ultimo_ayto?'última palabra: Ayuntamiento':esc(d.autor)}</span>
           ${d.n_comentarios>1?`<span class="mono">${d.n_comentarios} mensajes · ${d.n_participantes} personas</span>`:''}
           ${d.idioma!=='es'?`<span class="eus">${d.idioma==='eu'?'euskaraz':'elebiduna'}</span>`:''}
+          ${d.lugares.length?`<span class="lug">${d.lugares.map(esc).join(' · ')}</span>`:''}
           ${d.reactivado?'<span class="react">vuelve a escribir</span>':''}
+          ${diasEspera(d)>=3?`<span class="sil">sin respuesta · ${diasEspera(d)} d</span>`:''}
+          ${CRON[d.url]?`<span class="tag" title="Semanas con actividad en las últimas 8">${CRON[d.url]} semanas</span>`:''}
+          ${PICOS.has(d.tema)?'<span class="tag" title="Su tema está muy por encima de la media">tema en pico</span>':''}
           ${d.respuesta_ayto?'<span class="resp">respondido</span>':''}</p>
-        ${d.extracto?`<p class="ex">${esc(d.extracto)}</p>`:''}
+        ${(d.texto||d.extracto)?`<p class="ex${d.texto&&d.texto.length>d.extracto.length+20?' largo':''}"
+          ${d.texto&&d.texto.length>d.extracto.length+20?'title="Pulsa para leer el mensaje entero"':''}>${esc(d.texto||d.extracto)}</p>`:''}
       </div></article>`;}
   $('lista').innerHTML=h;
   $('lista').querySelectorAll('.star').forEach(b=>b.onclick=()=>{
     const u=b.dataset.u;
     marcados.has(u)?marcados.delete(u):marcados.add(u);
     guardar(); render();});
+  $('lista').querySelectorAll('.ex.largo').forEach(p=>p.onclick=()=>p.classList.toggle('abierto'));
 }
 
 /* ── Acciones ── */
@@ -797,7 +898,7 @@ $('btnCopiar').onclick=async()=>{
     const f=new Date(d.fecha).toLocaleDateString('es-ES',
       {day:'2-digit',month:'2-digit'})+' '+
       new Date(d.fecha).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
-    return `${f} · ${d.tema}\n${d.titulo}\n${d.extracto||''}\n${d.url}\n`;
+    return `${f} · ${d.tema}\n${d.titulo}\n${d.texto||d.extracto||''}\n${d.url}\n`;
   }).join('\n');
   try{await navigator.clipboard.writeText(txt);
     $('btnCopiar').textContent='Copiado';
@@ -869,8 +970,39 @@ function pintarResumen(){
       dos personas distintas pueden coincidir.</p>`
     :`<p class="nota">Sin mensajes de vecinos en el período.</p>`;
 
+  /* Dónde: lugares con varios hilos */
+  const lc={};
+  for(const d of D) for(const l of d.lugares){
+    const x=lc[l]=lc[l]||{hilos:0,personas:new Set()};
+    x.hilos++; (d.vecinos||[]).forEach(v=>x.personas.add(v.autor)); if(d.autor)x.personas.add(d.autor);}
+  const lu=Object.entries(lc).filter(([,x])=>x.hilos>=2)
+    .sort((a,b)=>b[1].hilos-a[1].hilos||b[1].personas.size-a[1].personas.size);
+  const h4=lu.length?`<ol>`+lu.slice(0,8).map(([l,x])=>`<li><em><button class="aut lugar"
+      data-l="${esc(l)}" aria-pressed="${lugarSel===l}" title="Ver solo este lugar">${esc(l)}</button>
+      <small>${x.personas.size} persona${x.personas.size>1?'s':''}</small></em>
+      <span class="n mono">${x.hilos} hilos</span></li>`).join('')+`</ol>
+      ${lugarSel?`<p class="nota"><button class="aut" id="btnLugar">Quitar el filtro «${esc(lugarSel)}»</button></p>`:''}`
+    :`<p class="nota">Ningún lugar aparece en más de un hilo.</p>`;
+  /* Sin respuesta municipal */
+  const si=D.filter(d=>d.espera_desde).map(d=>({d,dias:diasEspera(d),
+      p:new Set((d.vecinos||[]).map(v=>v.autor)).size||1}))
+    .sort((a,b)=>b.p-a.p||b.dias-a.dias);
+  const fmtH=h=>h<48?`${Math.round(h)} h`:`${Math.round(h/24)} días`;
+  const lentos=(R.respuesta||[]).slice(0,3);
+  const h5=(si.length?`<ol>`+si.slice(0,7).map(({d,dias,p})=>`<li><em><a href="${esc(d.url)}"
+      target="_blank" rel="noopener">${esc(d.titulo)}</a>
+      <small>${esc(d.tema)} · ${p} persona${p>1?'s':''}</small></em>
+      <span class="n mono">${dias} d</span></li>`).join('')+`</ol>
+      <p class="nota"><button class="aut" id="btnSil">
+        ${soloSil?'Ver todos los comentarios':'Ver solo estos en la lista'}</button></p>`
+    :`<p class="nota">Ninguno: el Ayuntamiento tiene la última palabra en todos.</p>`)
+    +(lentos.length?`<p class="nota">Más lento en responder (mediana): `
+      +lentos.map(x=>`${esc(x.tema)} ${fmtH(x.mediana_h)}`).join(' · ')+`</p>`:'');
+
   $('res').innerHTML=
-    `<div><h2>Qué ha cambiado<b>vs. período anterior</b></h2>${h1}</div>
+    `<div><h2>Sin respuesta<b class="mono">${si.length}</b></h2>${h5}</div>
+     <div><h2>Dónde<b>lugares en varios hilos</b></h2>${h4}</div>
+     <div><h2>Qué ha cambiado<b>vs. período anterior</b></h2>${h1}</div>
      <div><h2>Vuelven a escribir<b class="mono">${re.length}</b></h2>${h2}
        ${re.length?`<p class="nota"><button class="aut" id="btnReact">
          ${soloReact?'Ver todos los comentarios':'Ver solo estos en la lista'}</button></p>`:''}</div>
@@ -878,6 +1010,10 @@ function pintarResumen(){
   $('res').querySelectorAll('.aut[data-a]').forEach(b=>b.onclick=()=>{
     $('q').value=b.dataset.a; render();});
   if($('btnReact')) $('btnReact').onclick=()=>{soloReact=!soloReact; pintarResumen(); render();};
+  if($('btnSil')) $('btnSil').onclick=()=>{soloSil=!soloSil; pintarResumen(); render();};
+  if($('btnLugar')) $('btnLugar').onclick=()=>{lugarSel=''; pintarResumen(); render();};
+  $('res').querySelectorAll('.lugar').forEach(b=>b.onclick=()=>{
+    lugarSel=(lugarSel===b.dataset.l)?'':b.dataset.l; pintarResumen(); render();});
 }
 
 pintarStrip(); pintarTemas(); pintarResumen(); render();

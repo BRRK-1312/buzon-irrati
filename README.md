@@ -35,7 +35,20 @@ de ánimo, idioma y texto libre, marcar comentarios para el programa y copiarlos
   mensaje de vecinos esta semana (máx. 8), hasta +4 por lo largo que es el hilo
   (log2 de participantes), +4 si vuelven a escribir tras la respuesta
   municipal y +3 / +1 si el ánimo es muy triste / triste. Se ajusta en la
-  función `interes()` de `scripts/scrape.py`.
+  función `interes()` de `scripts/scrape.py`. Suman además +2 cada uno: tema
+  en pico, hilo crónico y una semana o más sin respuesta.
+- **Sin respuesta:** hilos en los que un vecino escribió después de la última
+  respuesta municipal (o en los que nunca hubo respuesta), con los días que
+  llevan esperando. Debajo, los temas con la mediana de respuesta más lenta
+  (respuestas dadas en el período, mínimo 3).
+- **Dónde:** barrios de una lista fija y calles, plazas y avenidas nombradas
+  en el texto; muestra los lugares que salen en varios hilos.
+- **Crónicos y picos:** «N semanas» si el hilo ha tenido actividad en 3 o más
+  de las últimas 8 semanas; ▲ y «tema en pico» si un tema tiene al menos 4
+  comentarios y dobla su media de las 4 semanas anteriores.
+- **Texto completo:** se guarda el mensaje que abre cada hilo (hasta 3.000
+  caracteres); pulsando el extracto se lee entero y es lo que copia
+  «Copiar selección».
 
 ## Histórico
 
