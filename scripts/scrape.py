@@ -700,6 +700,7 @@ function render(){
   $('nmarc').textContent = marcados.size;
   $('btnMarc').disabled = marcados.size===0;
   $('btnCopiar').disabled = marcados.size===0;
+  $('btnExp').disabled = marcados.size===0;
 
   if(!v.length){
     $('lista').innerHTML=`<p class="vacio"><b>Nada que mostrar</b>
@@ -763,6 +764,30 @@ $('btnCopiar').onclick=async()=>{
   }catch(e){
     $('btnCopiar').textContent='No se pudo copiar';
     setTimeout(()=>$('btnCopiar').textContent='Copiar selección',1600);}};
+
+/* ── Pasar los marcados a otro ordenador ── */
+function aviso(el,txt,orig){el.firstChild.textContent=txt;
+  setTimeout(()=>el.firstChild.textContent=orig,2200);}
+$('btnExp').onclick=()=>{
+  const datos={tipo:'buzon-marcados',creado:new Date().toISOString(),urls:[...marcados]};
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(datos,null,1)],{type:'application/json'}));
+  a.download='buzon-marcados-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+  aviso($('btnExp'),`${marcados.size} exportados`,'Exportar');};
+$('fImp').onchange=async e=>{
+  const f=e.target.files[0]; e.target.value='';
+  if(!f) return;
+  try{
+    const j=JSON.parse(await f.text());
+    const urls=(Array.isArray(j)?j:j.urls||[]).filter(u=>typeof u==='string'
+      && u.startsWith('https://www.vitoria-gasteiz.org/'));
+    if(!urls.length) throw 0;
+    const antes=marcados.size; urls.forEach(u=>marcados.add(u)); guardar(); render();
+    const enSemana=urls.filter(u=>D.some(d=>d.url===u)).length;
+    aviso($('lblImp'),`${marcados.size-antes} nuevos`+(enSemana<urls.length?` (${urls.length-enSemana} de otras semanas)`:''),'Importar');
+  }catch(err){aviso($('lblImp'),'Archivo no válido','Importar');}};
 
 /* ── Resumen: cambios, reactivados, autores ── */
 function esc(t){return String(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
@@ -858,6 +883,8 @@ pintarStrip(); pintarTemas(); pintarResumen(); render();
     </select>
     <button class="pill" id="btnMarc" aria-pressed="false">Ver solo marcados</button>
     <button class="pill" id="btnCopiar">Copiar selección</button>
+    <button class="pill" id="btnExp" title="Descarga un archivo con los marcados para abrirlo en otro ordenador">Exportar</button>
+    <label class="pill" id="lblImp" title="Carga un archivo exportado y suma sus marcados a los de aquí">Importar<input type="file" id="fImp" accept=".json,application/json" hidden></label>
     <span class="cnt"><span id="cnt"></span> · <span id="nmarc" class="mono">0</span> marcados</span>
   </div>
 </div>

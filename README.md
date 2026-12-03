@@ -12,6 +12,9 @@ BUZON ZIUDADANO (Hala Bedi irratia).
   las 7:00 y las 17:00 en invierno (8:00 y 18:00 en verano).
 - **Actualizar cuando quieras:** Actions → *Actualizar Buzón* → Run workflow.
   Puedes indicar cuántos días hacia atrás quieres (7 por defecto).
+- **Pasar la selección a otro ordenador:** los ★ se guardan en el navegador.
+  *Exportar* descarga un archivo con los marcados; en el otro ordenador,
+  *Importar* lo carga y lo suma a lo que ya hubiera marcado allí.
 
 ## Cómo funciona
 
