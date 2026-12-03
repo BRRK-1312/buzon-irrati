@@ -820,6 +820,9 @@ function filtrados(){
   /* D llega ordenado del más antiguo al más reciente */
   if($('ord').value==='int')
     return v.sort((a,b)=>b.interes-a.interes||b.fecha.localeCompare(a.fecha));
+  /* «Sin respuesta» en la lista: de más días esperando a menos */
+  if(soloSil)
+    return v.sort((a,b)=>a.espera_desde.localeCompare(b.espera_desde));
   return $('ord').value==='desc' ? v.reverse() : v;
 }
 
@@ -842,12 +845,12 @@ function render(){
   const porInteres=$('ord').value==='int';
   for(const d of v){
     const k=diaKey(d.fecha);
-    if(!porInteres && k!==prev){
+    if(!porInteres && !soloSil && k!==prev){
       const n=v.filter(x=>diaKey(x.fecha)===k).length;
       h+=`<h3 class="dia" id="d-${k}">${fmtDia(d.fecha)}
           <b class="mono">${n}</b></h3>`;
       prev=k;}
-    const hora=porInteres
+    const hora=(porInteres||soloSil)
       ?`<span title="${fmtDia(d.fecha)} · interés ${d.interes}">${k.slice(8)}/${k.slice(5,7)}</span>`
       :d.fecha_aprox?'<span title="El buzón solo indica «hace N días/horas»">≈</span>'
       :new Date(d.fecha).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
@@ -986,7 +989,7 @@ function pintarResumen(){
   /* Sin respuesta municipal */
   const si=D.filter(d=>d.espera_desde).map(d=>({d,dias:diasEspera(d),
       p:new Set((d.vecinos||[]).map(v=>v.autor)).size||1}))
-    .sort((a,b)=>b.p-a.p||b.dias-a.dias);
+    .sort((a,b)=>b.dias-a.dias||b.p-a.p);
   const fmtH=h=>h<48?`${Math.round(h)} h`:`${Math.round(h/24)} días`;
   const lentos=(R.respuesta||[]).slice(0,3);
   const h5=(si.length?`<ol>`+si.slice(0,7).map(({d,dias,p})=>`<li><em><a href="${esc(d.url)}"
