@@ -5033,15 +5033,9 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.M.G.",
-"fecha": "2026-11-26T20:50:47"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
-56.9,
 11.1
 ],
 "texto": "Informo de una farola fundida en el camino de Santa Teresa. Está ubicada en la zona central, cerca de la verja de entrada a la residencia diocesana, junto al Seminario. Ruego su revisión y reparación, porque es una zona bastante oscura y que es frecuentada por paseantes, ciclistas, etc."
@@ -5617,10 +5611,6 @@
 "reactivado": true,
 "vecinos": [
 {
-"autor": "M.V.L.",
-"fecha": "2026-11-26T08:00:24"
-},
-{
 "autor": "a",
 "fecha": "2026-11-27T14:06:40"
 }
@@ -5645,12 +5635,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Xavi",
-"fecha": "2026-11-26T15:00:13"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 23.2
@@ -5782,12 +5767,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Elena",
-"fecha": "2026-11-26T17:32:30"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 21.1
@@ -5966,16 +5946,7 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "A.Z.G.",
-"fecha": "2026-11-26T08:37:16"
-},
-{
-"autor": "H.D.S.",
-"fecha": "2026-11-26T08:57:24"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 30.6
@@ -5998,15 +5969,9 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Vecino",
-"fecha": "2026-11-26T15:46:02"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
-42.7,
 23.4
 ],
 "texto": "Es una vergüenza la línea 9 que sale de goikolarra todos los días a las 7:15, bueno eso dice la teoría, la mitad de los días llega TARDE sin cartel puesto y lo peor de todo es que no viene de dar otra vuelta en la que pueden surgir retrasos ES LA PRIMERA VUELTA y viene de su casa. Es vergonzoso que todas las semanas estemos igual, que son horas en las que la gente coge el autobús para ir a trabajar o ir al colegio. A ver si tenemos un poco más de fundamento…. No es normal que esté en la parada el bus que sale a las 7:35 y que no esté el de las 7:15."
@@ -6027,12 +5992,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.N.N.yo",
-"fecha": "2026-11-26T06:36:04"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 32.7
@@ -6102,10 +6062,6 @@
 "canal": "web",
 "reactivado": true,
 "vecinos": [
-{
-"autor": "MDM",
-"fecha": "2026-11-26T12:20:21"
-},
 {
 "autor": "Sonia",
 "fecha": "2026-11-27T16:38:28"
@@ -6578,14 +6534,6 @@
 "vecinos": [
 {
 "autor": "Con miedo a ser atropellado",
-"fecha": "2026-11-26T08:15:57"
-},
-{
-"autor": "Con miedo a ser atropellado",
-"fecha": "2026-11-26T15:18:44"
-},
-{
-"autor": "Con miedo a ser atropellado",
 "fecha": "2026-11-27T08:07:26"
 },
 {
@@ -6666,10 +6614,6 @@
 "canal": "web",
 "reactivado": true,
 "vecinos": [
-{
-"autor": "I.D.D.",
-"fecha": "2026-11-26T08:31:07"
-},
 {
 "autor": "Casiopea",
 "fecha": "2026-11-28T10:49:54"
