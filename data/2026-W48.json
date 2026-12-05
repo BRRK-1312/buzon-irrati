@@ -6534,10 +6534,6 @@
 "vecinos": [
 {
 "autor": "Con miedo a ser atropellado",
-"fecha": "2026-11-27T08:07:26"
-},
-{
-"autor": "Con miedo a ser atropellado",
 "fecha": "2026-11-28T09:22:22"
 }
 ],
@@ -6620,9 +6616,7 @@
 }
 ],
 "espera_desde": "2026-11-28T10:49:54",
-"respuestas_h": [
-30.8
-],
+"respuestas_h": [],
 "texto": "Tengo que coger cada día el autobús de las 7.50 en la parada de Arkaiate, en la salida. Nunca llega. No entiendo por qué las salidas son cada diez minutos excepto a esta hora. Siempre se solapa con el de las 8.00 y a veces nos equivocamos entrando al de las 8.00. Ruego por favor se solucione esto."
 },
 {
