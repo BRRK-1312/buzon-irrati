@@ -15,12 +15,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.L.S.",
-"fecha": "2026-11-29T13:43:35"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 18.7
@@ -89,12 +84,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "a.s.",
-"fecha": "2026-11-29T23:37:13"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 8.9
@@ -474,12 +464,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Ana",
-"fecha": "2026-11-29T19:04:33"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 15.8
@@ -525,12 +510,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Ciudadano",
-"fecha": "2026-11-29T13:14:48"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 21.7
@@ -678,12 +658,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.H.L.",
-"fecha": "2026-11-29T20:09:43"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 15.3
@@ -732,12 +707,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "E.C.M.",
-"fecha": "2026-11-29T11:52:58"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 23.6
@@ -884,12 +854,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.G.",
-"fecha": "2026-11-29T10:51:18"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 25.1
@@ -968,12 +933,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Z.R.R.",
-"fecha": "2026-11-29T12:29:11"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 24.3
@@ -1022,12 +982,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "P.A.O.",
-"fecha": "2026-11-29T13:18:08"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 25.2
@@ -1182,10 +1137,6 @@
 "vecinos": [
 {
 "autor": "r",
-"fecha": "2026-11-29T21:47:55"
-},
-{
-"autor": "r",
 "fecha": "2026-11-30T18:50:52"
 }
 ],
@@ -1212,18 +1163,6 @@
 "canal": "movil",
 "reactivado": true,
 "vecinos": [
-{
-"autor": "Josu",
-"fecha": "2026-11-29T17:30:00"
-},
-{
-"autor": "r",
-"fecha": "2026-11-29T21:05:22"
-},
-{
-"autor": "r",
-"fecha": "2026-11-29T21:53:02"
-},
 {
 "autor": "r",
 "fecha": "2026-11-30T18:52:17"
@@ -2045,12 +1984,7 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Laura",
-"fecha": "2026-11-29T08:48:13"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 48.5
@@ -5036,10 +4970,6 @@
 "vecinos": [
 {
 "autor": "J.M.G.",
-"fecha": "2026-11-29T19:14:19"
-},
-{
-"autor": "J.M.G.",
 "fecha": "2026-12-02T19:55:27"
 }
 ],
@@ -5067,10 +4997,6 @@
 "canal": "web",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "J.M.G.",
-"fecha": "2026-11-29T19:08:18"
-},
 {
 "autor": "J.M.G.",
 "fecha": "2026-12-02T19:53:13"
@@ -7788,7 +7714,7 @@
 ],
 "espera_desde": "2026-12-04T18:30:23",
 "respuestas_h": [],
-"texto": "En el barrio de Zaramaga, en la copa de un arbol muy alto, hay un nido de avispas asiaticas. Exactamente en el punto medio entre la calle del puerto de azaceta y calle del puerto de Urkiola. Os adjunto fotos. Localización: 42°51'40.5\"N 2°40'20.7\"W Eskerrik asko!"
+"texto": "En el barrio de Zaramaga, en la copa de un arbol muy alto, hay un nido de avispas asiaticas. Exactamente en el punto medio entre la calle del puerto de azaceta y calle del puerto de Urkiola. Os adjunto fotos. Localización: 42°51'40.5\"N 2°40'20.7\"W Eskerrik asko! Ver archivo adjunto"
 },
 {
 "titulo": "Punto ciego entrada Boulevard",
@@ -7866,7 +7792,7 @@
 ],
 "espera_desde": "2026-12-04T19:58:12",
 "respuestas_h": [],
-"texto": "En la plaza San Martín de Abendaño hay una farola fundida (se enciende y se apaga). Se recomienda su arreglo."
+"texto": "En la plaza San Martín de Abendaño hay una farola fundida (se enciende y se apaga). Se recomienda su arreglo. Ver archivo adjunto"
 },
 {
 "titulo": "Baldosas rotas y hundidas en la acera de calle Estella 18 y 20",
@@ -8009,7 +7935,7 @@
 {
 "titulo": "Bicicletas abandonadas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390531&claveAsuntoGestorCom=827921&claveAreaCom=",
-"fecha": "2026-12-05T00:10:00",
+"fecha": "2026-12-05T00:10:26",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "Domingo Beltrán 41",
@@ -8025,12 +7951,12 @@
 "vecinos": [
 {
 "autor": "L.U.I.",
-"fecha": "2026-12-05T00:10:00"
+"fecha": "2026-12-05T00:10:26"
 }
 ],
-"espera_desde": "2026-12-05T00:10:00",
+"espera_desde": "2026-12-05T00:10:26",
 "respuestas_h": [],
-"texto": "Domingo Beltrán 41"
+"texto": "Domingo Beltrán 41 Ver archivo adjunto"
 },
 {
 "titulo": "Alcantarilla en mal estado / Estolda egoera txarrean",
@@ -8061,7 +7987,7 @@
 {
 "titulo": "Basura encima de contenedor roto IES LAKUA",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390534&claveAsuntoGestorCom=827924&claveAreaCom=",
-"fecha": "2026-12-05T07:14:00",
+"fecha": "2026-12-05T07:14:09",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Ayer se dio aviso de que el contenedor de resto frente al IES Lakua en Ibaiondo tenía la tapa rota, ahora los vecinos están dejando las bolsas encima...",
@@ -8077,12 +8003,12 @@
 "vecinos": [
 {
 "autor": "M.M.",
-"fecha": "2026-12-05T07:14:00"
+"fecha": "2026-12-05T07:14:09"
 }
 ],
-"espera_desde": "2026-12-05T07:14:00",
+"espera_desde": "2026-12-05T07:14:09",
 "respuestas_h": [],
-"texto": "Ayer se dio aviso de que el contenedor de resto frente al IES Lakua en Ibaiondo tenía la tapa rota, ahora los vecinos están dejando las bolsas encima de la propia tapa rota. Por favor arreglen el contenedor rápido ya que los vecinos no pueden ir a otros contenedores para no dejar todo sucio. Gracias."
+"texto": "Ayer se dio aviso de que el contenedor de resto frente al IES Lakua en Ibaiondo tenía la tapa rota, ahora los vecinos están dejando las bolsas encima de la propia tapa rota. Por favor arreglen el contenedor rápido ya que los vecinos no pueden ir a otros contenedores para no dejar todo sucio. Gracias. Ver archivo adjunto"
 },
 {
 "titulo": "Bicis gran velocidad",
@@ -8117,7 +8043,7 @@
 {
 "titulo": "BAT NFC PARA IOS",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=286487&claveAsuntoGestorCom=670491&claveAreaCom=",
-"fecha": "2026-12-05T13:01:00",
+"fecha": "2026-12-05T13:01:33",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "Hola. La aplicación BAT NFC para recargar dinero en la tarjeta de transporte BAT no está disponible para versiones modernas de Android en los móviles. Enrique",
@@ -8133,10 +8059,10 @@
 "vecinos": [
 {
 "autor": "Enrique Gutiérrez",
-"fecha": "2026-12-05T13:01:00"
+"fecha": "2026-12-05T13:01:33"
 }
 ],
-"espera_desde": "2026-12-05T13:01:00",
+"espera_desde": "2026-12-05T13:01:33",
 "respuestas_h": [],
 "texto": "PARA CUANDO LA BAT NFC PARA EL SISTEMA OPERATIVO IOS ???"
 },
@@ -8237,7 +8163,7 @@
 {
 "titulo": "Santiago hiribidea / Avenida de Santiago",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390533&claveAsuntoGestorCom=827923&claveAreaCom=",
-"fecha": "2026-12-05T21:34:00",
+"fecha": "2026-12-05T21:34:44",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "La ruta es clara...calle olaguibel hasta avenida judimendi. En avenida judimendi tomas avenida santiago, que es el tramo que hay bidegorri hasta...",
@@ -8253,14 +8179,14 @@
 "vecinos": [
 {
 "autor": "J.T.T.",
-"fecha": "2026-12-05T01:04:00"
+"fecha": "2026-12-05T01:04:36"
 },
 {
 "autor": "A.I.V.",
-"fecha": "2026-12-05T21:34:00"
+"fecha": "2026-12-05T21:34:44"
 }
 ],
-"espera_desde": "2026-12-05T01:04:00",
+"espera_desde": "2026-12-05T01:04:36",
 "respuestas_h": [],
 "texto": "Mezu honen bidez hurrengoa eskatzen da: Santiago hiribide osoan zehar bizikletaz ekialdera (Salbururuntz) joateko aukera izatea. Gaur egun alde zaharrera igotzeko noranzkoan aukera dago, baina kontrako norabidean ezinezkoa da eta ez dago bestelako konexiorik. Askok egiten duten bidea da. Frantzia kaletik Judimendi hiribidera arteko Santiago hiribideko zatia. Se pide lo siguiente: crear o adecuar la vía de la Avenida de Santiago para que las bicis puedan desplazarse hacia el este (dirección Salburua). A día de hoy existe la opción para subir hacia el casco viejo, pero en dirección contraria es imposible y no existen rutas alternativas. Es una ruta muy frecuentada. El tramo de la Avenida de Santiago comprende entre la calle Francia y la Avda de Judimendi. Eskerrik asko zuen arretagatik / Gracias por su colaboración."
 },
@@ -8323,8 +8249,8 @@
 {
 "titulo": "Incumplimiento de normativas ?",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390546&claveAsuntoGestorCom=827936&claveAreaCom=",
-"fecha": "2026-12-06T01:27:36.715733",
-"fecha_aprox": true,
+"fecha": "2026-12-06T01:19:00",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Es una acumulacion terrible de cosas xon peligro de incendio",
 "respuesta_ayto": false,
@@ -8339,22 +8265,48 @@
 "vecinos": [
 {
 "autor": "A.H.G.",
-"fecha": "2026-12-06T01:27:36.715733"
+"fecha": "2026-12-06T00:41:00"
 },
 {
 "autor": "L.T.",
-"fecha": "2026-12-06T01:27:36.715733"
+"fecha": "2026-12-06T01:19:00"
 }
 ],
-"espera_desde": "2026-12-06T01:27:36.715733",
+"espera_desde": "2026-12-06T00:41:00",
 "respuestas_h": [],
 "texto": "La calle Coronacion tiene comercios de segunda mano que no reunen las mínimas condiciones y creo que incumplen las normas con un amontonamiento de productos que limitan los accesos. Hay un almacén de comida que debería ser revisado por los Inspectores del DEMSAC. Creo que aparte de las Inspecciones de terrazas (que no generan riesgo alguno) deberían hacerse Inspecciones en los ámbitos que si se requieren y pueden generar riesgo para terceros ."
 },
 {
+"titulo": "Aparcabicis plaza de San Martín de Abendaño",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390547&claveAsuntoGestorCom=827937&claveAreaCom=",
+"fecha": "2026-12-06T08:52:00",
+"fecha_aprox": false,
+"animo": "normal",
+"extracto": "En el aparcabicis de la plaza San Martín de Abendaño –frente al nº 1– hay dos bicis destrozadas y atadas desde hace mucho tiempo. Es la séptima...",
+"respuesta_ayto": false,
+"tema": "Retirada de vehículos",
+"area": "Movilidad y transporte",
+"autor": "M.G.G.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.G.G.",
+"fecha": "2026-12-06T08:52:00"
+}
+],
+"espera_desde": "2026-12-06T08:52:00",
+"respuestas_h": [],
+"texto": "En el aparcabicis de la plaza San Martín de Abendaño –frente al nº 1– hay dos bicis destrozadas y atadas desde hace mucho tiempo. Es la séptima u octava vez que os lo requiero. Retiradlas por favor Ver archivo adjunto"
+},
+{
 "titulo": "Carril bici",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390198&claveAsuntoGestorCom=827389&claveAreaCom=",
-"fecha": "2026-12-06T09:27:36.715733",
-"fecha_aprox": true,
+"fecha": "2026-12-06T09:06:00",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "No estoy nada de acuerdo. Es un carril que está hecho para no molestar a los peatones. Yo soy peatón y ciclista y antes con el carril en la acera era...",
 "respuesta_ayto": false,
@@ -8373,42 +8325,16 @@
 },
 {
 "autor": "M.G.G.",
-"fecha": "2026-12-06T09:27:36.715733"
+"fecha": "2026-12-06T08:44:00"
 },
 {
 "autor": "Ezequiel",
-"fecha": "2026-12-06T09:27:36.715733"
+"fecha": "2026-12-06T09:06:00"
 }
 ],
 "espera_desde": "2026-12-01T23:23:03",
 "respuestas_h": [],
 "texto": "Al principio de la Avenida Gasteiz, el carril bici q está al lado del puente azul, es un auténtico peligro para las personas q circulamos en bici. Esa zona con las heladas y el moho q se va creando, es resbaladizo con el riesgo de caer a la carretera y ser atropellado. Hace unos días vi la caída de un niño q por poco no fue a la carretera! Debería esa parte del carril tener unas vallas para q no se produzca una tragedia. No es la primera vez q se hace ese comentario entre personas q utilizamos la bicicleta como forma de movilidad. Espero q se tenga en cuenta para q no suceda nada grave. Gracias Ver archivo adjunto"
-},
-{
-"titulo": "Aparcabicis plaza de San Martín de Abendaño",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390547&claveAsuntoGestorCom=827937&claveAreaCom=",
-"fecha": "2026-12-06T09:27:36.715733",
-"fecha_aprox": true,
-"animo": "normal",
-"extracto": "En el aparcabicis de la plaza San Martín de Abendaño –frente al nº 1– hay dos bicis destrozadas y atadas desde hace mucho tiempo. Es la séptima...",
-"respuesta_ayto": false,
-"tema": "Retirada de vehículos",
-"area": "Movilidad y transporte",
-"autor": "M.G.G.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "M.G.G.",
-"fecha": "2026-12-06T09:27:36.715733"
-}
-],
-"espera_desde": "2026-12-06T09:27:36.715733",
-"respuestas_h": [],
-"texto": "En el aparcabicis de la plaza San Martín de Abendaño –frente al nº 1– hay dos bicis destrozadas y atadas desde hace mucho tiempo. Es la séptima u octava vez que os lo requiero. Retiradlas por favor"
 },
 {
 "titulo": "atracciones navideñas",
@@ -8439,8 +8365,8 @@
 {
 "titulo": "Obras sin acabar",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390550&claveAsuntoGestorCom=827940&claveAreaCom=",
-"fecha": "2026-12-06T11:27:36.715733",
-"fecha_aprox": true,
+"fecha": "2026-12-06T11:17:00",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Desde hace tiempo hay unas obras de una vía pública que están sin acabar , el paseo que hay enfrente del edificio de la avenida Bruselas , 15,18 y...",
 "respuesta_ayto": false,
@@ -8455,12 +8381,64 @@
 "vecinos": [
 {
 "autor": "C.C.",
-"fecha": "2026-12-06T11:27:36.715733"
+"fecha": "2026-12-06T11:17:00"
 }
 ],
-"espera_desde": "2026-12-06T11:27:36.715733",
+"espera_desde": "2026-12-06T11:17:00",
 "respuestas_h": [],
 "texto": "Desde hace tiempo hay unas obras de una vía pública que están sin acabar , el paseo que hay enfrente del edificio de la avenida Bruselas , 15,18 y 20 que lleva mucho tiempo que no han acabado las obras .parte del paseo está sin asfaltar y unos bancos que iban a poner .. cuando se va a terminar ?"
+},
+{
+"titulo": "Reutilización real de vasos y copas en Ardoaraba y Udafest",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390552&claveAsuntoGestorCom=827942&claveAreaCom=",
+"fecha": "2026-12-06T11:34:00",
+"fecha_aprox": false,
+"animo": "triste",
+"extracto": "Presento esta queja para solicitar un criterio coherente en la reutilización de vasos y copas en los eventos que cuentan con apoyo del...",
+"respuesta_ayto": false,
+"tema": "Actividad cultural y de tiempo libre",
+"area": "Ocio y cultura",
+"autor": "I.V.B.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "I.V.B.",
+"fecha": "2026-12-06T11:34:00"
+}
+],
+"espera_desde": "2026-12-06T11:34:00",
+"respuestas_h": [],
+"texto": "Presento esta queja para solicitar un criterio coherente en la reutilización de vasos y copas en los eventos que cuentan con apoyo del Ayuntamiento. En las fiestas de La Blanca se promueve un sistema de fianza y devolución de vasos, que permite recuperar el recipiente y volver a utilizarlo. Es un buen modelo, y creo que debería aplicarse también a otros eventos de la ciudad. El ejemplo más cercano es Ardoaraba, organizado por Gasteiz On y con el Ayuntamiento como patrocinador oficial, que se celebra del 4 al 8 de diciembre de 2026. Según la guía oficial de esta edición, el talonario de puntos cuesta 22 euros con la copa incluida, y comprar una copa aparte cuesta 2,50 euros. Según la prensa local, el talonario mantiene las mismas condiciones que en 2024 y 2025. La información publicada no recoge una opción para adquirir solo los puntos. La copa puede reutilizarse durante el evento: cuatro amigos hemos compartido dos copas con dos talonarios, llevándolas cada día. Sin embargo, cada talonario incluye una copa nueva. Quien acude más días y compra más talonarios acumula más copas, y lo mismo ocurre con quien participa varios años. En Udafest se venden vasos reutilizables todos los años, y no existe ninguna opción para devolverlos. Vender un recipiente reutilizable no garantiza que se reutilice. Si el objetivo es reducir residuos, el sistema debe facilitar devolverlo, lavarlo y volver a usarlo, en lugar de acumular copas en casa. Por ello, solicito que el Ayuntamiento impulse, junto con las organizaciones de los eventos que apoya, un sistema común de devolución, lavado y reutilización. En concreto, pido: 1. Que en Ardoaraba haya talonarios sin copa, con un precio menor que descuente lo que cuesta la copa, y/o que la copa se pueda devolver. 2. Que en Udafest los vasos se puedan devolver. 3. Que se facilite utilizar vasos y copas de ediciones anteriores, y participar sin tener que adquirir uno nuevo. Solicito también que, de cara a las próximas ediciones de Ardoaraba y Udafest, se concreten y comuniquen medidas de devolución y reutilización de los recipientes. La reducción de residuos debe traducirse en medidas que faciliten la reutilización real, no quedarse en la venta de un recipiente que se presenta como reutilizable. Agradezco de antemano su atención y solicito una respuesta por escrito que concrete las medidas previstas."
+},
+{
+"titulo": "Palas de natación en las piscinas",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390553&claveAsuntoGestorCom=827943&claveAreaCom=",
+"fecha": "2026-12-06T12:20:00",
+"fecha_aprox": false,
+"animo": "normal",
+"extracto": "Querría saber si se pueden utilizar las palas de natación cuando estás con más gente en la misma calle de la piscina. Quién debería...",
+"respuesta_ayto": false,
+"tema": "Instalaciones deportivas",
+"area": "Deportes",
+"autor": "R.R.V.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "R.R.V.",
+"fecha": "2026-12-06T12:20:00"
+}
+],
+"espera_desde": "2026-12-06T12:20:00",
+"respuestas_h": [],
+"texto": "Querría saber si se pueden utilizar las palas de natación cuando estás con más gente en la misma calle de la piscina. Quién debería controlar el uso de las palas de natación???"
 },
 {
 "titulo": "alcantarillado en Palma de montal junto a caja laboral",
@@ -8487,58 +8465,6 @@
 "espera_desde": "2026-12-06T11:27:36.715733",
 "respuestas_h": [],
 "texto": "en la calle Paula de montal de sansomendi, junto a caja laboral existe una rampa en el que las alcantarillas están deterioradas con el consiguiente perjuicio para las personas con movilidad reducida que van en silla de ruedas que se atascan. hace poco nos han dado un premio a capital de movilidad y por favor me gustaría que se seguirían arreglando este tipo de cosas como esto que es una alcantarillado no sé si pertenece a Ayuntamiento a comunidad si pertenece Ayuntamiento por favor arreglenlo y si pertenece a la comunidad exijan por parte del Ayuntamiento a las comunidades que lo arreglen bajo multa mando fotografía"
-},
-{
-"titulo": "Reutilización real de vasos y copas en Ardoaraba y Udafest",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390552&claveAsuntoGestorCom=827942&claveAreaCom=",
-"fecha": "2026-12-06T12:27:36.715733",
-"fecha_aprox": true,
-"animo": "triste",
-"extracto": "Presento esta queja para solicitar un criterio coherente en la reutilización de vasos y copas en los eventos que cuentan con apoyo del...",
-"respuesta_ayto": false,
-"tema": "Actividad cultural y de tiempo libre",
-"area": "Ocio y cultura",
-"autor": "I.V.B.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "I.V.B.",
-"fecha": "2026-12-06T12:27:36.715733"
-}
-],
-"espera_desde": "2026-12-06T12:27:36.715733",
-"respuestas_h": [],
-"texto": "Presento esta queja para solicitar un criterio coherente en la reutilización de vasos y copas en los eventos que cuentan con apoyo del Ayuntamiento. En las fiestas de La Blanca se promueve un sistema de fianza y devolución de vasos, que permite recuperar el recipiente y volver a utilizarlo. Es un buen modelo, y creo que debería aplicarse también a otros eventos de la ciudad. El ejemplo más cercano es Ardoaraba, organizado por Gasteiz On y con el Ayuntamiento como patrocinador oficial, que se celebra del 4 al 8 de diciembre de 2026. Según la guía oficial de esta edición, el talonario de puntos cuesta 22 euros con la copa incluida, y comprar una copa aparte cuesta 2,50 euros. Según la prensa local, el talonario mantiene las mismas condiciones que en 2024 y 2025. La información publicada no recoge una opción para adquirir solo los puntos. La copa puede reutilizarse durante el evento: cuatro amigos hemos compartido dos copas con dos talonarios, llevándolas cada día. Sin embargo, cada talonario incluye una copa nueva. Quien acude más días y compra más talonarios acumula más copas, y lo mismo ocurre con quien participa varios años. En Udafest se venden vasos reutilizables todos los años, y no existe ninguna opción para devolverlos. Vender un recipiente reutilizable no garantiza que se reutilice. Si el objetivo es reducir residuos, el sistema debe facilitar devolverlo, lavarlo y volver a usarlo, en lugar de acumular copas en casa. Por ello, solicito que el Ayuntamiento impulse, junto con las organizaciones de los eventos que apoya, un sistema común de devolución, lavado y reutilización. En concreto, pido: 1. Que en Ardoaraba haya talonarios sin copa, con un precio menor que descuente lo que cuesta la copa, y/o que la copa se pueda devolver. 2. Que en Udafest los vasos se puedan devolver. 3. Que se facilite utilizar vasos y copas de ediciones anteriores, y participar sin tener que adquirir uno nuevo. Solicito también que, de cara a las próximas ediciones de Ardoaraba y Udafest, se concreten y comuniquen medidas de devolución y reutilización de los recipientes. La reducción de residuos debe traducirse en medidas que faciliten la reutilización real, no quedarse en la venta de un recipiente que se presenta como reutilizable. Agradezco de antemano su atención y solicito una respuesta por escrito que concrete las medidas previstas."
-},
-{
-"titulo": "Palas de natación en las piscinas",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390553&claveAsuntoGestorCom=827943&claveAreaCom=",
-"fecha": "2026-12-06T12:27:36.715733",
-"fecha_aprox": true,
-"animo": "normal",
-"extracto": "Querría saber si se pueden utilizar las palas de natación cuando estás con más gente en la misma calle de la piscina. Quién debería...",
-"respuesta_ayto": false,
-"tema": "Instalaciones deportivas",
-"area": "Deportes",
-"autor": "R.R.V.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "R.R.V.",
-"fecha": "2026-12-06T12:27:36.715733"
-}
-],
-"espera_desde": "2026-12-06T12:27:36.715733",
-"respuestas_h": [],
-"texto": "Querría saber si se pueden utilizar las palas de natación cuando estás con más gente en la misma calle de la piscina. Quién debería controlar el uso de las palas de natación???"
 },
 {
 "titulo": "los jardines de Obispo Ballester",
@@ -8647,7 +8573,7 @@
 {
 "titulo": "Buzón basura orgánica",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390558&claveAsuntoGestorCom=827948&claveAreaCom=",
-"fecha": "2026-12-06T14:56:42.016079",
+"fecha": "2026-12-06T14:56:00",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "Avenida de La Ilustración 16, buzón de basura orgánica no funciona.",
@@ -8663,18 +8589,18 @@
 "vecinos": [
 {
 "autor": "M.D.L.",
-"fecha": "2026-12-06T15:27:36.715733"
+"fecha": "2026-12-06T14:56:00"
 }
 ],
-"espera_desde": "2026-12-06T15:27:36.715733",
+"espera_desde": "2026-12-06T14:56:00",
 "respuestas_h": [],
 "texto": "Avenida de La Ilustración 16, buzón de basura orgánica no funciona."
 },
 {
 "titulo": "Zona contenedores Reyes Católicos 2-A",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390559&claveAsuntoGestorCom=827949&claveAreaCom=",
-"fecha": "2026-12-06T16:27:36.715733",
-"fecha_aprox": true,
+"fecha": "2026-12-06T15:58:00",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "¿Hasta cuando los vecinos de Reyes Católicos portales 2, 2-A y 4 tendremos que soportar que nuestras aceras parezcan un vertedero? Este problema...",
 "respuesta_ayto": false,
@@ -8689,12 +8615,12 @@
 "vecinos": [
 {
 "autor": "E.P.G.",
-"fecha": "2026-12-06T16:27:36.715733"
+"fecha": "2026-12-06T15:58:00"
 }
 ],
-"espera_desde": "2026-12-06T16:27:36.715733",
+"espera_desde": "2026-12-06T15:58:00",
 "respuestas_h": [],
-"texto": "¿Hasta cuando los vecinos de Reyes Católicos portales 2, 2-A y 4 tendremos que soportar que nuestras aceras parezcan un vertedero? Este problema viene de lejos y como parece que la ni la colaboración ciudadana para mantener el entorno limpio, ni los servicios de limpieza del ayuntamiento ponen más medios para dedicarle más tiempo, se ruega al ayuntamiento considere la opción de cambiar la ubicación de dichos contenedores a una zona menos invasiva para los vecinos. Pagamos el impuesto de basuras y vivimos con un vertedero delante de nuestras casas. ¡No es justo!"
+"texto": "¿Hasta cuando los vecinos de Reyes Católicos portales 2, 2-A y 4 tendremos que soportar que nuestras aceras parezcan un vertedero? Este problema viene de lejos y como parece que la ni la colaboración ciudadana para mantener el entorno limpio, ni los servicios de limpieza del ayuntamiento ponen más medios para dedicarle más tiempo, se ruega al ayuntamiento considere la opción de cambiar la ubicación de dichos contenedores a una zona menos invasiva para los vecinos. Pagamos el impuesto de basuras y vivimos con un vertedero delante de nuestras casas. ¡No es justo! Ver archivo adjunto"
 },
 {
 "titulo": "Problemas con los ciclistas",
@@ -8723,6 +8649,32 @@
 "texto": "Si ya es problemático para los peatones sortear bicis, patinetes, perros y mesas/sillas de terrazas, ahora que anochece antes nos encontramos con que la inmensa mayoría de ciclistas no llevan la luz obligatoria. Y del timbre ni hablamos. Algunos llevan una tan pequeña, que ilumina menos que una cerilla y sólo para hacer como que cumplen con la norma. Si a esto le añadimos que muchos de ellos llevan ropa oscura y, a veces circulan a toda velocidad, el riesgo de colisión es altísimo en zonas poco iluminadas. Algo me dice que esta queja irá a la papelera y que nadie hará nada. Espero equivocarme."
 },
 {
+"titulo": "koral restrobar",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390562&claveAsuntoGestorCom=827952&claveAreaCom=",
+"fecha": "2026-12-06T18:32:00",
+"fecha_aprox": false,
+"animo": "alegre",
+"extracto": "el bar situado en obispo Ballester 52, instala una pizarra y según el día una mesa alta pegado a la fachada, sin licencia para ello",
+"respuesta_ayto": false,
+"tema": "Ocupación de la vía pública",
+"area": "Espacio público",
+"autor": "mikel",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "movil",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "mikel",
+"fecha": "2026-12-06T18:32:00"
+}
+],
+"espera_desde": "2026-12-06T18:32:00",
+"respuestas_h": [],
+"texto": "el bar situado en obispo Ballester 52, instala una pizarra y según el día una mesa alta pegado a la fachada, sin licencia para ello Ver archivo adjunto"
+},
+{
 "titulo": "Calle artapadura",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390561&claveAsuntoGestorCom=827951&claveAreaCom=",
 "fecha": "2026-12-06T19:27:36.715733",
@@ -8749,36 +8701,10 @@
 "texto": "La calle artapadura está hecha un desastre,todos los días hay que ir a trabajar por esa calle y más todos los que trabajamos en Michelin y demás empresas y está para asfaltar,vas dando botes y lo que sufren los coches,creo que va siendo hora de arreglarla y no con parches."
 },
 {
-"titulo": "koral restrobar",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390562&claveAsuntoGestorCom=827952&claveAreaCom=",
-"fecha": "2026-12-06T19:27:36.715733",
-"fecha_aprox": true,
-"animo": "alegre",
-"extracto": "el bar situado en obispo Ballester 52, instala una pizarra y según el día una mesa alta pegado a la fachada, sin licencia para ello",
-"respuesta_ayto": false,
-"tema": "Ocupación de la vía pública",
-"area": "Espacio público",
-"autor": "mikel",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "movil",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "mikel",
-"fecha": "2026-12-06T19:27:36.715733"
-}
-],
-"espera_desde": "2026-12-06T19:27:36.715733",
-"respuestas_h": [],
-"texto": "el bar situado en obispo Ballester 52, instala una pizarra y según el día una mesa alta pegado a la fachada, sin licencia para ello"
-},
-{
 "titulo": "GEO Vitoria",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389676&claveAsuntoGestorCom=826516&claveAreaCom=",
-"fecha": "2026-12-06T20:27:36.715733",
-"fecha_aprox": true,
+"fecha": "2026-12-06T19:32:00",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Por lo que veo no solo me pasa a mí si no a más gente. Cuando amplias el mapa no carga.",
 "respuesta_ayto": true,
@@ -8793,10 +8719,10 @@
 "vecinos": [
 {
 "autor": "...",
-"fecha": "2026-12-06T19:27:36.715733"
+"fecha": "2026-12-06T19:32:00"
 }
 ],
-"espera_desde": "2026-12-06T19:27:36.715733",
+"espera_desde": "2026-12-06T19:32:00",
 "respuestas_h": [
 141.8
 ],
@@ -8805,8 +8731,8 @@
 {
 "titulo": "Asparrena 45",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390563&claveAsuntoGestorCom=827953&claveAreaCom=",
-"fecha": "2026-12-06T20:27:36.715733",
-"fecha_aprox": true,
+"fecha": "2026-12-06T19:48:00",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "A ver….tenemos la acera de la calle Asparrena 45 con Ocariz llena de [Eliminado]s de perro. En 10 metros igual hay 10 [Eliminado]s. Se podría poner... Recoge las",
 "respuesta_ayto": false,
@@ -8821,18 +8747,18 @@
 "vecinos": [
 {
 "autor": "Recoge las mierdas",
-"fecha": "2026-12-06T20:27:36.715733"
+"fecha": "2026-12-06T19:48:00"
 }
 ],
-"espera_desde": "2026-12-06T20:27:36.715733",
+"espera_desde": "2026-12-06T19:48:00",
 "respuestas_h": [],
 "texto": "A ver….tenemos la acera de la calle Asparrena 45 con Ocariz llena de [Eliminado]s de perro. En 10 metros igual hay 10 [Eliminado]s. Se podría poner una cámara para que los cerdos estos recojan la mierda de sus perros o la policía podía venir a recoger muestras y multar?todos hemos tenido perro y hemos recogido sus mierdas , pero parece que después de ver que han puesto carteles hay una mierda cada metro. Me parece muy bien que pasen por aquí pero que sean cívicos. Sino multa y que aprendan"
 },
 {
 "titulo": "Ayer se me impidió subir al BEI alegando algo inexistente en la normativa",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390513&claveAsuntoGestorCom=827903&claveAreaCom=",
-"fecha": "2026-12-06T21:27:36.715733",
-"fecha_aprox": true,
+"fecha": "2026-12-06T21:03:00",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Si la metes plegada y en una funda ni se entera y no dice nada. Hay gente que en los carros de la compra no os imagináis lo que pueden llevar. Y...",
 "respuesta_ayto": false,
@@ -8863,11 +8789,11 @@
 },
 {
 "autor": "F.D.S.",
-"fecha": "2026-12-05T20:32:00"
+"fecha": "2026-12-05T20:32:33"
 },
 {
 "autor": "J.O.",
-"fecha": "2026-12-06T21:27:36.715733"
+"fecha": "2026-12-06T21:03:00"
 }
 ],
 "espera_desde": "2026-12-04T17:34:24",
@@ -8877,8 +8803,8 @@
 {
 "titulo": "CONTENEDORES PASO COLAPSADO",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390564&claveAsuntoGestorCom=827954&claveAreaCom=",
-"fecha": "2026-12-06T22:27:36.715733",
-"fecha_aprox": true,
+"fecha": "2026-12-06T21:51:00",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Buenas noches. En calle Puerto de Azaceta, altura centro de noche, el paso para los contenedores de papel y basuras está colapsado y no se puede...",
 "respuesta_ayto": false,
@@ -8893,10 +8819,10 @@
 "vecinos": [
 {
 "autor": "A.F.M.",
-"fecha": "2026-12-06T22:27:36.715733"
+"fecha": "2026-12-06T21:51:00"
 }
 ],
-"espera_desde": "2026-12-06T22:27:36.715733",
+"espera_desde": "2026-12-06T21:51:00",
 "respuestas_h": [],
 "texto": "Buenas noches. En calle Puerto de Azaceta, altura centro de noche, el paso para los contenedores de papel y basuras está colapsado y no se puede acceder. La acera es un auténtico vertedero que inutiliza el acceso a contenedores y minimiza el paso en la propia acera. Esperamos que no se demore la recogida y limpieza del espacio. Va para el tercer día Gracias."
 },
@@ -8925,5 +8851,31 @@
 "espera_desde": "2026-12-06T22:27:36.715733",
 "respuestas_h": [],
 "texto": "Quisiera saber porque te \"echan\" con prisa de los vestuarios de los centros cívicos a las 21.45 cuando el CC se cierra a las 22.00... y de malas maneras"
+},
+{
+"titulo": "Centralita de radio taxis",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=295385&claveAsuntoGestorCom=685780&claveAreaCom=",
+"fecha": "2026-12-06T23:31:00",
+"fecha_aprox": false,
+"animo": "muy_triste",
+"extracto": "Lo del servicio de taxis de Vitoria es lamentable: normalmente ni te cogen el teléfono y cuando por suerte te pillan el teléfono y no te cuelgan a...",
+"respuesta_ayto": true,
+"tema": "Taxis",
+"area": "Movilidad y transporte",
+"autor": "Alejandro",
+"ultimo_ayto": false,
+"n_comentarios": 26,
+"n_participantes": 23,
+"canal": "web",
+"reactivado": true,
+"vecinos": [
+{
+"autor": "Alejandro",
+"fecha": "2026-12-06T23:31:00"
+}
+],
+"espera_desde": "2026-08-27T14:55:38",
+"respuestas_h": [],
+"texto": "Dar un toque de atención a la persona que coje el teléfono,hoy día 7de julio de 2023,a la tarde, por mal educada,no saber estar en una centralita atendiendo al público, creo que al ser una empresa pública gestionada por una privada estará mal pagada pero los usuarios no tenemos la culpa,decirle que la tiene el ayuntamiento"
 }
 ]
