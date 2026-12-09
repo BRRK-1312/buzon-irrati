@@ -83,7 +83,10 @@
 "respuestas_h": [
 18.7
 ],
-"texto": "En la calle Heraclio Alfaro, 6 lleva un cono naranja de la policía desde Agosto señalizando una tapa metálica hundida en el suelo y todavía no ha sido reparada. A dos metros de esa tapa se está hundiendo otra. Adjunto fotos. Ver archivo adjunto"
+"texto": "En la calle Heraclio Alfaro, 6 lleva un cono naranja de la policía desde Agosto señalizando una tapa metálica hundida en el suelo y todavía no ha sido reparada. A dos metros de esa tapa se está hundiendo otra. Adjunto fotos. Ver archivo adjunto",
+"fotos": [
+"911000"
+]
 },
 {
 "titulo": "alcantarillado en Palma de montal junto a caja laboral",
@@ -223,7 +226,10 @@
 "respuestas_h": [
 18.9
 ],
-"texto": "Los columpios de madera de esta zona de Salburua (área 136) están destrozados y son un peligro para los más pequeños con tornillos y puntas en el suelo. Adjunto fotos Ver archivo adjunto"
+"texto": "Los columpios de madera de esta zona de Salburua (área 136) están destrozados y son un peligro para los más pequeños con tornillos y puntas en el suelo. Adjunto fotos Ver archivo adjunto",
+"fotos": [
+"910999"
+]
 },
 {
 "titulo": "red rota",
@@ -252,32 +258,6 @@
 19.6
 ],
 "texto": "Buenos días, cómo os adjunto en la imagen está rota la red azul del parque 051 de la plaza zaramaga,. un daludo"
-},
-{
-"titulo": "Bancos sucios",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390574&claveAsuntoGestorCom=827964&claveAreaCom=",
-"fecha": "2026-12-07T08:34:24",
-"fecha_aprox": false,
-"animo": "normal",
-"extracto": "Los bancos del paseo de la calle pintor Teodoro Dublang,están más qué sucios de los excrementos de las urracas,hay alguna forma de limpiarlos,para...",
-"respuesta_ayto": false,
-"tema": "Limpieza pública",
-"area": "Medio ambiente y sostenibilidad",
-"autor": "C.R.R.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "C.R.R.",
-"fecha": "2026-12-07T08:34:24"
-}
-],
-"espera_desde": "2026-12-07T08:34:24",
-"respuestas_h": [],
-"texto": "Los bancos del paseo de la calle pintor Teodoro Dublang,están más qué sucios de los excrementos de las urracas,hay alguna forma de limpiarlos,para qué nos podamos sentar??"
 },
 {
 "titulo": "Solicitud de aparcabicis en Portal de Legutiano",
@@ -626,32 +606,6 @@
 "texto": "Yo ya me he dado por vencido con este tema. Hemoes presentado quejas escritas, formales, informales, prensa, buzon ciudadano, policia... y aquí todo sigue igual. Esta noche nos hemos tenido que ir a casa de familiares a dormir porque un martillo neumatico taladraba la entrada a un garaje debajo de casa. Un garaje privado no puede enviar un aviso a sus clientes para que una mañana no metan sus coches? Es mucho mejor realizar obras por la noche, impidiendo el sueño a los y las vecinas. De verdad, felicito al Ayuntamiento por la suerte que ha tenido de que estos meses no haya fallecido nadie a causa de las obras. Ha sido y está siendo un verdadero caos. Y todo para que la calle quede exactamente igual (perdon, sin arboles, pero igual). Alcantarillas ruidosas, caos, ruido, noches... La alcaldesa pidio paciencia jajja pues se ha acabado. Creo que no es necesaria la valoración de la gestión municipal de estos últimos años. Se que nadie va a responder. Pero es posible saber el departamento, servicio y dirección responsable de estas obras y permisos?"
 },
 {
-"titulo": "Parque Paseo Estrasburgo",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390602&claveAsuntoGestorCom=827992&claveAreaCom=",
-"fecha": "2026-12-07T11:22:18",
-"fecha_aprox": false,
-"animo": "muy_triste",
-"extracto": "Los columpios de paseo de Estrasburgo, enfrente del bar Mullin's, están en estado lamentable. Que revisen todo el parque y no sólo lo de la foto.",
-"respuesta_ayto": false,
-"tema": "Mobiliario urbano",
-"area": "Espacio público",
-"autor": "Laura",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "movil",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "Laura",
-"fecha": "2026-12-07T11:22:18"
-}
-],
-"espera_desde": "2026-12-07T11:22:18",
-"respuestas_h": [],
-"texto": "Los columpios de paseo de Estrasburgo, enfrente del bar Mullin's, están en estado lamentable. Que revisen todo el parque y no sólo lo de la foto."
-},
-{
 "titulo": "Escultura El Caminante y más",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390614&claveAsuntoGestorCom=828004&claveAreaCom=",
 "fecha": "2026-12-07T13:20:49",
@@ -742,62 +696,6 @@
 "texto": "Yo meses esperando respuesta a diferentes cuestiones. Sigo esperando. Entre muchas, el nulo control a la obligación por parte de los bares a colocar en lugar visible, disposición y número de mesas y sillas en las terrazas. Sigo esperando"
 },
 {
-"titulo": "Gafas con retrovisores",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383153&claveAsuntoGestorCom=817315&claveAreaCom=",
-"fecha": "2026-12-07T15:01:40",
-"fecha_aprox": false,
-"animo": "muy_triste",
-"extracto": "buenas tardes ya de vuelta y como veo en este buzo de ciudadano seguimos igual a la espera de vuestra respuesta soy unos auténticos sinvergüenzas... Con miedo a ser",
-"respuesta_ayto": false,
-"tema": "Seguridad vial",
-"area": "Movilidad y transporte",
-"autor": "Con miedo a ser atropellado",
-"ultimo_ayto": false,
-"n_comentarios": 44,
-"n_participantes": 2,
-"canal": "movil",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "Con miedo a ser atropellado",
-"fecha": "2026-12-07T15:01:40"
-}
-],
-"espera_desde": "2026-09-18T09:30:17",
-"respuestas_h": [],
-"texto": "Es la quinta vez que me borrais el comentario sobre ese tema auténticos censores y estomagos bien agradecidos si no sois capaces de hacer vuestro trabajo lo que podéis hacer es iros todos en casa sino sois capaces habrá gente competente que intente y solucionar este tema que cada vez se va de las las manos no se puede circular tranquilamente en esta ciudad por las aceras los peatones estamos en constante peligro por vuestra ineficacia. tenemos una policía ineficaz vaga que no se baja del coche por si se fatiga y unos políticos que no valen para nada más y para cobrar Sois un auténtica vergüenza como en todo esta Vitoria que da pena por vuestra ineficaz colaboración en querer arreglar algo."
-},
-{
-"titulo": "Recogida de basura en el río Perretxin",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390622&claveAsuntoGestorCom=828013&claveAreaCom=",
-"fecha": "2026-12-07T21:39:43",
-"fecha_aprox": false,
-"animo": "muy_triste",
-"extracto": "*Tramo entre Mahatma Gandhi y Derechos Humanos.",
-"respuesta_ayto": false,
-"tema": "Limpieza pública",
-"area": "Medio ambiente y sostenibilidad",
-"autor": "Josu",
-"ultimo_ayto": false,
-"n_comentarios": 2,
-"n_participantes": 1,
-"canal": "movil",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "Josu",
-"fecha": "2026-12-07T21:15:09"
-},
-{
-"autor": "Josu",
-"fecha": "2026-12-07T21:39:43"
-}
-],
-"espera_desde": "2026-12-07T21:15:09",
-"respuestas_h": [],
-"texto": "Hasta 9 bolsas de basura llenas de plásticos sobre todo, hemos recogido esta mañana de los márgenes del río Perretxin solamente en el tramo comprendido entre las calles Mahatma Gandhi y Naciones Unidas durante unas pocas horas a iniciativa de unos pocos vecinos del barrio de Zabalgana. Aparte de la irresponsabilidad de muchos y su despreocupación por el medio ambiente, cuestionaría el sistema de recogida y limpieza de la contrata de turno del Ayuntamiento que poco o nada hace para eliminar estos residuos acumulados en parques y áreas verdes de la ciudad. ¿Para qué sirven estas partidas millonarias de los presupuestos municipales?"
-},
-{
 "titulo": "Parade comandante izarduy/zumaquera",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390624&claveAsuntoGestorCom=828015&claveAreaCom=",
 "fecha": "2026-12-07T21:54:37",
@@ -851,7 +749,10 @@
 ],
 "espera_desde": "2026-12-07T13:13:01",
 "respuestas_h": [],
-"texto": "Buenos días,quisiera denunciar el estado lamentable de la gran parte de autobuses de tuvisa.Neumáticos planos con los riesgos que ellos conlleva,ruidos y temblores impropios en un autobús,humo dentro del bus y así un largo etc.Lo más preocupante el estado de los neumáticos ya que es una falta GRAVE de seguridad.Es un servicio público de pago que debe estar en condiciones aceptables."
+"texto": "Buenos días,quisiera denunciar el estado lamentable de la gran parte de autobuses de tuvisa.Neumáticos planos con los riesgos que ellos conlleva,ruidos y temblores impropios en un autobús,humo dentro del bus y así un largo etc.Lo más preocupante el estado de los neumáticos ya que es una falta GRAVE de seguridad.Es un servicio público de pago que debe estar en condiciones aceptables. Ver archivo adjunto",
+"fotos": [
+"911098"
+]
 },
 {
 "titulo": "Solicitud de revisión de la regulación semafórica en la plaza de Lovaina",
@@ -1024,58 +925,6 @@
 "texto": "Me dirijo al Buzón Ciudadano para denunciar la situación de contaminación acústica que sufrimos en las inmediaciones del depósito de aguas, concretamente detrás del Gardeleku de Gardelegui.En dicha ubicación se encuentra instalada una maquinaria de grandes dimensiones que funciona de manera ininterrumpida durante las 24 horas del día. El ruido constante resulta insoportable y dificulta gravemente el descanso nocturno.Como residente de la zona desde hace 7 meses, he realizado reiteradas llamadas telefónicas solicitando que, como mínimo, se detenga su actividad durante el horario nocturno, sin haber obtenido ninguna solución hasta la fecha.Solicito que los técnicos municipales realicen una medición de la presión sonora (sonometría) para comprobar si se incumple la Ordenanza Municipal de Ruido y que se adopten de inmediato las medidas correctoras oportunas para cesar esta molestia"
 },
 {
-"titulo": "Basura tirada desde el viernes frente al IES Lakua",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390628&claveAsuntoGestorCom=828019&claveAreaCom=",
-"fecha": "2026-12-08T12:22:00",
-"fecha_aprox": false,
-"animo": "muy_triste",
-"extracto": "La tapa del contenedor de basura lleva rota por lo menos desde el viernes, se dio aviso el mismo día y nadie ha pasado a recoger nada por lo que la...",
-"respuesta_ayto": false,
-"tema": "Limpieza pública",
-"area": "Medio ambiente y sostenibilidad",
-"autor": "J.S.A.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "J.S.A.",
-"fecha": "2026-12-08T12:22:00"
-}
-],
-"espera_desde": "2026-12-08T12:22:00",
-"respuestas_h": [],
-"texto": "La tapa del contenedor de basura lleva rota por lo menos desde el viernes, se dio aviso el mismo día y nadie ha pasado a recoger nada por lo que la basura cada día se acumula más y la situación empieza a ser insalubre. Arréglenlo y envíen a alguien a recogerla porfavor. Gracias."
-},
-{
-"titulo": "Bordillos rotos",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390629&claveAsuntoGestorCom=828020&claveAreaCom=",
-"fecha": "2026-12-08T13:25:00",
-"fecha_aprox": false,
-"animo": "normal",
-"extracto": "En la senda de los donantes de sangre hay multitud de bordillos rotos que tienen peligro para los viandantes.",
-"respuesta_ayto": false,
-"tema": "Desperfectos en vía pública",
-"area": "Espacio público",
-"autor": "I.I.D.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "I.I.D.",
-"fecha": "2026-12-08T13:25:00"
-}
-],
-"espera_desde": "2026-12-08T13:25:00",
-"respuestas_h": [],
-"texto": "En la senda de los donantes de sangre hay multitud de bordillos rotos que tienen peligro para los viandantes."
-},
-{
 "titulo": "Océano pacífico 16",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390630&claveAsuntoGestorCom=828021&claveAreaCom=",
 "fecha": "2026-12-08T13:29:00",
@@ -1128,58 +977,6 @@
 "texto": "En la rotonda Gustavo doré hay muchísimo tráfico. Aparte de circular muchos coches hay casa vez más bicis y peatones y falta iluminación en los numerosos pasos de peaton de esa rotonda. Creo que se deben instalar focos extra en las farolas como se ha hecho en otros puntos de la ciudad."
 },
 {
-"titulo": "Zona verde a la entrada de las piscinas de Mendizorroza",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390632&claveAsuntoGestorCom=828023&claveAreaCom=",
-"fecha": "2026-12-08T13:57:00",
-"fecha_aprox": false,
-"animo": "muy_triste",
-"extracto": "Buenos días: Les acompaño una fotografía del estado del penoso abandono en el que se encuentra desde hace muchos meses, pero que muchos meses,...",
-"respuesta_ayto": false,
-"tema": "Zonas verdes",
-"area": "Espacio público",
-"autor": "J.P.R.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "J.P.R.",
-"fecha": "2026-12-08T13:57:00"
-}
-],
-"espera_desde": "2026-12-08T13:57:00",
-"respuestas_h": [],
-"texto": "Buenos días: Les acompaño una fotografía del estado del penoso abandono en el que se encuentra desde hace muchos meses, pero que muchos meses, la barrera de cuerdas que existe a la entrada de las piscinas de Mendizorroza para evitar que se atraviese por la zona verde. Pregunto ¿Nadie del Ayuntamiento revisa estas cosas? ¿Cuesta mucho clavar, bien clavadas, estas estacas? ¿Podrían mandar a un jardinero para que clavara las sueltas y revisara el resto? La foto corresponde a la de la entrada, la última, la del final, está igual. Un saludo."
-},
-{
-"titulo": "Foto equivocada",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390633&claveAsuntoGestorCom=828024&claveAreaCom=",
-"fecha": "2026-12-08T14:09:00",
-"fecha_aprox": false,
-"animo": "muy_triste",
-"extracto": "Hace un momento he enviado un comentario sobre el estado de las barreras de cuerdas que hay en las zonas verdes a la entrada de las piscinas de...",
-"respuesta_ayto": false,
-"tema": "Zonas verdes",
-"area": "Espacio público",
-"autor": "J.P.R.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "J.P.R.",
-"fecha": "2026-12-08T14:09:00"
-}
-],
-"espera_desde": "2026-12-08T14:09:00",
-"respuestas_h": [],
-"texto": "Hace un momento he enviado un comentario sobre el estado de las barreras de cuerdas que hay en las zonas verdes a la entrada de las piscinas de Mendizorroza y he equivocado la fotografía. Esta que ahora adjunto es la que corresponde a este comentario. Disculpe mi error. Un saldo."
-},
-{
 "titulo": "Suciedad y abandono en la limpieza del aparcamiento de Mendizorroza.",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390634&claveAsuntoGestorCom=828025&claveAreaCom=",
 "fecha": "2026-12-08T14:23:00",
@@ -1206,38 +1003,12 @@
 "texto": "Buenos días: Les acompaño una fotografía del lamentable estado de abandono, suciedad y acumulación de hojas sin retirar en el que se encuentra, desde que comenzó el otoño, el aparcamiento de Mendizoroza y muy especialmente la entrada de ambulancias y de plazas reservadas a vehículos con tarjetas de movilidad reducida. ¿Sería pedir demasiado que se mande al Servicio de limpieza municipal a adecentar esa zona y, de paso, todo el aparcamiento? Un saludo."
 },
 {
-"titulo": "Abandono en la limpieza pública del aparcamiento de Mendizorroza.",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390635&claveAsuntoGestorCom=828026&claveAreaCom=",
-"fecha": "2026-12-08T14:36:00",
-"fecha_aprox": false,
-"animo": "muy_triste",
-"extracto": "Buenos días: Les acompaño una fotografía del lamentable estado de abandono, suciedad y acumulación de hojas sin retirar en el que se encuentra,...",
-"respuesta_ayto": false,
-"tema": "Limpieza pública",
-"area": "Medio ambiente y sostenibilidad",
-"autor": "J.P.R.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "J.P.R.",
-"fecha": "2026-12-08T14:36:00"
-}
-],
-"espera_desde": "2026-12-08T14:36:00",
-"respuestas_h": [],
-"texto": "Buenos días: Les acompaño una fotografía del lamentable estado de abandono, suciedad y acumulación de hojas sin retirar en el que se encuentra, desde que comenzó el otoño, el aparcamiento de Mendizoroza y muy especialmente la entrada de ambulancias y de plazas reservadas a vehículos con tarjetas de movilidad reducida. ¿Sería pedir demasiado pedir que se mande al Servicio de limpieza municipal a adecentar esa zona y, de paso, todo el aparcamiento? Un saludo."
-},
-{
 "titulo": "Mal estado del asfalto",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390636&claveAsuntoGestorCom=828027&claveAreaCom=",
 "fecha": "2026-12-08T15:13:00",
 "fecha_aprox": false,
 "animo": "muy_triste",
-"extracto": "En la cuesta hacia abajo del montículo de zabalgana está levantada una zona provocando accidentes , como caídas aparatosas. Se han puesto un...",
+"extracto": "En la cuesta hacia abajo del montículo de zabalgana está levantada una zona provocando accidentes , como caídas aparatosas. Se han puesto un montón...",
 "respuesta_ayto": false,
 "tema": "Seguridad vial",
 "area": "Movilidad y transporte",
@@ -1255,7 +1026,10 @@
 ],
 "espera_desde": "2026-12-08T15:13:00",
 "respuestas_h": [],
-"texto": "En la cuesta hacia abajo del montículo de zabalgana está levantada una zona provocando accidentes , como caídas aparatosas. Se han puesto un montón de piedras para que se vea mejor el peligro ."
+"texto": "En la cuesta hacia abajo del montículo de zabalgana está levantada una zona provocando accidentes , como caídas aparatosas. Se han puesto un montón de piedras para que se vea mejor el peligro . Ver archivo adjunto",
+"fotos": [
+"911133"
+]
 },
 {
 "titulo": "Bar en calle coronacion",
@@ -1284,32 +1058,6 @@
 "texto": "Hay un bar en la calle coronacion, que es especialista en algun tipo de comida, que desprende un olor a fritanga a la via publica que no es ni medio normal. ¿Tiene salida de humos?¿ Alguien se a percatado de la poca limpieza? Es alucinante… a unos tanto y otros tan poco."
 },
 {
-"titulo": "Suciedad contenedores José Mardones 13",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390638&claveAsuntoGestorCom=828029&claveAreaCom=",
-"fecha": "2026-12-08T15:36:00",
-"fecha_aprox": false,
-"animo": "triste",
-"extracto": "Basura fuera de los contenedores",
-"respuesta_ayto": false,
-"tema": "Limpieza pública",
-"area": "Medio ambiente y sostenibilidad",
-"autor": "R.A.A.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "R.A.A.",
-"fecha": "2026-12-08T15:36:00"
-}
-],
-"espera_desde": "2026-12-08T15:36:00",
-"respuestas_h": [],
-"texto": "Basura fuera de los contenedores"
-},
-{
 "titulo": "EXHIBICIONISMO",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390639&claveAsuntoGestorCom=828030&claveAreaCom=",
 "fecha": "2026-12-08T17:42:00",
@@ -1334,58 +1082,6 @@
 "espera_desde": "2026-12-08T17:42:00",
 "respuestas_h": [],
 "texto": "Resulta que en la iglesia de los desamparados, no solo nos encontramos de día a los borrachos, si no que para más inri, se cambian la ropa en pleno día delante de todo el mundo. Hoy concretamente, el señor que se está vistiendo en la foto, estaba sin nada por la parte de abajo, y mientras se agachaba le he visto el [Eliminado], los h***** y el p***. Es lamentable, que en una zona tan concurrida, que pasan muchísimas personas , niños incluidos, se permita personas que ya no es que sean vulnerables, si no que beben, se pelean y encima se desnudan a plena luz del día. Es más, una vez quise ir a la policía, porque un señor de estos, tumbado en el banco y tapado con un abrigo, parecía que se masturbaba, y un señor y yo nos quedamos mirando, \"analizando\" la situación. Pero aunque lo grabé, al final decidí no ir , porque creo que no iba a conseguir nada. Es vergonzoso que Vitoria dé una imagen tan fea."
-},
-{
-"titulo": "Basuras fuera de los contenedores en la Calle Diego Martinez de alava",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390641&claveAsuntoGestorCom=828032&claveAreaCom=",
-"fecha": "2026-12-08T18:36:00",
-"fecha_aprox": false,
-"animo": "muy_triste",
-"extracto": "Desde hace muchos meses, algunos de los vecino de la Calle Diego Martínez de Álava, en vez de tirar las basuras en el interior de los contenedores...",
-"respuesta_ayto": false,
-"tema": "Limpieza pública",
-"area": "Medio ambiente y sostenibilidad",
-"autor": "Haurtxo",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "Haurtxo",
-"fecha": "2026-12-08T18:36:00"
-}
-],
-"espera_desde": "2026-12-08T18:36:00",
-"respuestas_h": [],
-"texto": "Desde hace muchos meses, algunos de los vecino de la Calle Diego Martínez de Álava, en vez de tirar las basuras en el interior de los contenedores correspondientes, las dejan fuera de los contenedores y la mayoría de los días el poder acceder a dichos contenedores es muy complicado sin tener que pisar las basuras que dejan fuera. Es muy desagradable como esta la zona de los contenedores"
-},
-{
-"titulo": "Contenedor Amarillo Calle asparrera",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390642&claveAsuntoGestorCom=828033&claveAreaCom=",
-"fecha": "2026-12-08T19:43:00",
-"fecha_aprox": false,
-"animo": "normal",
-"extracto": "¿Porque no está abierto al uso el contenedor Amarillo de la Calle asparrena, pasando el cruce con Calle okariz en goikolarra?? Los vecinos vivimos...",
-"respuesta_ayto": false,
-"tema": "Reciclaje de residuos",
-"area": "Medio ambiente y sostenibilidad",
-"autor": "Vecino",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "Vecino",
-"fecha": "2026-12-08T19:43:00"
-}
-],
-"espera_desde": "2026-12-08T19:43:00",
-"respuestas_h": [],
-"texto": "¿Porque no está abierto al uso el contenedor Amarillo de la Calle asparrena, pasando el cruce con Calle okariz en goikolarra?? Los vecinos vivimos alli desde abril a que esperan? Pagamos Los impuestos como todos"
 },
 {
 "titulo": "Festival Bat-Batean",
@@ -1440,32 +1136,6 @@
 "texto": "Desde hace dos semanas aproximadamente, hay una baldosa rota de gran tamaño al comienzo del puente de San Cristóbal (desde Manuel Iradier) justo cuándo se gira a la derecha hacia los garajes, frente al portal Manuel Iradier 84, junto al restaurante Black Salad. Cada vez que pasa un coche se pisa, no se puede esquivar, y además del fuerte ruido que hace (muy molesto), en cualquier momento se va a soltar y podría originar un accidente importante ya que, como he dicho, la baldosa o loseta es de gran tamaño y pesada. Hay que arreglarlo cuánto antes, por favor, es muy inseguro y peligroso. Muchas gracias y un saludo."
 },
 {
-"titulo": "Bancos y resto de mobiliario urbano",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390645&claveAsuntoGestorCom=828036&claveAreaCom=",
-"fecha": "2026-12-08T22:11:00",
-"fecha_aprox": false,
-"animo": "normal",
-"extracto": "Hay un banco en la plaza Bilbao que da pena verlo. Les rogaría lo mantengan o lo cambien. El mobiliario urbano hay que mantenerlo y no...",
-"respuesta_ayto": false,
-"tema": "Mobiliario urbano",
-"area": "Espacio público",
-"autor": "A.H.G.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "A.H.G.",
-"fecha": "2026-12-08T22:11:00"
-}
-],
-"espera_desde": "2026-12-08T22:11:00",
-"respuestas_h": [],
-"texto": "Hay un banco en la plaza Bilbao que da pena verlo. Les rogaría lo mantengan o lo cambien. El mobiliario urbano hay que mantenerlo y no debería ser necesario estar día tras día enviando mensajes los ciudadanos denunciando la falta de mantenimiento."
-},
-{
 "titulo": "3a denuncia vertidos calle Maite Zuñiga",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390646&claveAsuntoGestorCom=828037&claveAreaCom=",
 "fecha": "2026-12-08T22:25:00",
@@ -1516,5 +1186,1299 @@
 "espera_desde": "2026-12-09T01:25:54.940072",
 "respuestas_h": [],
 "texto": "En lo alto de un árbol justo al lado de la letra O de Olarizu, vemos un gran nido de avispas asiáticas"
+},
+{
+"titulo": "Recogida de basura en el río Perretxin",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390622&claveAsuntoGestorCom=828013&claveAreaCom=",
+"fecha": "2026-12-09T07:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la limpieza en la ciudad para que acuda",
+"respuesta_ayto": true,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 3,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "Josu",
+"fecha": "2026-12-07T21:15:09"
+},
+{
+"autor": "Josu",
+"fecha": "2026-12-07T21:39:43"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+34.6
+],
+"texto": "Hasta 9 bolsas de basura llenas de plásticos sobre todo, hemos recogido esta mañana de los márgenes del río Perretxin solamente en el tramo comprendido entre las calles Mahatma Gandhi y Naciones Unidas durante unas pocas horas a iniciativa de unos pocos vecinos del barrio de Zabalgana. Aparte de la irresponsabilidad de muchos y su despreocupación por el medio ambiente, cuestionaría el sistema de recogida y limpieza de la contrata de turno del Ayuntamiento que poco o nada hace para eliminar estos residuos acumulados en parques y áreas verdes de la ciudad. ¿Para qué sirven estas partidas millonarias de los presupuestos municipales?"
+},
+{
+"titulo": "Basura tirada desde el viernes frente al IES Lakua",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390628&claveAsuntoGestorCom=828019&claveAreaCom=",
+"fecha": "2026-12-09T07:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la limpieza en la ciudad para que acuda",
+"respuesta_ayto": true,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "J.S.A.",
+"fecha": "2026-12-08T12:22:00"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+19.4
+],
+"texto": "La tapa del contenedor de basura lleva rota por lo menos desde el viernes, se dio aviso el mismo día y nadie ha pasado a recoger nada por lo que la basura cada día se acumula más y la situación empieza a ser insalubre. Arréglenlo y envíen a alguien a recogerla porfavor. Gracias. Ver archivo adjunto",
+"fotos": [
+"911125"
+]
+},
+{
+"titulo": "Abandono en la limpieza pública del aparcamiento de Mendizorroza.",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390635&claveAsuntoGestorCom=828026&claveAreaCom=",
+"fecha": "2026-12-09T07:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la limpieza en la ciudad para que acuda",
+"respuesta_ayto": true,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "J.P.R.",
+"fecha": "2026-12-08T14:36:00"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+17.2
+],
+"texto": "Buenos días: Les acompaño una fotografía del lamentable estado de abandono, suciedad y acumulación de hojas sin retirar en el que se encuentra, desde que comenzó el otoño, el aparcamiento de Mendizoroza y muy especialmente la entrada de ambulancias y de plazas reservadas a vehículos con tarjetas de movilidad reducida. ¿Sería pedir demasiado pedir que se mande al Servicio de limpieza municipal a adecentar esa zona y, de paso, todo el aparcamiento? Un saludo. Ver archivo adjunto",
+"fotos": [
+"911132"
+]
+},
+{
+"titulo": "Suciedad contenedores José Mardones 13",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390638&claveAsuntoGestorCom=828029&claveAreaCom=",
+"fecha": "2026-12-09T07:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la limpieza en la ciudad para que acuda",
+"respuesta_ayto": true,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "R.A.A.",
+"fecha": "2026-12-08T15:36:00"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+16.2
+],
+"texto": "Basura fuera de los contenedores Ver archivo adjunto"
+},
+{
+"titulo": "Basuras fuera de los contenedores en la Calle Diego Martinez de alava",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390641&claveAsuntoGestorCom=828032&claveAreaCom=",
+"fecha": "2026-12-09T07:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la limpieza en la ciudad para que acuda",
+"respuesta_ayto": true,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "Haurtxo",
+"fecha": "2026-12-08T18:36:00"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+13.2
+],
+"texto": "Desde hace muchos meses, algunos de los vecino de la Calle Diego Martínez de Álava, en vez de tirar las basuras en el interior de los contenedores correspondientes, las dejan fuera de los contenedores y la mayoría de los días el poder acceder a dichos contenedores es muy complicado sin tener que pisar las basuras que dejan fuera. Es muy desagradable como esta la zona de los contenedores Ver archivo adjunto",
+"fotos": [
+"911138"
+]
+},
+{
+"titulo": "230.000 euros para reformar paseos del Parque del Prado",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=388722&claveAsuntoGestorCom=825131&claveAreaCom=",
+"fecha": "2026-12-09T07:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos que haya incluido su opinión en el Buzón ciudadano. El pavimento a utilizar es asfalto fundido pulido. La elección de este material",
+"respuesta_ayto": true,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 3,
+"n_participantes": 3,
+"canal": "web",
+"reactivado": false,
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+527.2
+],
+"texto": "Acabo de leer esta noticia en el periódico y me ha enfadado muchísimo. Soy una vecina de este barrio, que cada vez que ve algo que se pueda mejorar colaboro llamando para que todo este bien. Pero que de vez en cuando tengan que venir a rematar algunas PIEDRAS NATURALES porque hay que mantener las cosas, no es motivo para que se vaya a cambiar por ASFALTO. Es el PARQUE DEL PRADO, lo siento, pero me parece una auténtica CHAPUZA. Recientemente se ha quitado una obra que había a la entrada Del PARQUE del Prado, entrando por el paseo de Fray Francisco, y su remate con piedra natural ha quedado muy bien. Por favor, no cambien por asfalto algo que lleva muchos años y que lo único que necesita es que se nivelen los paseos y se hagan bien las reparaciones y no chapuzas como hasta ahora. POR FAVOR, no pongan ASFALTO en un PARQUE NO LO ESTROPEEN. Empleen ese dinero en hacer bien los caminos, bien nivelados y sustituyendo la piedra que este rota pero no parcheando como han hecho durante años y por eso se suelta ese hormigón mal aplicado. HAGAN BIEN LAS COSAS, y quedarán bonitas. Adjunto foto de cómo ha quedado la última reparación y de cómo pueden hacer lo mismo en el resto de los caminos. Ver archivo adjunto",
+"fotos": [
+"907195"
+]
+},
+{
+"titulo": "Bancos sucios",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390574&claveAsuntoGestorCom=827964&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la limpieza en la ciudad para que acuda",
+"respuesta_ayto": true,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "C.R.R.",
+"fecha": "2026-12-07T08:34:24"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+48.2
+],
+"texto": "Los bancos del paseo de la calle pintor Teodoro Dublang,están más qué sucios de los excrementos de las urracas,hay alguna forma de limpiarlos,para qué nos podamos sentar??"
+},
+{
+"titulo": "Parque Paseo Estrasburgo",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390602&claveAsuntoGestorCom=827992&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración, y le informamos que personal encargado del mantenimiento del mobiliario urbano acudirá al lugar indicado para",
+"respuesta_ayto": true,
+"tema": "Mobiliario urbano",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "Laura",
+"fecha": "2026-12-07T11:22:18"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+45.4
+],
+"texto": "Los columpios de paseo de Estrasburgo, enfrente del bar Mullin's, están en estado lamentable. Que revisen todo el parque y no sólo lo de la foto. Ver archivo adjunto",
+"fotos": [
+"911086"
+]
+},
+{
+"titulo": "Bordillos rotos",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390629&claveAsuntoGestorCom=828020&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración, y le informamos que personal encargado de la reparación de desperfectos en la vía pública acudirá al lugar indicado",
+"respuesta_ayto": true,
+"tema": "Desperfectos en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "I.I.D.",
+"fecha": "2026-12-08T13:25:00"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+19.4
+],
+"texto": "En la senda de los donantes de sangre hay multitud de bordillos rotos que tienen peligro para los viandantes."
+},
+{
+"titulo": "Zona verde a la entrada de las piscinas de Mendizorroza",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390632&claveAsuntoGestorCom=828023&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Desde el Ayuntamiento de Vitoria-Gasteiz agradecemos su colaboración al transmitirnos el aviso. Personal encargado del mantenimiento de los parques",
+"respuesta_ayto": true,
+"tema": "Zonas verdes",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "J.P.R.",
+"fecha": "2026-12-08T13:57:00"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+18.9
+],
+"texto": "Buenos días: Les acompaño una fotografía del estado del penoso abandono en el que se encuentra desde hace muchos meses, pero que muchos meses, la barrera de cuerdas que existe a la entrada de las piscinas de Mendizorroza para evitar que se atraviese por la zona verde. Pregunto ¿Nadie del Ayuntamiento revisa estas cosas? ¿Cuesta mucho clavar, bien clavadas, estas estacas? ¿Podrían mandar a un jardinero para que clavara las sueltas y revisara el resto? La foto corresponde a la de la entrada, la última, la del final, está igual. Un saludo. Ver archivo adjunto",
+"fotos": [
+"911129"
+]
+},
+{
+"titulo": "Foto equivocada",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390633&claveAsuntoGestorCom=828024&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Buenos días, le informamos que ya hemos modificado la imagen en el asunto que nos menciona. Un saludo y gracias por utilizar el",
+"respuesta_ayto": true,
+"tema": "Zonas verdes",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "J.P.R.",
+"fecha": "2026-12-08T14:09:00"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+18.7
+],
+"texto": "Hace un momento he enviado un comentario sobre el estado de las barreras de cuerdas que hay en las zonas verdes a la entrada de las piscinas de Mendizorroza y he equivocado la fotografía. Esta que ahora adjunto es la que corresponde a este comentario. Disculpe mi error. Un saldo. Ver archivo adjunto",
+"fotos": [
+"911130"
+]
+},
+{
+"titulo": "Contenedor Amarillo Calle asparrera",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390642&claveAsuntoGestorCom=828033&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "En el barrio de Goikolarra la recogida selectiva de envases es mediante el sistema de recogida neumática, disponible en en barrio hace mucho",
+"respuesta_ayto": true,
+"tema": "Reciclaje de residuos",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "Vecino",
+"fecha": "2026-12-08T19:43:00"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+13.1
+],
+"texto": "¿Porque no está abierto al uso el contenedor Amarillo de la Calle asparrena, pasando el cruce con Calle okariz en goikolarra?? Los vecinos vivimos alli desde abril a que esperan? Pagamos Los impuestos como todos"
+},
+{
+"titulo": "Bancos y resto de mobiliario urbano",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390645&claveAsuntoGestorCom=828036&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración, y le informamos que personal encargado del mantenimiento del mobiliario urbano acudirá al lugar indicado para",
+"respuesta_ayto": true,
+"tema": "Mobiliario urbano",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "A.H.G.",
+"fecha": "2026-12-08T22:11:00"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+10.6
+],
+"texto": "Hay un banco en la plaza Bilbao que da pena verlo. Les rogaría lo mantengan o lo cambien. El mobiliario urbano hay que mantenerlo y no debería ser necesario estar día tras día enviando mensajes los ciudadanos denunciando la falta de mantenimiento."
+},
+{
+"titulo": "Obras enfrente intituto salburua",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390662&claveAsuntoGestorCom=828053&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "triste",
+"extracto": "No estoy en contra de que se realicen obras .pero pongo atencion el que no haya un respeto ni seguridad cuando los peque entran a las 8:15 al...",
+"respuesta_ayto": false,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "H.B.M.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "H.B.M.",
+"fecha": "2026-12-09T08:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T08:48:48.098953",
+"respuestas_h": [],
+"texto": "No estoy en contra de que se realicen obras .pero pongo atencion el que no haya un respeto ni seguridad cuando los peque entran a las 8:15 al intituto,los camiones de tierra que pasan no van con cuidado van como locos y es un peligro somplemente conque respeten la entrada y salida de los chabales valdria para evitar un accidente.gracias"
+},
+{
+"titulo": "Retirada de saco",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390499&claveAsuntoGestorCom=827885&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la retirada de enseres en la ciudad para",
+"respuesta_ayto": true,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.F.V.",
+"fecha": "2026-12-04T14:28:42"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+114.3
+],
+"texto": "Buenos días! En Portal de Gamarra pegado a los contenedores cercanos al edificio Deba lleva más de un mes un saco con escombros y basura. Cuando pasa el camión que vacía los contenedores suelen llevarse basuras que quedan fuera pero el saco no. Les pido porfavor que lo retiren. Muchas gracias. Ver archivo adjunto",
+"fotos": [
+"910914"
+]
+},
+{
+"titulo": "Candados abandonados",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390508&claveAsuntoGestorCom=827896&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la limpieza en la ciudad para que acuda",
+"respuesta_ayto": true,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "L.U.I.",
+"fecha": "2026-12-04T15:18:33"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+113.5
+],
+"texto": "Domingo beltran 41 Ver archivo adjunto",
+"fotos": [
+"910930"
+]
+},
+{
+"titulo": "Suciedad",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390512&claveAsuntoGestorCom=827902&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la limpieza en la ciudad para que acuda",
+"respuesta_ayto": true,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "Suciedad",
+"fecha": "2026-12-04T16:49:41"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+112.0
+],
+"texto": "El parque de andagoya esta lleno de hojas y suciedad y, de bicis rotas en sus aparcabicis."
+},
+{
+"titulo": "Basura encima de contenedor roto IES LAKUA",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390534&claveAsuntoGestorCom=827924&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la limpieza en la ciudad para que acuda",
+"respuesta_ayto": true,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.M.",
+"fecha": "2026-12-05T07:14:09"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+97.6
+],
+"texto": "Ayer se dio aviso de que el contenedor de resto frente al IES Lakua en Ibaiondo tenía la tapa rota, ahora los vecinos están dejando las bolsas encima de la propia tapa rota. Por favor arreglen el contenedor rápido ya que los vecinos no pueden ir a otros contenedores para no dejar todo sucio. Gracias. Ver archivo adjunto",
+"fotos": [
+"910965"
+]
+},
+{
+"titulo": "Suciedad y abandono en la limpieza del aparcamiento de Mendizorroza.",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390656&claveAsuntoGestorCom=828047&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la limpieza en la ciudad para que acuda",
+"respuesta_ayto": true,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "J.P.R.",
+"fecha": "2026-12-09T08:48:48.098953"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+0.0
+],
+"texto": "Buenos días: Les acompaño una fotografía del lamentable estado de abandono, suciedad y acumulación de hojas sin retirar en el que se encuentra, desde que comenzó el otoño, el aparcamiento de Mendizoroza y muy especialmente la entrada de ambulancias y de plazas reservadas a vehículos con tarjetas de movilidad reducida. ¿Sería pedir demasiado que se mande al Servicio de limpieza municipal a adecentar esa zona y, de paso, todo el aparcamiento? Un saludo. Ver archivo adjunto",
+"fotos": [
+"911187"
+]
+},
+{
+"titulo": "Zona contenedores Reyes Católicos 2-A",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390559&claveAsuntoGestorCom=827949&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la recogida de enseres en la ciudad para",
+"respuesta_ayto": true,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "E.P.G.",
+"fecha": "2026-12-06T15:58:27"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+64.8
+],
+"texto": "¿Hasta cuando los vecinos de Reyes Católicos portales 2, 2-A y 4 tendremos que soportar que nuestras aceras parezcan un vertedero? Este problema viene de lejos y como parece que la ni la colaboración ciudadana para mantener el entorno limpio, ni los servicios de limpieza del ayuntamiento ponen más medios para dedicarle más tiempo, se ruega al ayuntamiento considere la opción de cambiar la ubicación de dichos contenedores a una zona menos invasiva para los vecinos. Pagamos el impuesto de basuras y vivimos con un vertedero delante de nuestras casas. ¡No es justo! Ver archivo adjunto",
+"fotos": [
+"911002"
+]
+},
+{
+"titulo": "CONTENEDORES PASO COLAPSADO",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390564&claveAsuntoGestorCom=827954&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la limpieza en la ciudad para que acuda",
+"respuesta_ayto": true,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "A.F.M.",
+"fecha": "2026-12-06T21:51:49"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+58.9
+],
+"texto": "Buenas noches. En calle Puerto de Azaceta, altura centro de noche, el paso para los contenedores de papel y basuras está colapsado y no se puede acceder. La acera es un auténtico vertedero que inutiliza el acceso a contenedores y minimiza el paso en la propia acera. Esperamos que no se demore la recogida y limpieza del espacio. Va para el tercer día Gracias."
+},
+{
+"titulo": "Buzón basura orgánica",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390558&claveAsuntoGestorCom=827948&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Se pasa aviso a Envac, para",
+"respuesta_ayto": true,
+"tema": "Reciclaje de residuos",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.D.L.",
+"fecha": "2026-12-06T14:56:54"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+65.9
+],
+"texto": "Avenida de La Ilustración 16, buzón de basura orgánica no funciona."
+},
+{
+"titulo": "Enjambre de avispas asiáticas en Olarizu",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390664&claveAsuntoGestorCom=828059&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "normal",
+"extracto": "En lo alto de un árbol justo al lado de la letra O de Olarizu, vemos un gran nido de avispas asiáticas",
+"respuesta_ayto": false,
+"tema": "Bomberos/as",
+"area": "Seguridad ciudadana",
+"autor": "M.O.V.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.O.V.",
+"fecha": "2026-12-09T08:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T08:48:48.098953",
+"respuestas_h": [],
+"texto": "En lo alto de un árbol justo al lado de la letra O de Olarizu, vemos un gran nido de avispas asiáticas Ver archivo adjunto",
+"fotos": [
+"911225"
+]
+},
+{
+"titulo": "Candados abandonados",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390661&claveAsuntoGestorCom=828052&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "normal",
+"extracto": "Chile 5",
+"respuesta_ayto": false,
+"tema": "Policía Local",
+"area": "Seguridad ciudadana",
+"autor": "L.U.I.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "L.U.I.",
+"fecha": "2026-12-09T08:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T08:48:48.098953",
+"respuestas_h": [],
+"texto": "Chile 5 Ver archivo adjunto",
+"fotos": [
+"911208"
+]
+},
+{
+"titulo": "Candados abandonados",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390660&claveAsuntoGestorCom=828051&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "normal",
+"extracto": "Fernandez de leceta 7",
+"respuesta_ayto": false,
+"tema": "Policía Local",
+"area": "Seguridad ciudadana",
+"autor": "L.U.I.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "L.U.I.",
+"fecha": "2026-12-09T08:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T08:48:48.098953",
+"respuestas_h": [],
+"texto": "Fernandez de leceta 7 Ver archivo adjunto",
+"fotos": [
+"911206"
+]
+},
+{
+"titulo": "Candados abandonados",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390659&claveAsuntoGestorCom=828050&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "normal",
+"extracto": "San viator 7",
+"respuesta_ayto": false,
+"tema": "Policía Local",
+"area": "Seguridad ciudadana",
+"autor": "L.U.I.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "L.U.I.",
+"fecha": "2026-12-09T08:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T08:48:48.098953",
+"respuestas_h": [],
+"texto": "San viator 7 Ver archivo adjunto",
+"fotos": [
+"911204"
+]
+},
+{
+"titulo": "Candados abandonados",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390658&claveAsuntoGestorCom=828049&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "normal",
+"extracto": "Bruno villareal 12",
+"respuesta_ayto": false,
+"tema": "Policía Local",
+"area": "Seguridad ciudadana",
+"autor": "L.U.I.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "L.U.I.",
+"fecha": "2026-12-09T08:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T08:48:48.098953",
+"respuestas_h": [],
+"texto": "Bruno villareal 12 Ver archivo adjunto",
+"fotos": [
+"911202"
+]
+},
+{
+"titulo": "Candados abandonados",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390657&claveAsuntoGestorCom=828048&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "normal",
+"extracto": "Bruno villareal 8",
+"respuesta_ayto": false,
+"tema": "Policía Local",
+"area": "Seguridad ciudadana",
+"autor": "L.U.I.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "L.U.I.",
+"fecha": "2026-12-09T08:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T08:48:48.098953",
+"respuestas_h": [],
+"texto": "Bruno villareal 8 Ver archivo adjunto",
+"fotos": [
+"911200"
+]
+},
+{
+"titulo": "Asparrena 45",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390654&claveAsuntoGestorCom=828045&claveAreaCom=",
+"fecha": "2026-12-09T08:48:48.098953",
+"fecha_aprox": true,
+"animo": "muy_triste",
+"extracto": "A ver….tenemos la acera de la calle Asparrena 45 con Ocariz llena de [Eliminado]s de perro. En 10 metros igual hay 10 [Eliminado]s. Se podría poner... Recoge las",
+"respuesta_ayto": false,
+"tema": "Policía Local",
+"area": "Seguridad ciudadana",
+"autor": "Recoge las mierdas",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "Recoge las mierdas",
+"fecha": "2026-12-09T08:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T08:48:48.098953",
+"respuestas_h": [],
+"texto": "A ver….tenemos la acera de la calle Asparrena 45 con Ocariz llena de [Eliminado]s de perro. En 10 metros igual hay 10 [Eliminado]s. Se podría poner una cámara para que los cerdos estos recojan la mierda de sus perros o la policía podía venir a recoger muestras y multar?todos hemos tenido perro y hemos recogido sus mierdas , pero parece que después de ver que han puesto carteles hay una mierda cada metro. Me parece muy bien que pasen por aquí pero que sean cívicos. Sino multa y que aprendan"
+},
+{
+"titulo": "Gafas con retrovisores",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383153&claveAsuntoGestorCom=817315&claveAreaCom=",
+"fecha": "2026-12-09T09:48:48.098953",
+"fecha_aprox": true,
+"animo": "muy_triste",
+"extracto": "Buenos días aquí sigo esperando una respuesta a este tema se van. a dignar a contestar o como siempre los temas molestos directamente los apartan o... Con miedo a ser",
+"respuesta_ayto": false,
+"tema": "Seguridad vial",
+"area": "Movilidad y transporte",
+"autor": "Con miedo a ser atropellado",
+"ultimo_ayto": false,
+"n_comentarios": 45,
+"n_participantes": 2,
+"canal": "movil",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "Con miedo a ser atropellado",
+"fecha": "2026-12-07T15:01:40"
+},
+{
+"autor": "Con miedo a ser atropellado",
+"fecha": "2026-12-09T09:48:48.098953"
+}
+],
+"espera_desde": "2026-09-18T09:30:17",
+"respuestas_h": [],
+"texto": "Es la quinta vez que me borrais el comentario sobre ese tema auténticos censores y estomagos bien agradecidos si no sois capaces de hacer vuestro trabajo lo que podéis hacer es iros todos en casa sino sois capaces habrá gente competente que intente y solucionar este tema que cada vez se va de las las manos no se puede circular tranquilamente en esta ciudad por las aceras los peatones estamos en constante peligro por vuestra ineficacia. tenemos una policía ineficaz vaga que no se baja del coche por si se fatiga y unos políticos que no valen para nada más y para cobrar Sois un auténtica vergüenza como en todo esta Vitoria que da pena por vuestra ineficaz colaboración en querer arreglar algo."
+},
+{
+"titulo": "Parking Mendizorroza días de fútbol",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390679&claveAsuntoGestorCom=828082&claveAreaCom=",
+"fecha": "2026-12-09T09:48:48.098953",
+"fecha_aprox": true,
+"animo": "muy_triste",
+"extracto": "Hasta donde yo se, los días de partido no se puede aparcar en el parking de Mendizorroza desde 4 horas antes al inicio del partido. El pasado viernes...",
+"respuesta_ayto": false,
+"tema": "Coches y aparcamiento",
+"area": "Movilidad y transporte",
+"autor": "M.B.S.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.B.S.",
+"fecha": "2026-12-09T09:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T09:48:48.098953",
+"respuestas_h": [],
+"texto": "Hasta donde yo se, los días de partido no se puede aparcar en el parking de Mendizorroza desde 4 horas antes al inicio del partido. El pasado viernes día 4 jugaba el Alavés a las 21:00 con lo cual no se podría aparcar a partir de las 17:00 (4 horas antes), sin embargo a las 15:00 de la tarde cuando fui a aparcar, el parking estaba totalmente cerrado con las vallas provisionales, impidiendo entrar a los coches. Estamos hablando de 6 horas antes del inicio del partido. Yo tenía una clase, aparcaba sobre las 15:00 y a las 16:45 como muy tarde ya estaría fuera del parking. Sin embargo, me encontré con esto, lo que me impidió llegar a tiempo al cursillo, porque estaba imposible aparcar por los alrededores. Va a ser esto así? O simplemente lo hacéis para vuestra comodidad. Creo que los ciudadanos somos suficientemente responsables como para saber que si a partir de cierta hora no se puede aparcar, no aparcamos, pero no hay derecho a cerrar una zona cuando os da la gana, perjudicando así a mucha gente."
+},
+{
+"titulo": "avenida roma",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390673&claveAsuntoGestorCom=828074&claveAreaCom=",
+"fecha": "2026-12-09T09:48:48.098953",
+"fecha_aprox": true,
+"animo": "normal",
+"extracto": "no me acaba de quedar claro, se puede volver a aparcar en la avenida roma? el tiempo a borrado la linea amarilla y la blanca que había vuelve a medio...",
+"respuesta_ayto": false,
+"tema": "Coches y aparcamiento",
+"area": "Movilidad y transporte",
+"autor": "nelson",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "movil",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "nelson",
+"fecha": "2026-12-09T09:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T09:48:48.098953",
+"respuestas_h": [],
+"texto": "no me acaba de quedar claro, se puede volver a aparcar en la avenida roma? el tiempo a borrado la linea amarilla y la blanca que había vuelve a medio verse porque la negra que la tapaba tampoco queda mucho ,además la falta de carteles anima a los más jetas a aparcar allí, todos los días antes de las 9 siempre hay varios coches y los policías municipales no se bajan, o aparcamos todos o ponemos unos pirulos o algo para que no aparquen"
+},
+{
+"titulo": "Incumplimiento de normativas ?",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390668&claveAsuntoGestorCom=828068&claveAreaCom=",
+"fecha": "2026-12-09T09:48:48.098953",
+"fecha_aprox": true,
+"animo": "normal",
+"extracto": "Es una acumulacion terrible de cosas xon peligro de incendio",
+"respuesta_ayto": false,
+"tema": "Ocupación de la vía pública",
+"area": "Espacio público",
+"autor": "L.T.",
+"ultimo_ayto": false,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "A.H.G.",
+"fecha": "2026-12-09T09:48:48.098953"
+},
+{
+"autor": "L.T.",
+"fecha": "2026-12-09T09:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T09:48:48.098953",
+"respuestas_h": [],
+"texto": "La calle Coronacion tiene comercios de segunda mano que no reunen las mínimas condiciones y creo que incumplen las normas con un amontonamiento de productos que limitan los accesos. Hay un almacén de comida que debería ser revisado por los Inspectores del DEMSAC. Creo que aparte de las Inspecciones de terrazas (que no generan riesgo alguno) deberían hacerse Inspecciones en los ámbitos que si se requieren y pueden generar riesgo para terceros ."
+},
+{
+"titulo": "3a denuncia vertidos calle Maite Zuñiga",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390665&claveAsuntoGestorCom=828060&claveAreaCom=",
+"fecha": "2026-12-09T09:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su colaboración al transmitirnos el aviso. Lo comunicamos a la empresa encargada de realizar la retirada de enseres en la ciudad para",
+"respuesta_ayto": true,
+"tema": "Reciclaje de residuos",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "A.P.B.",
+"fecha": "2026-12-09T08:48:48.098953"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+0.0
+],
+"texto": "Nuevamente hoy, colchones y muebles en el mismo contenedor de Maite Zuñiga con Artzarana. Desde los vecinos solicitamos, o la retirada de los contenedores, o la vigilancia de los contenedores para evitar el depodiario de muebles, enseres y basura los aledaños de los contenedores. Adjunto foto nuevamente de hoy, pero es diario Ver archivo adjunto",
+"fotos": [
+"911228"
+]
+},
+{
+"titulo": "Dificultad de paso",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390663&claveAsuntoGestorCom=828058&claveAreaCom=",
+"fecha": "2026-12-09T09:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Un inspector de Gestión de Residuos, girara visita de inspección para valorar el cambio de ubicación de los contenedores",
+"respuesta_ayto": true,
+"tema": "Reciclaje de residuos",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "E.O.",
+"fecha": "2026-12-09T08:48:48.098953"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+0.0
+],
+"texto": "De nuevo los contenedores frente al CEAR en la Avenida del Mediterráneo obstaculizan el paso de carros de bebe y sillas de ruedas. Por favor modifiquen su ubicación"
+},
+{
+"titulo": "Bar en calle coronacion",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390672&claveAsuntoGestorCom=828072&claveAreaCom=",
+"fecha": "2026-12-09T09:48:48.098953",
+"fecha_aprox": true,
+"animo": "muy_triste",
+"extracto": "Hay un bar en la calle coronacion, que es especialista en algun tipo de comida, que desprende un olor a fritanga a la via publica que no es ni medio...",
+"respuesta_ayto": false,
+"tema": "Obras y proyectos ambientales",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "P.G.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "P.G.",
+"fecha": "2026-12-09T09:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T09:48:48.098953",
+"respuestas_h": [],
+"texto": "Hay un bar en la calle coronacion, que es especialista en algun tipo de comida, que desprende un olor a fritanga a la via publica que no es ni medio normal. ¿Tiene salida de humos?¿ Alguien se a percatado de la poca limpieza? Es alucinante… a unos tanto y otros tan poco."
+},
+{
+"titulo": "Actividades para Mayores agotadas en 1 minuto",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390670&claveAsuntoGestorCom=828070&claveAreaCom=",
+"fecha": "2026-12-09T09:48:48.098953",
+"fecha_aprox": true,
+"animo": "normal",
+"extracto": "Estamos 3 hijos y un nieto el día 9 de diciembre intentando inscribir a nuestra madre en actividades para mayores a las 8:30 y en menos de un minuto...",
+"respuesta_ayto": false,
+"tema": "Actividad cultural y de tiempo libre",
+"area": "Ocio y cultura",
+"autor": "C.B.R.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "C.B.R.",
+"fecha": "2026-12-09T09:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T09:48:48.098953",
+"respuestas_h": [],
+"texto": "Estamos 3 hijos y un nieto el día 9 de diciembre intentando inscribir a nuestra madre en actividades para mayores a las 8:30 y en menos de un minuto se agotan todas las plazas. Cómo es posible?!?!?!?!!? Deberia revisarse el procedimiento y, en su caso, aumentar las plazas sin realmente tienen tanta demanda compara agotarse en un minuto!!"
+},
+{
+"titulo": "EXHIBICIONISMO",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390669&claveAsuntoGestorCom=828069&claveAreaCom=",
+"fecha": "2026-12-09T09:48:48.098953",
+"fecha_aprox": true,
+"animo": "muy_triste",
+"extracto": "Resulta que en la iglesia de los desamparados, no solo nos encontramos de día a los borrachos, si no que para más inri, se cambian la ropa en pleno...",
+"respuesta_ayto": false,
+"tema": "Personas en situación de vulnerabilidad social",
+"area": "Servicios sociales",
+"autor": "M.M.D.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.M.D.",
+"fecha": "2026-12-09T09:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T09:48:48.098953",
+"respuestas_h": [],
+"texto": "Resulta que en la iglesia de los desamparados, no solo nos encontramos de día a los borrachos, si no que para más inri, se cambian la ropa en pleno día delante de todo el mundo. Hoy concretamente, el señor que se está vistiendo en la foto, estaba sin nada por la parte de abajo, y mientras se agachaba le he visto [Eliminado] Es lamentable, que en una zona tan concurrida, que pasan muchísimas personas , niños incluidos, se permita personas que ya no es que sean vulnerables, si no que beben, se pelean y encima se desnudan a plena luz del día. Es más, una vez quise ir a la policía, porque un señor de estos, tumbado en el banco y tapado con un abrigo, parecía que se masturbaba, y un señor y yo nos quedamos mirando, \"analizando\" la situación. Pero aunque lo grabé, al final decidí no ir , porque creo que no iba a conseguir nada. Es vergonzoso que Vitoria dé una imagen tan fea. Ver archivo adjunto",
+"fotos": [
+"911242"
+]
+},
+{
+"titulo": "Escultura El Caminante y más",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390671&claveAsuntoGestorCom=828071&claveAreaCom=",
+"fecha": "2026-12-09T09:48:48.098953",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "El Ayuntamiento se empeña en ocultar esculturas de la ciudad ( la mirada, el Caminante, la batalla de vitoria..etc) con diferentes mamotretos. Me...",
+"respuesta_ayto": false,
+"tema": "Comercio y hostelería",
+"area": "Promoción económica",
+"autor": "Jose",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "Jose",
+"fecha": "2026-12-09T09:48:48.098953"
+}
+],
+"espera_desde": "2026-12-09T09:48:48.098953",
+"respuestas_h": [],
+"texto": "El Ayuntamiento se empeña en ocultar esculturas de la ciudad ( la mirada, el Caminante, la batalla de vitoria..etc) con diferentes mamotretos. Me parece una falta de respeto para el autor, y para los visitantes que quieren verlas. Adjunto foto para que se vea el despropósito. Ver archivo adjunto",
+"fotos": [
+"911246"
+]
+},
+{
+"titulo": "Lista contratación Integración social",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390313&claveAsuntoGestorCom=827604&claveAreaCom=",
+"fecha": "2026-12-09T09:50:48.098953",
+"fecha_aprox": false,
+"animo": "alegre",
+"extracto": "No es necesario tener certificaciones de IT txartela para participar en estos procesos de selección.",
+"respuesta_ayto": true,
+"tema": "Empleo municipal",
+"area": "Formación y empleo",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "L.C",
+"fecha": "2026-12-02T22:09:02"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+155.7
+],
+"texto": "Kaixo, quería confirmar si para inscribirse en la lista de contratación de Integración social es requisito contar con la IT Txartela 5 y en ese caso si hay un plazo para obtenerlo."
+},
+{
+"titulo": "FECHAS OFICIAL ESPECIALISTA MANTENIMIENTO",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=384587&claveAsuntoGestorCom=819195&claveAreaCom=",
+"fecha": "2026-12-09T09:53:48.098953",
+"fecha_aprox": false,
+"animo": "alegre",
+"extracto": "Esta previsto que esta semana se publiquen todos los resultados correspondientes al segundo ejercicio de la fase de oposición de las",
+"respuesta_ayto": true,
+"tema": "Empleo municipal",
+"area": "Formación y empleo",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 6,
+"n_participantes": 4,
+"canal": "web",
+"reactivado": false,
+"vecinos": [],
+"espera_desde": null,
+"respuestas_h": [
+525.1
+],
+"texto": "Hola! Cuando van a publicar las fechas de los examenes, el lugar y tipo de prueba de los examenes de todas las especialidades de oficiales de mantenimiento??? El dia anterior para dar margen a la gente? estamos a 1 de octubre y no sabemos nada."
+},
+{
+"titulo": "limpieza de hojas",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390681&claveAsuntoGestorCom=828086&claveAreaCom=",
+"fecha": "2026-12-09T10:01:48.098953",
+"fecha_aprox": false,
+"animo": "muy_triste",
+"extracto": "La calle Juntas Generales, patio de la ikastola Umandi, parques infantiles en general del barrio lakua Arriaga cuando les toca la limpieza de las...",
+"respuesta_ayto": false,
+"tema": "Limpieza pública",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "dace",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "movil",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "dace",
+"fecha": "2026-12-09T09:56:48.098953"
+}
+],
+"espera_desde": "2026-12-09T09:56:48.098953",
+"respuestas_h": [],
+"texto": "La calle Juntas Generales, patio de la ikastola Umandi, parques infantiles en general del barrio lakua Arriaga cuando les toca la limpieza de las hojas?? Ver archivo adjunto",
+"fotos": [
+"911265"
+]
+},
+{
+"titulo": "BALDOSA GRAN TAMAÑO SUELTA",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390682&claveAsuntoGestorCom=828089&claveAreaCom=",
+"fecha": "2026-12-09T10:09:48.098953",
+"fecha_aprox": false,
+"animo": "alegre",
+"extracto": "Gracias por su colaboración al hacernos llegar el aviso a través del Buzón ciudadano. Para resolver la incidencia que nos indica, personal",
+"respuesta_ayto": true,
+"tema": "Desperfectos en vía pública",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.V.V.",
+"fecha": "2026-12-09T10:06:48.098953"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+0.0
+],
+"texto": "Desde hace dos semanas aproximadamente, hay una baldosa rota de gran tamaño al comienzo del puente de San Cristóbal (desde Manuel Iradier) justo cuándo se gira a la derecha hacia los garajes, frente al portal Manuel Iradier 84, junto al restaurante Black Salad. Cada vez que pasa un coche se pisa, no se puede esquivar, y además del fuerte ruido que hace (muy molesto), en cualquier momento se va a soltar y podría originar un accidente importante ya que, como he dicho, la baldosa o loseta es de gran tamaño y pesada. Hay que arreglarlo cuánto antes, por favor, es muy inseguro y peligroso. Muchas gracias y un saludo."
+},
+{
+"titulo": "Barras peso G pump C.C. Salburua",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390246&claveAsuntoGestorCom=827504&claveAreaCom=",
+"fecha": "2026-12-09T10:12:48.098953",
+"fecha_aprox": false,
+"animo": "alegre",
+"extracto": "En estos momentos no tenemos prevista la adquisición de dicho material. No obstante, agradecemos su sugerencia y el interés",
+"respuesta_ayto": true,
+"tema": "Instalaciones deportivas",
+"area": "Deportes",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 3,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "S.A.M.",
+"fecha": "2026-12-02T12:55:59"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+165.2
+],
+"texto": "Buenas, me gustaría solicitar barras de peso donde se puedan modificar los pesos con diferentes discos. Con las barras que hay ahora mismo, en el momento que necesitas cargar más para ejercicios que requieren de más peso se queda insuficiente.Es más sencillo si se puede ir añadiendo más peso a la barra e ir adaptándolo a las necesidades de cada uno y de los ejercicios. Muchas gracias"
+},
+{
+"titulo": "Programacion navideña, iluminacion y otras historias",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390378&claveAsuntoGestorCom=827709&claveAreaCom=",
+"fecha": "2026-12-09T10:41:48.098953",
+"fecha_aprox": false,
+"animo": "alegre",
+"extracto": "Lamentamos que la propuesta de iluminación no responda a sus expectativas. Anotamos sus comentarios, los tendremos en cuenta de cara a",
+"respuesta_ayto": true,
+"tema": "Otros promoción económica",
+"area": "Promoción económica",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "p.b.",
+"fecha": "2026-12-03T13:40:36"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+140.9
+],
+"texto": "Enfin, no sé por donde empezar. Pero, ¿en esta ciudad no somos, bueno, son los que mandan, capaces de hacer las cosas mejor, y no ser como unos clones año tras año, que se repiten y repiten, siempre con lo mismo, no necesariamente mejor? La iluminación sigue siendo penosa, la decoración de las tiendas, con algunas excepciones, lamentable, por no decir inexistente. Lo de poner tres arcos en toda la calle Fueros, o lo de iluminar media calle San Prudencio, o Siervas de Jesús, o el primer tramo de la calle Gorbea, es de vergüenza ajena. Lo de programar algo, al estilo de lo que se hace en toda Europa en la época navideña, o prenavideña, aquí ni está, ni se le espera, ni me voy a molestar en decirselo, ni ha habido, ni hay ningún interés, así que para qué molestarme en comentarlo. En cuanto a lo del árbol, enfin, se puede hacer mucho mejor, un arbolucho, que algo es algo, cuya decoración es manifiestamente mejorable. nada comparable a los árboles de Navidad en muchas ciudades europeas, solo hay que entrar en la web, para ver los árboles que se ponen en sitios como Praga o Estraburgo, por poner solo dos ejemplos, y aunque podría tomarme la molestia de subir fotos propias de didiferentes ciudades europeas, les voy a ahorrar el bochorno,. incluso son mucho mejores los de los centros comerciales de cualquier ciudad centro europea. De lo del mercado mavideño, ya me abstengo de opinar, que es lo mismo que se pone en la plaza Santa Barbara en fiestas, o en otros sitios a lo largo del año y que obiviamente de navideño tiene lo que una vaca de bicicleta, es decir nada. Enfin, para mear y no echar gota. Por cierto, jactarse de que han iluminado no sé cuantas calles, poniendo un arco a la entrada y otro a la salida, es como decir que uno está bien alimentado, con un café por la mañana y un trozo de pan a la noche. Y, lo peor de todo, es que el año próximo será lo mismo, no hay que ser muy inteligente para saber lo que va a pasar en esta ciudad. Lo de innovar, mejorar, progresar, eso es para otros, aquí da la impresión de que el tiempo se paró hace años, cuando no décadas, y ahí nos hemos quedado, no solo en esto, es en todo. Una pena. Y, para terminar, si esto, lo de la iluminación, se hace para animar a que el personal afloje con más alegría la cartera, puede que algunos o muchos la aflojemos pero en otros sitios que no sean tan penosos como es Vitoria."
 }
 ]
