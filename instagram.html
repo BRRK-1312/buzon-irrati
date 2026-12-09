@@ -306,7 +306,7 @@ let ptex=null;function paperTex(){if(ptex)return ptex;ptex=document.createElemen
   for(let k=0;k<160;k++){g.strokeStyle=`rgba(${Math.random()<.5?0:255},0,0,0)`;g.strokeStyle=Math.random()<.5?'rgba(0,0,0,.05)':'rgba(255,255,255,.06)';g.lineWidth=Math.random()*.8+.3;
     const X=Math.random()*512,Y=Math.random()*512,a=Math.random()*7;g.beginPath();g.moveTo(X,Y);g.lineTo(X+Math.cos(a)*Math.random()*40,Y+Math.sin(a)*Math.random()*40);g.stroke()}
   return ptex}
-function piece(x,cx,cy,w,h,rot,fill,fn){const P=torn(w,h),Q=torn(w+rnd(10,26),h+rnd(10,26),30);x.save();x.translate(cx,cy);x.rotate(rot);
+function piece(x,cx,cy,w,h,rot,fill,fn,op={}){const P=torn(w,h,op.big||26),Q=torn(w+rnd(10,26),h+rnd(10,26),op.big?op.big+4:30);x.save();x.translate(cx,cy);x.rotate(rot);
   const path=A=>{x.beginPath();A.forEach(([a,b],i)=>i?x.lineTo(a,b):x.moveTo(a,b));x.closePath()};
   // itzala + paperaren zuntz zuria
   x.save();x.shadowColor='rgba(0,0,0,.6)';x.shadowBlur=rnd(10,22);x.shadowOffsetX=rnd(2,6);x.shadowOffsetY=rnd(4,9);
@@ -323,7 +323,7 @@ function piece(x,cx,cy,w,h,rot,fill,fn){const P=torn(w,h),Q=torn(w+rnd(10,26),h+
     x.strokeStyle='rgba(0,0,0,.25)';x.beginPath();x.moveTo(X+1.5,Y+2);x.lineTo(X+dx+1.5,Y+dy+2);x.stroke()}
   x.restore();
   // izkina askatua
-  if(rng()<.35){const cxn=(rng()<.5?-1:1)*w/2,cyn=(rng()<.5?-1:1)*h/2,s1=rnd(40,110),sx=-Math.sign(cxn),sy=-Math.sign(cyn);
+  if(op.curl!==false&&rng()<.35){const cxn=(rng()<.5?-1:1)*w/2,cyn=(rng()<.5?-1:1)*h/2,s1=rnd(40,110),sx=-Math.sign(cxn),sy=-Math.sign(cyn);
     x.beginPath();x.moveTo(cxn+sx*s1,cyn);x.lineTo(cxn,cyn+sy*s1);x.lineTo(cxn+sx*s1*.85,cyn+sy*s1*.85);x.closePath();
     const cg=x.createLinearGradient(cxn,cyn,cxn+sx*s1,cyn+sy*s1);cg.addColorStop(0,'#bdb6a4');cg.addColorStop(1,'#f3eee2');
     x.save();x.shadowColor='rgba(0,0,0,.5)';x.shadowBlur=10;x.shadowOffsetX=3;x.shadowOffsetY=4;x.fillStyle=cg;x.fill();x.restore()}
@@ -403,7 +403,7 @@ function comment(x,W,H,it,o={}){dark(x,W,H);collage(x,W,H,(it.tema||'').toUpperC
   x.font=`900 ${T.s}px ${G}`;const lw=Math.min(W-2*M,x.measureText(TL[TL.length-1]||'').width);lay(x,W,H,g=>marker(g,M,ty0+TL.length*T.s*.95+4,lw*.6,K.red),90);
   y+=(hero?90:0)+Math.min(3,T.L.length)*T.s*.95+22;
   micro(x,[o.page||fdate(it.fecha),it.tema||''],M,y);const st=statusTxt(it),sy0=y;
-  y+=st?150:96;
+  y+=st?118:96;
   if(im){const ih=story?520:300;duo(x,im,M,y,W-2*M,ih);micro(x,['Argazkia: auzokidea'],M,y+ih+20,'left',K.mut,15);y+=ih+70}
   const bottom=bot-40,bh=bottom-y,cy0=y+bh/2;
   const P=fitText(x,txt(it),W-2*M-110,bh-40,story?54:46,24,500,1.28,G);
@@ -411,15 +411,15 @@ function comment(x,W,H,it,o={}){dark(x,W,H);collage(x,W,H,(it.tema||'').toUpperC
   const ink=document.createElement('canvas');ink.width=W;ink.height=H;
   lay(ink.getContext('2d'),W,H,g=>{pix(g,'“',M+38,ty+40,230,K.red,6);g.fillStyle='#111';g.textBaseline='top';P.L.forEach((l,i)=>{g.font=`600 ${P.s}px ${G}`;g.fillText(l,M+90,ty+i*P.s*P.lh)})},700);
   piece(x,W/2,cy0,W-2*M+40,bh+30,rnd(-.012,.012),'#efe9dc',g=>{g.save();g.globalAlpha=.94;g.drawImage(ink,-W/2,-cy0);g.restore()});
-  if(st)poster(x,st,W-M-175,sy0+62,story);
+  if(st)poster(x,st,W-M-125,sy0+50,story);
 }
 // egoera: gainean itsatsitako kartel gorria
-function poster(x,t,cx,cy,story){const w=story?370:340,h=story?160:145;
-  const T=fitText(x,t.toUpperCase(),w-56,h-50,62,26,900,.92,G);
+function poster(x,t,cx,cy,story){const w=story?260:240,h=story?108:98;
+  const T=fitText(x,t.toUpperCase(),w-44,h-34,40,18,900,.92,G);
   piece(x,cx,cy,w,h,rnd(-.09,-.03),K.red,g=>{const ink=document.createElement('canvas');ink.width=w;ink.height=h;
     lay(ink.getContext('2d'),w,h,q=>{q.fillStyle='#141414';q.textAlign='center';q.textBaseline='top';const th=T.L.length*T.s*.92;
       T.L.forEach((l,i)=>{q.font=`900 ${T.s}px ${G}`;q.fillText(l,w/2,(h-th)/2+i*T.s*.92+2)})},500);
-    g.drawImage(ink,-w/2,-h/2)})}
+    g.drawImage(ink,-w/2,-h/2)},{curl:false,big:7})}
 function cover(x,W,H,n){dark(x,W,H);const M=64,top=52,bot=H-150;frame(x,W,H,top,bot,{wc:false,clean:true});
   const t=($('cTit').value||'Aste honetako buzoia').trim().split(/\s+/),last=t.pop(),rest=t.join(' ').toLowerCase();
   const rf=fitText(x,rest||' ',W-2*M,130,118,60,900,1,G);heavy(x,rf.L[0]||'',W/2,230,rf.s,K.ink,'center');
