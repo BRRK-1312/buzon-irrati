@@ -4690,8 +4690,10 @@
 "fecha": "2026-12-02T20:06:07"
 }
 ],
-"espera_desde": "2026-11-10T10:14:18",
-"respuestas_h": [],
+"espera_desde": null,
+"respuestas_h": [
+698.1
+],
 "texto": "En la esquina de la calle La Baranda con Baroa numeros pares, hay una farola que se enciende y se apaga. Solicito su revisión, gracias."
 },
 {
@@ -4716,8 +4718,10 @@
 "fecha": "2026-12-02T20:08:07"
 }
 ],
-"espera_desde": "2026-12-02T20:08:07",
-"respuestas_h": [],
+"espera_desde": null,
+"respuestas_h": [
+160.3
+],
 "texto": "Dos farolas fundidas en el cruce de Aramangelu con Félix Tomás Alfaro, solicito su reparación, gracias."
 },
 {
