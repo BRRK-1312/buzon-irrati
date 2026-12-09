@@ -145,7 +145,7 @@ const F='"Courier Prime","Courier New",monospace';
 const HILAK=['urtarrila','otsaila','martxoa','apirila','maiatza','ekaina','uztaila','abuztua','iraila','urria','azaroa','abendua'];
 const $=id=>document.getElementById(id);
 
-let LOCAL=false, items=[], cur=null, imgs=new Map(), noAuto=new Set(), fmt='post', car=[], weekId='';
+let LOCAL=false, items=[], cur=null, imgs=new Map(), noAuto=new Set(), fmt='post', car=[], weekId='', counts={}, subEdited=false;
 let edits={}; try{edits=JSON.parse(localStorage.getItem('bz-ig-edits')||'{}')}catch(e){}
 const saveEdits=()=>{try{localStorage.setItem('bz-ig-edits',JSON.stringify(edits))}catch(e){}};
 
@@ -154,7 +154,8 @@ const logo=new Image(); logo.src=LOGO; $('hlogo').src=LOGO;
 // ---------- datuak ----------
 const isoWeek=d=>{const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const n=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-n);const y=t.getUTCFullYear();const w=Math.ceil(((t-Date.UTC(y,0,1))/864e5+1)/7);return `${y}-W${String(w).padStart(2,'0')}`};
 const weekStart=id=>{const [y,w]=id.split('-W').map(Number);const j=new Date(Date.UTC(y,0,4));const mon=new Date(j);mon.setUTCDate(j.getUTCDate()-((j.getUTCDay()||7)-1)+(w-1)*7);return mon};
-const weekLabel=id=>{const a=weekStart(id),b=new Date(a);b.setUTCDate(a.getUTCDate()+6);
+const weekLabel=id=>{const a=weekStart(id),b=new Date(a);b.setUTCDate(a.getUTCDate()+6);return rangeLabel(a,b)};
+const rangeLabel=(a,b)=>{
   const ma=HILAK[a.getUTCMonth()],mb=HILAK[b.getUTCMonth()];
   return `${ma===mb?`${ma}ren ${a.getUTCDate()}–${b.getUTCDate()}`:`${ma}ren ${a.getUTCDate()} – ${mb}ren ${b.getUTCDate()}`}`};
 const fdate=s=>{if(!s)return'';const [y,m,d]=s.slice(0,10).split('-');return `${y}/${m}/${d}`};
@@ -189,7 +190,7 @@ function setItems(d){
   $('q').value='';$('noresp').checked=false;$('sort').value='date';
   const temas=[...new Set(items.map(i=>i.tema).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'));
   $('tema').innerHTML='<option value="">Gai guztiak</option>'+temas.map(t=>`<option>${esc(t)}</option>`).join('');
-  car=[]; $('cSub').value=`${items.length} gai postontzian`;
+  counts[weekId]=items.length; autoSub();
   renderList();
   const first=visible()[0]; if(first) pick(first); else draw();
 }
@@ -206,10 +207,10 @@ function visible(){
 function renderList(){
   const v=visible();
   $('count').textContent=`${v.length} mezu ${items.length?`(${items.length} gaitik)`:''}`;
-  $('list').innerHTML=v.length?v.map(it=>{const i=items.indexOf(it), inCar=car.includes(it);
+  $('list').innerHTML=v.length?v.map(it=>{const i=items.indexOf(it), k=car.findIndex(c=>c.url===it.url), inCar=k>=0;
     return `<div class="it${it===cur?' cur':''}" data-i="${i}">
       <b>${esc(tit(it))}</b>
-      <button class="add${inCar?' on':''}" data-a="${i}" aria-label="Karruselera" title="Karruselera">${inCar?car.indexOf(it)+1:'+'}</button>
+      <button class="add${inCar?' on':''}" data-a="${i}" aria-label="Karruselera" title="Karruselera">${inCar?k+1:'+'}</button>
       <span class="m">${esc(it.tema)} · ${fdate(it.fecha)}${it.ultimo_ayto?'':' · erantzunik gabe'}${it.fotos?.length?' · argazkia':''}</span>
       <span class="x">${esc(txt(it))}</span></div>`}).join(''):items.length?`<div class="empty">${items.length} gai kargatuta, baina iragazkiek ezkutatzen dituzte.<br><br><button class="btn ghost" id="clr">Iragazkiak kendu</button></div>`:'<div class="empty">Aste honetan ez da mezurik kargatu. Probatu beste aste bat.</div>';
   $('ncar').textContent=car.length?`(${car.length})`:'';
@@ -218,9 +219,9 @@ function renderList(){
 $('list').onclick=e=>{
   if(e.target.id==='clr'){$('q').value='';$('tema').value='';$('noresp').checked=false;renderList();return}
   const a=e.target.closest('[data-a]');
-  if(a){const it=items[+a.dataset.a];const k=car.indexOf(it);
+  if(a){const it=items[+a.dataset.a];const k=car.findIndex(c=>c.url===it.url);
     if(k>=0)car.splice(k,1);else if(car.length<18){car.push(it);autoImg(it)}else toast('Gehienez 18 mezu');
-    renderList(); if(fmt==='car')draw(); return}
+    autoSub(); renderList(); if(fmt==='car')draw(); return}
   const r=e.target.closest('.it'); if(r) pick(items[+r.dataset.i]);
 };
 function pick(it){cur=it;
@@ -228,7 +229,7 @@ function pick(it){cur=it;
   $('meta').textContent=`${it.tema} · ${fdate(it.fecha)} · ${it.n_participantes||1} pertsona${it.url?'':''}`;
   $('orig').href=it.url; $('imgDel').hidden=!imgs.has(it.url); autoImg(it);
   $('stamp').value=ed(it).stamp||'auto'; $('stampTxt').value=ed(it).stampTxt||''; $('stampTxt').hidden=$('stamp').value!=='custom';
-  renderList(); if(fmt==='car')setFmt('post'); else draw();
+  renderList(); draw();
 }
 function setEdit(k,v){if(!cur)return;edits[cur.url]={...ed(cur),[k]:v};saveEdits();draw();renderListSoon()}
 let lt;const renderListSoon=()=>{clearTimeout(lt);lt=setTimeout(renderList,400)};
@@ -239,14 +240,18 @@ $('stampTxt').oninput=e=>setEdit('stampTxt',e.target.value.toUpperCase());
 async function autoImg(it){const id=(it.fotos||[])[0];
   if(!LOCAL||!id||imgs.has(it.url)||noAuto.has(it.url))return;
   try{const r=await fetch('fotos/'+id+'.jpg');if(!r.ok)return;imgs.set(it.url,await createImageBitmap(await r.blob()));
-    if(it===cur)$('imgDel').hidden=false;if(it===cur||car.includes(it))draw()}catch(e){}}
+    if(it===cur)$('imgDel').hidden=false;if(it===cur||car.some(c=>c.url===it.url))draw()}catch(e){}}
 async function addImg(f){if(!cur||!f||!f.type.startsWith('image/'))return;
   try{imgs.set(cur.url,await createImageBitmap(f));$('imgDel').hidden=false;draw()}catch(e){toast('Ezin izan da irudia ireki')}}
 $('img').onchange=e=>{addImg(e.target.files[0]);e.target.value=''};
 $('imgDel').onclick=()=>{if(!cur)return;imgs.delete(cur.url);noAuto.add(cur.url);$('imgDel').hidden=true;draw()};
 document.addEventListener('paste',e=>{const f=[...(e.clipboardData?.files||[])].find(f=>f.type.startsWith('image/'));if(f){e.preventDefault();addImg(f)}});
 $('reset').onclick=()=>{if(!cur)return;delete edits[cur.url];saveEdits();pick(cur)};
-$('cTit').oninput=$('cSub').oninput=$('cDesc').oninput=()=>draw();
+$('cTit').oninput=$('cDesc').oninput=()=>draw();
+$('cSub').oninput=()=>{subEdited=true;draw()};
+const carWeeks=()=>{const w=[...new Set(car.map(it=>isoWeek(new Date(it.fecha))))].sort();return w.length?w:(weekId?[weekId]:[])};
+function spanLabel(){const w=carWeeks();if(!w.length)return'';const b=weekStart(w[w.length-1]);b.setUTCDate(b.getUTCDate()+6);return rangeLabel(weekStart(w[0]),b)}
+function autoSub(){if(subEdited)return;const w=carWeeks();if(w.every(x=>x in counts))$('cSub').value=`${w.reduce((n,x)=>n+counts[x],0)} gai postontzian`}
 
 // ---------- marrazketa ----------
 const grain=(()=>{const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');
@@ -321,7 +326,7 @@ function cover(x,W,H,n){bg(x,W,H);drawLogo(x,(W-860)/2,120,860);
   const T=fitText(x,$('cTit').value.toUpperCase()||' ',860,140,70,34,700,1.05);x.textBaseline='middle';
   T.L.forEach((l,i)=>{x.font=`700 ${T.s}px ${F}`;spaced(x,l,0,(i-(T.L.length-1)/2)*T.s*1.05,4,'center')});x.restore();
   x.fillStyle=C.ink;x.font=`700 44px ${F}`;x.textBaseline='middle';x.textAlign='center';x.fillText($('cSub').value,W/2,960);
-  x.fillStyle=C.mut;x.font=`400 34px ${F}`;x.fillText(weekId?weekLabel(weekId):'',W/2,1030);
+  x.fillStyle=C.mut;x.font=`400 34px ${F}`;x.fillText(spanLabel(),W/2,1030);
   const d=$('cDesc').value.trim();if(d){const T=fitText(x,d,W-240,210,38,24,400,1.3);x.fillStyle=C.ink;x.textBaseline='top';
     T.L.forEach((l,i)=>{x.font=`400 ${T.s}px ${F}`;x.fillText(l,W/2,1085+i*T.s*T.lh)})}
   x.textAlign='left'}
@@ -339,7 +344,7 @@ function slides(){const W=1080,H=fmt==='story'?1920:1350;
 function render(s){const c=document.createElement('canvas');c.width=s.W;c.height=s.H;s.f(c.getContext('2d'));return c}
 
 function draw(){const v=$('view');v.innerHTML='';
-  $('edItem').hidden=fmt==='car';$('edCar').hidden=fmt!=='car';
+  $('edItem').hidden=!cur;$('edCar').hidden=fmt!=='car';
   const S=slides();
   if(!S.length){v.innerHTML='<div class="prev"><p class="note">Aukeratu mezu bat zerrendan.</p></div>';caption();return}
   if(fmt!=='car'){const d=document.createElement('div');d.className='prev';d.append(render(S[0]));v.append(d)}
@@ -350,7 +355,7 @@ function draw(){const v=$('view');v.innerHTML='';
     v.append(st);if(!car.length)v.insertAdjacentHTML('beforeend','<p class="note">Karrusela hutsik dago: gehitu mezuak zerrendako + botoiarekin.</p>')}
   $('dl').textContent=fmt==='car'?'Guztiak ZIP-ean jaitsi':'PNG jaitsi';caption()}
 $('view').onclick=e=>{const b=e.target.closest('button');if(!b)return;
-  if(b.dataset.rm){car.splice(+b.dataset.rm,1)}else if(b.dataset.mv){const i=+b.dataset.mv,j=i+ +b.dataset.d;if(j<0||j>=car.length)return;[car[i],car[j]]=[car[j],car[i]]}
+  if(b.dataset.rm){car.splice(+b.dataset.rm,1);autoSub()}else if(b.dataset.mv){const i=+b.dataset.mv,j=i+ +b.dataset.d;if(j<0||j>=car.length)return;[car[i],car[j]]=[car[j],car[i]]}
   renderList();draw()};
 
 function setFmt(f){fmt=f;document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-pressed',t.dataset.f===f));draw()}
@@ -361,7 +366,7 @@ const TAGS='#BuzonZiudadano #HalaBedi #Gasteiz #VitoriaGasteiz #HerritarrenPosto
 const short=(s,n)=>s.length>n?s.slice(0,n).replace(/\s+\S*$/,'')+'…':s;
 let capDirty=false;$('cap').oninput=()=>capDirty=true;
 function caption(){if(capDirty&&document.activeElement===$('cap'))return;capDirty=false;let t='';
-  if(fmt==='car')t=`📮 ${$('cTit').value.trim()||'Aste honetako buzoia'}: ${weekId?weekLabel(weekId):''}\n\n`+car.map((it,i)=>`${i+1}. ${tit(it)} (${it.tema})`).join('\n')+
+  if(fmt==='car')t=`📮 ${$('cTit').value.trim()||'Aste honetako buzoia'}: ${spanLabel()}\n\n`+car.map((it,i)=>`${i+1}. ${tit(it)} (${it.tema})`).join('\n')+
     `\n\nGasteizko Herritarren Postontzira iristen dena irakurri eta iruzkintzen dugu asteartero 21:00etan Hala Bedi irratian.\n\n${TAGS}`;
   else if(cur)t=`📮 «${short(txt(cur).replace(/\n+/g,' '),180)}»\n\n${tit(cur)} · ${cur.tema}\n\nHau eta beste hainbat mezu, asteartero 21:00etan Hala Bedi irratian.\n\n${TAGS}`;
   $('cap').value=t}
@@ -369,14 +374,14 @@ function caption(){if(capDirty&&document.activeElement===$('cap'))return;capDirt
 // ---------- jaitsi / partekatu / kopiatu ----------
 const blob=c=>new Promise(r=>c.toBlob(r,'image/png'));
 const slug=s=>(s||'buzoia').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40);
-function names(){return fmt==='car'?slides().map((s,i)=>`${weekId||'buzoia'}-karrusela-${String(i+1).padStart(2,'0')}.png`):[`${fmt==='story'?'istorioa':'post'}-${slug(cur&&tit(cur))}.png`]}
+function names(){return fmt==='car'?slides().map((s,i)=>`${carWeeks()[0]||'buzoia'}-karrusela-${String(i+1).padStart(2,'0')}.png`):[`${fmt==='story'?'istorioa':'post'}-${slug(cur&&tit(cur))}.png`]}
 function save(b,name){const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
 $('dl').onclick=async()=>{const S=slides();if(!S.length)return toast('Ez dago ezer jaisteko');const N=names();
   if(fmt!=='car')return save(await blob(render(S[0])),N[0]);
   if(!car.length)return toast('Gehitu mezuak karruselera');
   if(!window.JSZip){for(let i=0;i<S.length;i++)save(await blob(render(S[i])),N[i]);return}
   const z=new JSZip();for(let i=0;i<S.length;i++)z.file(N[i],await blob(render(S[i])));z.file('oina.txt',$('cap').value);
-  save(await z.generateAsync({type:'blob'}),`${weekId||'buzoia'}-karrusela.zip`)};
+  save(await z.generateAsync({type:'blob'}),`${carWeeks()[0]||'buzoia'}-karrusela.zip`)};
 const canShare=!!(navigator.canShare&&navigator.canShare({files:[new File([''],'a.png',{type:'image/png'})]}));
 $('share').hidden=$('shareNote').hidden=!canShare;
 $('share').onclick=async()=>{const S=slides();if(!S.length)return;const N=names();
