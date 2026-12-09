@@ -3050,12 +3050,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Yo",
-"fecha": "2026-12-01T16:21:01"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 15.6
@@ -3078,12 +3073,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "V.F.A.",
-"fecha": "2026-12-01T18:31:48"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 13.7
@@ -3193,12 +3183,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "LCNSC",
-"fecha": "2026-12-01T12:58:19"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 19.8
@@ -3485,12 +3470,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "P.",
-"fecha": "2026-12-01T13:34:42"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 22.6
@@ -4698,17 +4678,12 @@
 "reactivado": false,
 "vecinos": [
 {
-"autor": "J.P.",
-"fecha": "2026-12-01T15:24:45"
-},
-{
 "autor": "Txp",
 "fecha": "2026-12-02T06:37:28"
 }
 ],
 "espera_desde": null,
 "respuestas_h": [
-294.3,
 28.8
 ],
 "texto": "Kaixo, suelo enviar por este aplicativo situaciones que requieren limpieza o retirada de enseres voluminosos que veo en la calle. Indico siempre la ubicación, y hasta ahora ha funcionado bien, porque me responden diciendo que pasarán el aviso correspondiente. Pero hace una semana que lo volví a usar y te requieren de manera automática comunicarse en eusk/cast. y volver a mandar la dirección, una foto o compartir la ubicación. Si esta información ya se ha compartido antes, ¿por qué, la solicitan de nuevo?. Me parece una pérdida de tiempo y para mí resulta poco funcional y efectiva. Quisiera saber si no se pasa por este proceso, ¿la solicitud se queda sin atender?. Si es así, dejaré de enviar incidencias, porque no me parece facilitador este nuevo procedimiento."
@@ -4910,7 +4885,6 @@
 ],
 "espera_desde": null,
 "respuestas_h": [
-43.3,
 12.7
 ],
 "texto": "Informo de una farola fundida (luminaria inferior) en calle Buztintxuri, en la acera delante del número 8. Gracias por su revisión."
@@ -6498,10 +6472,6 @@
 "reactivado": true,
 "vecinos": [
 {
-"autor": "V.",
-"fecha": "2026-12-01T10:11:27"
-},
-{
 "autor": "Y.G.R.",
 "fecha": "2026-12-04T08:40:45"
 }
@@ -7541,10 +7511,6 @@
 "reactivado": false,
 "vecinos": [
 {
-"autor": "Ciudadano",
-"fecha": "2026-12-01T21:43:36"
-},
-{
 "autor": "A.R.S.",
 "fecha": "2026-12-02T00:59:48"
 },
@@ -8217,10 +8183,6 @@
 "reactivado": false,
 "vecinos": [
 {
-"autor": "S.C.C.",
-"fecha": "2026-12-01T23:23:03"
-},
-{
 "autor": "M.G.G.",
 "fecha": "2026-12-06T08:44:33"
 },
@@ -8620,9 +8582,7 @@
 }
 ],
 "espera_desde": "2026-12-06T19:32:59",
-"respuestas_h": [
-141.8
-],
+"respuestas_h": [],
 "texto": "Últimamente no carga bien el GEO Vitoria"
 },
 {
