@@ -387,10 +387,13 @@ function duo(x,im,X,Y,w,h){const c=document.createElement('canvas');c.width=w;c.
   x.fillStyle='rgba(200,195,180,.55)';[[-w/2+30,-h/2,-.6],[w/2-30,h/2,-.6]].forEach(([tx,ty,r])=>{x.save();x.translate(tx,ty);x.rotate(r);x.fillRect(-60,-17,120,34);x.restore()});
   x.restore()}
 function frame(x,W,H,top,bot,o={}){const M=64;
-  if(!o.clean){band(x,-30,top-60,W+60,top+100,rnd(-.015,.015));if(o.full!==false)band(x,-30,bot+20,W+60,H-bot+40,rnd(-.015,.015))}
+  if(!o.clean)band(x,-30,top-60,W+60,top+100,rnd(-.015,.015));
   if(o.wc!==false)x.drawImage(WC,M,top-18,52,52*418/212);micro(x,['Buzon','Ziudadano'],o.wc!==false?M+74:M,top+8);
   if(o.full===false)return;
   micro(x,['Herritarren','postontzia'],W/2,top+8,'center');micro(x,['Hala Bedi','irratia'],W-M,top+8,'right');
+  if(o.clean)footer(x,W,H,bot,false);}
+// oina beti beltzaren gainean eta azkena marraztuta, inork ez dezan estali
+function footer(x,W,H,bot,strip=true){const M=64;if(strip)piece(x,W/2,bot+(H-bot)/2+30,W+80,H-bot+20,rnd(-.008,.008),'#0c0c0c',null,{curl:false,big:10});
   micro(x,['Entzun','asteartero 21:00etan'],M,bot+40);micro(x,['#BuzonZiudadano'],W-M,bot+40+21,'right');}
 function statusTxt(it){return stampText(it)}
 function comment(x,W,H,it,o={}){dark(x,W,H);collage(x,W,H,(it.tema||'').toUpperCase().split(/\s+/).filter(w=>w.length>3));const M=64,story=H>1600,im=imgs.get(it.url),yr=(it.fecha||'2026').slice(0,4);
@@ -412,6 +415,7 @@ function comment(x,W,H,it,o={}){dark(x,W,H);collage(x,W,H,(it.tema||'').toUpperC
   lay(ink.getContext('2d'),W,H,g=>{pix(g,'“',M+38,ty+40,230,K.red,6);g.fillStyle='#111';g.textBaseline='top';P.L.forEach((l,i)=>{g.font=`600 ${P.s}px ${G}`;g.fillText(l,M+90,ty+i*P.s*P.lh)})},700);
   piece(x,W/2,cy0,W-2*M+40,bh+30,rnd(-.012,.012),'#efe9dc',g=>{g.save();g.globalAlpha=.94;g.drawImage(ink,-W/2,-cy0);g.restore()});
   if(st)poster(x,st,W-M-125,sy0+50,story);
+  footer(x,W,H,bot);
 }
 // egoera: gainean itsatsitako kartel gorria
 function poster(x,t,cx,cy,story){const w=story?260:240,h=story?108:98;
