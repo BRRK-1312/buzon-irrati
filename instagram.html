@@ -117,6 +117,11 @@
         <h2>Azala</h2>
         <input id="cTit" type="text" aria-label="Azaleko izenburua" value="ASTE HONETAKO BUZOIA">
         <input id="cSub" type="text" aria-label="Azaleko azpititulua" style="margin-top:8px">
+        <div class="row" style="margin-top:8px">
+          <label style="flex:1;font-size:13px">Noiztik<input id="dA" type="date" style="background:var(--paper);border:2px solid var(--ink);padding:8px;width:100%;font-size:16px"></label>
+          <label style="flex:1;font-size:13px">Noiz arte<input id="dB" type="date" style="background:var(--paper);border:2px solid var(--ink);padding:8px;width:100%;font-size:16px"></label>
+        </div>
+        <p class="note" style="margin-top:4px">Hutsik utziz gero, datak automatikoki kalkulatzen dira. <button class="btn ghost" id="dClr" style="padding:4px 10px;min-height:32px;font-size:12px">Automatikoa</button></p>
         <textarea id="cDesc" rows="3" aria-label="Asteko deskribapena" placeholder="Asteko deskribapena (aukerakoa)" style="margin-top:8px"></textarea>
         <p class="note">Gehitu mezuak zerrendako <b>+</b> botoiarekin (gehienez 18). Ordena gezien bidez aldatzen da.</p>
       </div>
@@ -157,6 +162,7 @@ const weekStart=id=>{const [y,w]=id.split('-W').map(Number);const j=new Date(Dat
 const weekLabel=id=>{const a=weekStart(id),b=new Date(a);b.setUTCDate(a.getUTCDate()+6);return rangeLabel(a,b)};
 const rangeLabel=(a,b)=>{
   const ma=HILAK[a.getUTCMonth()],mb=HILAK[b.getUTCMonth()];
+  if(+a===+b)return`${ma}ren ${a.getUTCDate()}`;
   return `${ma===mb?`${ma}ren ${a.getUTCDate()}–${b.getUTCDate()}`:`${ma}ren ${a.getUTCDate()} – ${mb}ren ${b.getUTCDate()}`}`};
 const fdate=s=>{if(!s)return'';const [y,m,d]=s.slice(0,10).split('-');return `${y}/${m}/${d}`};
 const textOf=it=>(it.texto||(!it.respuesta_ayto?it.extracto:'')||'').replace(/\r/g,'').replace(/[ \t]+/g,' ').replace(/\n{3,}/g,'\n\n').trim();
@@ -247,10 +253,13 @@ $('img').onchange=e=>{addImg(e.target.files[0]);e.target.value=''};
 $('imgDel').onclick=()=>{if(!cur)return;imgs.delete(cur.url);noAuto.add(cur.url);$('imgDel').hidden=true;draw()};
 document.addEventListener('paste',e=>{const f=[...(e.clipboardData?.files||[])].find(f=>f.type.startsWith('image/'));if(f){e.preventDefault();addImg(f)}});
 $('reset').onclick=()=>{if(!cur)return;delete edits[cur.url];saveEdits();pick(cur)};
-$('cTit').oninput=$('cDesc').oninput=()=>draw();
+$('cTit').oninput=$('cDesc').oninput=$('dA').oninput=$('dB').oninput=()=>draw();
+$('dClr').onclick=()=>{$('dA').value=$('dB').value='';draw()};
 $('cSub').oninput=()=>{subEdited=true;draw()};
 const carWeeks=()=>{const w=[...new Set(car.map(it=>isoWeek(new Date(it.fecha))))].sort();return w.length?w:(weekId?[weekId]:[])};
-function spanLabel(){const w=carWeeks();if(!w.length)return'';const b=weekStart(w[w.length-1]);b.setUTCDate(b.getUTCDate()+6);return rangeLabel(weekStart(w[0]),b)}
+function spanLabel(){let p=$('dA').value,q=$('dB').value||p;p=p||q;
+  if(p){if(p>q)[p,q]=[q,p];return rangeLabel(new Date(p+'T00:00:00Z'),new Date(q+'T00:00:00Z'))}
+  const w=carWeeks();if(!w.length)return'';const b=weekStart(w[w.length-1]);b.setUTCDate(b.getUTCDate()+6);return rangeLabel(weekStart(w[0]),b)}
 function autoSub(){if(subEdited)return;const w=carWeeks();if(w.every(x=>x in counts))$('cSub').value=`${w.reduce((n,x)=>n+counts[x],0)} gai postontzian`}
 
 // ---------- marrazketa ----------
