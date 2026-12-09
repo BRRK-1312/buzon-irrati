@@ -50,6 +50,15 @@ de ánimo, idioma y texto libre, marcar comentarios para el programa y copiarlos
   caracteres); pulsando el extracto se lee entero y es lo que copia
   «Copiar selección».
 
+## Tarjetas para Instagram
+
+`instagram.html` se publica en https://brrk-1312.github.io/buzon-irrati/instagram.html
+junto con una copia de `data/`. Genera posts 4:5, stories 9:16 y el carrusel semanal
+con la estética del programa, más el pie de foto en euskera. Las fotos que el vecino
+adjunta al abrir el hilo se descargan en cada ejecución a `docs/fotos/<clave>.jpg`
+(1080 px) y su clave queda en el campo `fotos` del asunto; solo están las del período
+de la última ejecución. Para otras, la página permite añadir la imagen a mano.
+
 ## Histórico
 
 Cada ejecución guarda los asuntos en `data/AAAA-Www.json` (una entrada por

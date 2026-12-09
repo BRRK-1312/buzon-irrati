@@ -34,7 +34,7 @@ jobs:
           python-version: '3.12'
 
       - name: Generar informe
-        run: python scripts/scrape.py ${{ github.event.inputs.dias || '7' }}
+        run: pip install pillow && python scripts/scrape.py ${{ github.event.inputs.dias || '7' }}
 
       - name: Guardar histórico en el repositorio
         run: |
@@ -44,6 +44,13 @@ jobs:
           git diff --cached --quiet || git commit -m "Histórico $(date -u +%F)"
           git pull --rebase
           git push
+
+      - name: Página de Instagram y datos
+        run: |
+          cp instagram.html docs/
+          mkdir -p docs/data
+          cp data/*-W*.json docs/data/
+          python -c "import glob,json,os;print(json.dumps(sorted(os.path.basename(f)[:-5] for f in glob.glob('docs/data/*-W*.json'))))" > docs/data/index.json
 
       - name: Preparar artefacto
         uses: actions/upload-pages-artifact@v3

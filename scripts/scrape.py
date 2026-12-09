@@ -210,6 +210,43 @@ def parse_hilo(html):
         out.append((autor, fecha, es_ayto, fecha_aprox(txt), texto))
     return out
 
+ADJUNTO = ("https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es"
+           "&accion=verAdjunto&claveComentario={}&archivoExtension=jpg&idBuzon=1")
+FOTOS = Path("docs/fotos")
+
+def fotos_apertura(html):
+    """Ids de las fotos adjuntas al mensaje que abre el hilo."""
+    m = re.search(r'<li(?:\s+class="[^"]*")?\s+id="CM\d+">([\s\S]*?)</li>', html)
+    return list(dict.fromkeys(re.findall(
+        r"accion=verAdjunto&(?:amp;)?claveComentario=(\d+)", m[1]))) if m else []
+
+def descargar_foto(clave, url_hilo):
+    """Guarda la foto en docs/fotos/<clave>.jpg (1080 px). El buzón solo sirve
+    el adjunto dentro de la sesión en la que se acaba de abrir el hilo."""
+    dest = FOTOS / f"{clave}.jpg"
+    if dest.exists():
+        return True
+    FOTOS.mkdir(parents=True, exist_ok=True)
+    try:
+        req = urllib.request.Request(ADJUNTO.format(clave), headers={**HEADERS, "Referer": url_hilo})
+        with _opener.open(req, timeout=40) as r:
+            data, tipo = r.read(), r.headers.get("Content-Type", "")
+        if not (data[:3] == b"\xff\xd8\xff" or "image" in tipo):
+            return False
+        dest.write_bytes(data)
+        try:
+            from PIL import Image, ImageOps
+            im = ImageOps.exif_transpose(Image.open(dest)).convert("RGB")
+            im.thumbnail((1080, 1080))
+            im.save(dest, "JPEG", quality=82, optimize=True)
+        except ImportError:
+            pass
+        return True
+    except Exception as e:
+        dest.unlink(missing_ok=True)
+        print(f"  ⚠ foto {clave}: {e}", file=sys.stderr)
+        return False
+
 def tiene_siguiente(html):
     return bool(re.search(r'accionAsunto=navegarAsuntos[^"]*pagActual=\d+[^"]*"[^>]*>\s*Siguiente', html)) \
         or ">Siguiente<" in html
@@ -342,16 +379,20 @@ def main():
                         if a["n_comentarios"] <= 1 and a["autor"] else [])
     for a in hilos:
         try:
-            mensajes = parse_hilo(fetch(a["url"]))
+            html = fetch(a["url"])
+            mensajes = parse_hilo(html)
         except Exception as e:
             print(f"  ⚠ {a['url']}: {e}", file=sys.stderr)
-            mensajes = []
+            html, mensajes = "", []
         a["vecinos"] = [{"autor": au, "fecha": f.isoformat()}
                         for au, f, es_ayto, _, _ in mensajes
                         if not es_ayto and desde <= f <= hasta]
         a.update(silencio(mensajes, desde, hasta))
         if mensajes and not mensajes[0][2]:
             a["texto"] = mensajes[0][4][:3000]   # mensaje que abre el hilo
+            fotos = [f for f in fotos_apertura(html) if descargar_foto(f, a["url"])]
+            if fotos:
+                a["fotos"] = fotos
         # Si el listado solo daba "hace N días", usar la fecha exacta del hilo
         if a["fecha_aprox"] and mensajes and not mensajes[-1][3]:
             a["fecha"] = max(m[1] for m in mensajes).isoformat()
