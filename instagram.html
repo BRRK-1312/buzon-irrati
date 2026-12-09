@@ -155,7 +155,7 @@ const isoWeek=d=>{const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDa
 const weekStart=id=>{const [y,w]=id.split('-W').map(Number);const j=new Date(Date.UTC(y,0,4));const mon=new Date(j);mon.setUTCDate(j.getUTCDate()-((j.getUTCDay()||7)-1)+(w-1)*7);return mon};
 const weekLabel=id=>{const a=weekStart(id),b=new Date(a);b.setUTCDate(a.getUTCDate()+6);
   const ma=HILAK[a.getUTCMonth()],mb=HILAK[b.getUTCMonth()];
-  return `${id.slice(6)}. astea · ${ma===mb?`${ma}ren ${a.getUTCDate()}–${b.getUTCDate()}`:`${ma}ren ${a.getUTCDate()} – ${mb}ren ${b.getUTCDate()}`}`};
+  return `${ma===mb?`${ma}ren ${a.getUTCDate()}–${b.getUTCDate()}`:`${ma}ren ${a.getUTCDate()} – ${mb}ren ${b.getUTCDate()}`}`};
 const fdate=s=>{if(!s)return'';const [y,m,d]=s.slice(0,10).split('-');return `${y}/${m}/${d}`};
 const textOf=it=>(it.texto||(!it.respuesta_ayto?it.extracto:'')||'').replace(/\r/g,'').replace(/[ \t]+/g,' ').replace(/\n{3,}/g,'\n\n').trim();
 const ed=it=>edits[it.url]||{};
