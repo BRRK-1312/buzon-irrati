@@ -3212,7 +3212,7 @@
 {
 "titulo": "Escasez grave de estacionamiento para residentes",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390757&claveAsuntoGestorCom=828250&claveAreaCom=",
-"fecha": "2026-12-10T07:26:35.695736",
+"fecha": "2026-12-10T07:13:51.737949",
 "fecha_aprox": true,
 "animo": "muy_triste",
 "extracto": "Como residente del Casco Viejo con distintivo de la Zona 0 en vigor, quiero trasladar mi queja por la grave escasez de aparcamiento en el barrio y...",
@@ -3228,40 +3228,12 @@
 "vecinos": [
 {
 "autor": "M.C.C.",
-"fecha": "2026-12-10T07:26:35.695736"
+"fecha": "2026-12-10T07:13:51.737949"
 }
 ],
-"espera_desde": "2026-12-10T07:26:35.695736",
+"espera_desde": "2026-12-10T07:13:51.737949",
 "respuestas_h": [],
 "texto": "Como residente del Casco Viejo con distintivo de la Zona 0 en vigor, quiero trasladar mi queja por la grave escasez de aparcamiento en el barrio y sus alrededores. Tras las últimas obras y cambios en la regulación de la OTA, el número de distintivos emitidos supera ampliamente las plazas disponibles, lo que me obliga a invertir más de cuarenta minutos diarios para estacionar. Solicito al Ayuntamiento que revise la capacidad real de la zona y adopte medidas urgentes para garantizar el derecho al estacionamiento de los vecinos."
-},
-{
-"titulo": "Solicitud de mejora de la iluminación pública",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390754&claveAsuntoGestorCom=828247&claveAreaCom=",
-"fecha": "2026-12-10T07:26:35.695736",
-"fecha_aprox": true,
-"animo": "alegre",
-"extracto": "La instalación de alumbrado público de la ciudad de Vitoria-Gasteiz, responde por norma general, pueden darse excepciones por averías o antigüedad",
-"respuesta_ayto": true,
-"tema": "Alumbrado público",
-"area": "Espacio público",
-"autor": "",
-"ultimo_ayto": true,
-"n_comentarios": 2,
-"n_participantes": 2,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "L.C.G.",
-"fecha": "2026-12-09T21:43:00"
-}
-],
-"espera_desde": null,
-"respuestas_h": [
-9.7
-],
-"texto": "Quisiera trasladar al Ayuntamiento mi preocupación por la escasa iluminación que presenta Vitoria-Gasteiz en numerosas zonas de la ciudad. Son frecuentes las quejas vecinales por farolas fundidas o averiadas, pero considero que el problema va mucho más allá del mantenimiento puntual del alumbrado. Existe una falta generalizada de intensidad lumínica en muchas calles y espacios públicos que genera una sensación de oscuridad e inseguridad, tanto en el centro como en los barrios periféricos. Zabalgana es un ejemplo de ello. La iluminación de una ciudad no debería limitarse a garantizar que las farolas estén encendidas. Debe proporcionar una visibilidad adecuada, transmitir seguridad a quienes pasean por sus calles y contribuir a crear espacios públicos agradables y acogedores. Es difícil entender que una ciudad como Vitoria-Gasteiz presente en tantas zonas una iluminación tan pobre, especialmente cuando basta con visitar otras ciudades para comprobar cómo, además de utilizar sistemas de alumbrado más eficientes y con mayor capacidad lumínica, se cuida también la iluminación ornamental de edificios públicos, monumentos y espacios emblemáticos. Es una pena pasear por nuestra ciudad y encontrarse con calles y edificios prácticamente a oscuras, desaprovechando además el potencial estético y patrimonial que tenemos. Quisiera hacer una mención especial a la Catedral nueva, un edificio emblemático de Vitoria-Gasteiz que carece de una iluminación exterior que permita poner en valor su arquitectura junto con sus vidrieras. En otras ciudades, los edificios patrimoniales son auténticos protagonistas de la iluminación nocturna, se realzan y se convierten en parte de la identidad de la ciudad. No se entiende que un monumento de esta relevancia no reciba la atención que merece, tanto desde el punto de vista de su puesta en valor como de su conservacion. Vitoria-Gasteiz merece ser una ciudad bien iluminada, segura y atractiva también por la noche. La iluminación no es un lujo ni un mero elemento decorativo: es una inversión en seguridad, bienestar, patrimonio y calidad de vida para sus ciudadanos. Espero que esta sugerencia sea tenida en cuenta y se traduzca en alguna revisión por parte del ayuntamiento."
 },
 {
 "titulo": "¿A cuántos vecinos más les han cerrado o eliminado sus quejas en el Buzón Ciudadano?",
@@ -3298,12 +3270,12 @@
 },
 {
 "autor": "Con miedo a ser atropellado",
-"fecha": "2026-12-10T08:26:35.695736"
+"fecha": "2026-12-10T08:13:51.737949"
 }
 ],
-"espera_desde": "2026-12-10T08:26:35.695736",
+"espera_desde": "2026-12-10T08:13:51.737949",
 "respuestas_h": [
-163.2
+163.0
 ],
 "texto": "Yo meses esperando respuesta a diferentes cuestiones. Sigo esperando. Entre muchas, el nulo control a la obligación por parte de los bares a colocar en lugar visible, disposición y número de mesas y sillas en las terrazas. Sigo esperando"
 },
@@ -3326,7 +3298,7 @@
 "vecinos": [
 {
 "autor": "IUO",
-"fecha": "2026-12-10T08:26:35.695736"
+"fecha": "2026-12-10T08:13:51.737949"
 }
 ],
 "espera_desde": null,
@@ -3334,6 +3306,141 @@
 0.0
 ],
 "texto": "Tras la nueva ubicación de la isla de contenedores de basura a la acera contaría,en Avenida Judimendi 22,se ha quedado el pivote que la delimitaba sin quitar. Ruego se retire. Ver archivo adjunto"
+},
+{
+"titulo": "Solicitud de mejora de la iluminación pública",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390754&claveAsuntoGestorCom=828247&claveAreaCom=",
+"fecha": "2026-12-10T08:13:51.737949",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "La instalación de alumbrado público de la ciudad de Vitoria-Gasteiz, responde por norma general, pueden darse excepciones por averías o antigüedad",
+"respuesta_ayto": true,
+"tema": "Alumbrado público",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "L.C.G.",
+"fecha": "2026-12-09T21:43:00"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+10.5
+],
+"texto": "Quisiera trasladar al Ayuntamiento mi preocupación por la escasa iluminación que presenta Vitoria-Gasteiz en numerosas zonas de la ciudad. Son frecuentes las quejas vecinales por farolas fundidas o averiadas, pero considero que el problema va mucho más allá del mantenimiento puntual del alumbrado. Existe una falta generalizada de intensidad lumínica en muchas calles y espacios públicos que genera una sensación de oscuridad e inseguridad, tanto en el centro como en los barrios periféricos. Zabalgana es un ejemplo de ello. La iluminación de una ciudad no debería limitarse a garantizar que las farolas estén encendidas. Debe proporcionar una visibilidad adecuada, transmitir seguridad a quienes pasean por sus calles y contribuir a crear espacios públicos agradables y acogedores. Es difícil entender que una ciudad como Vitoria-Gasteiz presente en tantas zonas una iluminación tan pobre, especialmente cuando basta con visitar otras ciudades para comprobar cómo, además de utilizar sistemas de alumbrado más eficientes y con mayor capacidad lumínica, se cuida también la iluminación ornamental de edificios públicos, monumentos y espacios emblemáticos. Es una pena pasear por nuestra ciudad y encontrarse con calles y edificios prácticamente a oscuras, desaprovechando además el potencial estético y patrimonial que tenemos. Quisiera hacer una mención especial a la Catedral nueva, un edificio emblemático de Vitoria-Gasteiz que carece de una iluminación exterior que permita poner en valor su arquitectura junto con sus vidrieras. En otras ciudades, los edificios patrimoniales son auténticos protagonistas de la iluminación nocturna, se realzan y se convierten en parte de la identidad de la ciudad. No se entiende que un monumento de esta relevancia no reciba la atención que merece, tanto desde el punto de vista de su puesta en valor como de su conservacion. Vitoria-Gasteiz merece ser una ciudad bien iluminada, segura y atractiva también por la noche. La iluminación no es un lujo ni un mero elemento decorativo: es una inversión en seguridad, bienestar, patrimonio y calidad de vida para sus ciudadanos. Espero que esta sugerencia sea tenida en cuenta y se traduzca en alguna revisión por parte del ayuntamiento."
+},
+{
+"titulo": "Farolas fundidas junto al Hospital Txagorritxu",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390308&claveAsuntoGestorCom=827599&claveAreaCom=",
+"fecha": "2026-12-10T08:13:51.737949",
+"fecha_aprox": true,
+"animo": "alegre",
+"extracto": "Agradecemos su interés y colaboración en este Buzón ciudadano, es de gran utilidad para la mejora de la gestión de asuntos relacionados con la",
+"respuesta_ayto": true,
+"tema": "Alumbrado público",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 4,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "J.M.G.",
+"fecha": "2026-12-09T23:21:00"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+160.6,
+8.9
+],
+"texto": "Informo de un par de farolas fundidas en la calle peatonal Sebastián Hurtado de Corcuera, que va de C/ José Antxotegi a C/Pablo Neruda, entre el Hospital y las oficinas de Lanbide. Están ubicadas a la altura del nuevo edificio acristalado de Urgencias. Ruego su revisión y reparación. Gracias."
+},
+{
+"titulo": "Farola sin luz",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390759&claveAsuntoGestorCom=828252&claveAreaCom=",
+"fecha": "2026-12-10T08:13:51.737949",
+"fecha_aprox": true,
+"animo": "muy_triste",
+"extracto": "En la calle mariturri a la altura 66 hay una farola que carece de luz. No tiene ni tan siquiera la pieza para iluminar. Hace meses le dieron un golpe...",
+"respuesta_ayto": false,
+"tema": "Alumbrado público",
+"area": "Espacio público",
+"autor": "I.I.D.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "I.I.D.",
+"fecha": "2026-12-10T08:13:51.737949"
+}
+],
+"espera_desde": "2026-12-10T08:13:51.737949",
+"respuestas_h": [],
+"texto": "En la calle mariturri a la altura 66 hay una farola que carece de luz. No tiene ni tan siquiera la pieza para iluminar. Hace meses le dieron un golpe y se torció y sigue sin tener una nueva luz. Espero que aunque no se arregle ahora, se instale una nueva con la mejora a LED que está proyectada en esa calle."
+},
+{
+"titulo": "Farola fundida",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390758&claveAsuntoGestorCom=828251&claveAreaCom=",
+"fecha": "2026-12-10T08:13:51.737949",
+"fecha_aprox": true,
+"animo": "muy_triste",
+"extracto": "En la calle océano Atlántico hay varias farolas que no funcionan en una de las aceras.",
+"respuesta_ayto": false,
+"tema": "Alumbrado público",
+"area": "Espacio público",
+"autor": "I.I.D.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "I.I.D.",
+"fecha": "2026-12-10T08:13:51.737949"
+}
+],
+"espera_desde": "2026-12-10T08:13:51.737949",
+"respuestas_h": [],
+"texto": "En la calle océano Atlántico hay varias farolas que no funcionan en una de las aceras."
+},
+{
+"titulo": "Ostalaritzako komunak",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=379082&claveAsuntoGestorCom=812159&claveAreaCom=",
+"fecha": "2026-12-10T08:13:51.737949",
+"fecha_aprox": true,
+"animo": "muy_triste",
+"extracto": "4 hilabete daramatzat galdera errez honentzako erantzun baten zain. Jakin nahi nuke ea Aihotz plazako tabernek eta jatetxeek zabalik...",
+"respuesta_ayto": false,
+"tema": "Obras y proyectos ambientales",
+"area": "Medio ambiente y sostenibilidad",
+"autor": "J.L.A.",
+"ultimo_ayto": false,
+"n_comentarios": 5,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "J.L.A.",
+"fecha": "2026-12-10T08:13:51.737949"
+}
+],
+"espera_desde": "2026-08-10T14:47:01",
+"respuestas_h": [],
+"texto": "Jakin nahi nuke ea Aihotz plazako tabernek eta jatetxeek zabalik mantendu behar dituzten euren komunak publiko guztiarentzat, bezeroak eta ez bezeroak"
 },
 {
 "titulo": "Gafas con retrovisores",
@@ -3362,119 +3469,12 @@
 },
 {
 "autor": "Con miedo a ser atropellado",
-"fecha": "2026-12-10T08:26:35.695736"
+"fecha": "2026-12-10T08:13:51.737949"
 }
 ],
 "espera_desde": "2026-09-18T09:30:17",
 "respuestas_h": [],
 "texto": "Es la quinta vez que me borrais el comentario sobre ese tema auténticos censores y estomagos bien agradecidos si no sois capaces de hacer vuestro trabajo lo que podéis hacer es iros todos en casa sino sois capaces habrá gente competente que intente y solucionar este tema que cada vez se va de las las manos no se puede circular tranquilamente en esta ciudad por las aceras los peatones estamos en constante peligro por vuestra ineficacia. tenemos una policía ineficaz vaga que no se baja del coche por si se fatiga y unos políticos que no valen para nada más y para cobrar Sois un auténtica vergüenza como en todo esta Vitoria que da pena por vuestra ineficaz colaboración en querer arreglar algo."
-},
-{
-"titulo": "Farolas fundidas junto al Hospital Txagorritxu",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390308&claveAsuntoGestorCom=827599&claveAreaCom=",
-"fecha": "2026-12-10T08:26:35.695736",
-"fecha_aprox": true,
-"animo": "alegre",
-"extracto": "Agradecemos su interés y colaboración en este Buzón ciudadano, es de gran utilidad para la mejora de la gestión de asuntos relacionados con la",
-"respuesta_ayto": true,
-"tema": "Alumbrado público",
-"area": "Espacio público",
-"autor": "",
-"ultimo_ayto": true,
-"n_comentarios": 4,
-"n_participantes": 2,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "J.M.G.",
-"fecha": "2026-12-09T23:21:00"
-}
-],
-"espera_desde": null,
-"respuestas_h": [
-160.6,
-9.1
-],
-"texto": "Informo de un par de farolas fundidas en la calle peatonal Sebastián Hurtado de Corcuera, que va de C/ José Antxotegi a C/Pablo Neruda, entre el Hospital y las oficinas de Lanbide. Están ubicadas a la altura del nuevo edificio acristalado de Urgencias. Ruego su revisión y reparación. Gracias."
-},
-{
-"titulo": "Farola sin luz",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390759&claveAsuntoGestorCom=828252&claveAreaCom=",
-"fecha": "2026-12-10T08:26:35.695736",
-"fecha_aprox": true,
-"animo": "muy_triste",
-"extracto": "En la calle mariturri a la altura 66 hay una farola que carece de luz. No tiene ni tan siquiera la pieza para iluminar. Hace meses le dieron un golpe...",
-"respuesta_ayto": false,
-"tema": "Alumbrado público",
-"area": "Espacio público",
-"autor": "I.I.D.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "I.I.D.",
-"fecha": "2026-12-10T08:26:35.695736"
-}
-],
-"espera_desde": "2026-12-10T08:26:35.695736",
-"respuestas_h": [],
-"texto": "En la calle mariturri a la altura 66 hay una farola que carece de luz. No tiene ni tan siquiera la pieza para iluminar. Hace meses le dieron un golpe y se torció y sigue sin tener una nueva luz. Espero que aunque no se arregle ahora, se instale una nueva con la mejora a LED que está proyectada en esa calle."
-},
-{
-"titulo": "Farola fundida",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390758&claveAsuntoGestorCom=828251&claveAreaCom=",
-"fecha": "2026-12-10T08:26:35.695736",
-"fecha_aprox": true,
-"animo": "muy_triste",
-"extracto": "En la calle océano Atlántico hay varias farolas que no funcionan en una de las aceras.",
-"respuesta_ayto": false,
-"tema": "Alumbrado público",
-"area": "Espacio público",
-"autor": "I.I.D.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "I.I.D.",
-"fecha": "2026-12-10T08:26:35.695736"
-}
-],
-"espera_desde": "2026-12-10T08:26:35.695736",
-"respuestas_h": [],
-"texto": "En la calle océano Atlántico hay varias farolas que no funcionan en una de las aceras."
-},
-{
-"titulo": "Ostalaritzako komunak",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=379082&claveAsuntoGestorCom=812159&claveAreaCom=",
-"fecha": "2026-12-10T08:26:35.695736",
-"fecha_aprox": true,
-"animo": "muy_triste",
-"extracto": "4 hilabete daramatzat galdera errez honentzako erantzun baten zain. Jakin nahi nuke ea Aihotz plazako tabernek eta jatetxeek zabalik...",
-"respuesta_ayto": false,
-"tema": "Obras y proyectos ambientales",
-"area": "Medio ambiente y sostenibilidad",
-"autor": "J.L.A.",
-"ultimo_ayto": false,
-"n_comentarios": 5,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "J.L.A.",
-"fecha": "2026-12-10T08:26:35.695736"
-}
-],
-"espera_desde": "2026-08-10T14:47:01",
-"respuestas_h": [],
-"texto": "Jakin nahi nuke ea Aihotz plazako tabernek eta jatetxeek zabalik mantendu behar dituzten euren komunak publiko guztiarentzat, bezeroak eta ez bezeroak"
 },
 {
 "titulo": "Isla de contenedores a rebosar",
@@ -3500,7 +3500,7 @@
 ],
 "espera_desde": null,
 "respuestas_h": [
-15.7
+16.2
 ],
 "texto": "La isla de contenedores de Avenida Judimendi 22 está a rebosar con toda la porqueria por el suelo en la acera Ver archivo adjunto"
 },
@@ -3528,7 +3528,7 @@
 ],
 "espera_desde": null,
 "respuestas_h": [
-46.0
+46.5
 ],
 "texto": "Buenos días: Al amparo de la Ley 27/2006, por la que se regulan los derechos de acceso a la información en materia de medio ambiente, solicito información sobre el estado ambiental actual y copia de la Declaración de la Calidad del Suelo (o resolución de recuperación/aptitud para uso residencial) correspondiente al emplazamiento inventariado históricamente como «Vertedero Arcaya» (Expediente VP/09/005/05), dentro del Sector 13 (Larrein). En concreto, desearía confirmar que la parcela donde se ubica mi vivienda, en C/ Antonio Amat Maíz, n.º 14-16 (Vitoria-Gasteiz), cuenta con todas las autorizaciones y validaciones ambientales exigidas por la normativa de prevención y corrección de la contaminación del suelo del País Vasco para uso urbano residencial. Muchas gracias de antemano por su atención. Un saludo."
 },
@@ -3556,7 +3556,7 @@
 ],
 "espera_desde": null,
 "respuestas_h": [
-18.8
+18.9
 ],
 "texto": "Buenos días ruego se pasen por la calle Areitio a la altura de los contenedores mando foto para que recojan la basura gracias Ver archivo adjunto",
 "fotos": [
@@ -3582,17 +3582,17 @@
 "vecinos": [
 {
 "autor": "norma",
-"fecha": "2026-12-10T09:06:35.695736"
+"fecha": "2026-12-10T09:13:51.737949"
 }
 ],
-"espera_desde": "2026-12-10T09:06:35.695736",
+"espera_desde": "2026-12-10T09:13:51.737949",
 "respuestas_h": [],
 "texto": "Hola estaría muy bien que pondríais poner carteles las normas escritas de las paradas , ya que cosas tan lógicas como orden de llegada ... nadie las cumple . gracias de antemano"
 },
 {
 "titulo": "Convertir lonjas en viviendas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=222517&claveAsuntoGestorCom=563064&claveAreaCom=",
-"fecha": "2026-12-10T09:15:35.695736",
+"fecha": "2026-12-10T09:15:51.737949",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "A los que están en contra de convertir lonjas en viviviendas les invitaría a pasarse por Llodio o Sestao y vieran lo que han mejorado sus calles...",
@@ -3608,7 +3608,7 @@
 "vecinos": [
 {
 "autor": "I.C.S.",
-"fecha": "2026-12-10T09:09:35.695736"
+"fecha": "2026-12-10T09:13:51.737949"
 }
 ],
 "espera_desde": "2024-04-25T02:06:32",
@@ -3616,19 +3616,97 @@
 "texto": "Solicito que se permita convertir en viviendas muchas de las lonjas que llevan años y años cerradas. Esto bajaría los alquileres."
 },
 {
-"titulo": "Farolas apagadas desde hace tiempo",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390756&claveAsuntoGestorCom=828249&claveAreaCom=",
-"fecha": "2026-12-10T09:19:35.695736",
+"titulo": "Entrega obra independencia",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390775&claveAsuntoGestorCom=828272&claveAreaCom=",
+"fecha": "2026-12-10T09:26:51.737949",
 "fecha_aprox": false,
 "animo": "normal",
-"extracto": "Quería añadir información al aviso dado: se trata de todas las farolas ubicadas en la c/ Portal de Betoño, 1 en el tramo en el que se sitúa la citada...",
+"extracto": "Buenos días. Se supone que el 17 de diciembre se entrega la obra de la calle independencia, o al menos eso se dijo en prensa. La arqueta...",
+"respuesta_ayto": false,
+"tema": "Obras en vía pública",
+"area": "Espacio público",
+"autor": "K.R.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "K.R.",
+"fecha": "2026-12-10T09:24:51.737949"
+}
+],
+"espera_desde": "2026-12-10T09:24:51.737949",
+"respuestas_h": [],
+"texto": "Buenos días. Se supone que el 17 de diciembre se entrega la obra de la calle independencia, o al menos eso se dijo en prensa. La arqueta de independencia 5 suena clon-clon al paso de los autobuses. Solicito que se exija a la empresa que entregue la obra sin ruidos en la vía pública."
+},
+{
+"titulo": "Iluminación rotonda Gustavo doré",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390776&claveAsuntoGestorCom=828273&claveAreaCom=",
+"fecha": "2026-12-10T09:28:51.737949",
+"fecha_aprox": false,
+"animo": "muy_triste",
+"extracto": "En la rotonda Gustavo doré hay muchísimo tráfico. Aparte de circular muchos coches hay casa vez más bicis y peatones y falta iluminación en los...",
 "respuesta_ayto": false,
 "tema": "Alumbrado público",
 "area": "Espacio público",
-"autor": "Marilo",
+"autor": "I.I.D.",
 "ultimo_ayto": false,
-"n_comentarios": 2,
-"n_participantes": 2,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "I.I.D.",
+"fecha": "2026-12-10T09:25:51.737949"
+}
+],
+"espera_desde": "2026-12-10T09:25:51.737949",
+"respuestas_h": [],
+"texto": "En la rotonda Gustavo doré hay muchísimo tráfico. Aparte de circular muchos coches hay casa vez más bicis y peatones y falta iluminación en los numerosos pasos de peaton de esa rotonda. Creo que se deben instalar focos extra en las farolas como se ha hecho en otros puntos de la ciudad."
+},
+{
+"titulo": "Conducción brusca de algunos chóferes en los urbanos.",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390780&claveAsuntoGestorCom=828280&claveAreaCom=",
+"fecha": "2026-12-10T09:49:51.737949",
+"fecha_aprox": false,
+"animo": "alegre",
+"extracto": "Vengo a quejarme de la manera tan brusca de conducir de algunos chóferes, los frenazos bruscos y las salidas de 0 a 100 en tiempo de récord en...",
+"respuesta_ayto": false,
+"tema": "TUVISA. Autobuses urbanos",
+"area": "Movilidad y transporte",
+"autor": "A.M.E.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "A.M.E.",
+"fecha": "2026-12-10T09:47:51.737949"
+}
+],
+"espera_desde": "2026-12-10T09:47:51.737949",
+"respuestas_h": [],
+"texto": "Vengo a quejarme de la manera tan brusca de conducir de algunos chóferes, los frenazos bruscos y las salidas de 0 a 100 en tiempo de récord en Montmeló están a la orden del día, así que ayer pudimos ver los que íbamos en la línea 7, en la tarde, como un señor que iba de pie perdió el equilibrio y cayó encima de una señora que iba sentada y después quedó tendido en el pasillo y en medio de este caos la gente gritando al unísono ay ay ay ay!"
+},
+{
+"titulo": "Farolas apagadas desde hace tiempo",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390756&claveAsuntoGestorCom=828249&claveAreaCom=",
+"fecha": "2026-12-10T10:04:51.737949",
+"fecha_aprox": false,
+"animo": "alegre",
+"extracto": "Bueno pues ni tan mal, al menos la farola está, allí esperando a que alguien ponga su bombilla, en mi barrio no hay farolas y nadie habla de ello,...",
+"respuesta_ayto": false,
+"tema": "Alumbrado público",
+"area": "Espacio público",
+"autor": "A.M.E.",
+"ultimo_ayto": false,
+"n_comentarios": 3,
+"n_participantes": 3,
 "canal": "web",
 "reactivado": false,
 "vecinos": [
@@ -3638,7 +3716,11 @@
 },
 {
 "autor": "Marilo",
-"fecha": "2026-12-10T09:16:35.695736"
+"fecha": "2026-12-10T09:16:51.737949"
+},
+{
+"autor": "A.M.E.",
+"fecha": "2026-12-10T10:01:51.737949"
 }
 ],
 "espera_desde": "2026-12-09T23:48:00",
@@ -3647,5 +3729,57 @@
 "fotos": [
 "911421"
 ]
+},
+{
+"titulo": "Tranvía a las noches",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390782&claveAsuntoGestorCom=828283&claveAreaCom=",
+"fecha": "2026-12-10T10:08:51.737949",
+"fecha_aprox": false,
+"animo": "muy_triste",
+"extracto": "Dado el fracaso del proyecto de la movilidad en Vitoria se solicita la activación del tranvía los sábados a la noche y la dimisión del departamento...",
+"respuesta_ayto": false,
+"tema": "Otros movilidad y transporte",
+"area": "Movilidad y transporte",
+"autor": "D.G.G.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "D.G.G.",
+"fecha": "2026-12-10T10:06:51.737949"
+}
+],
+"espera_desde": "2026-12-10T10:06:51.737949",
+"respuestas_h": [],
+"texto": "Dado el fracaso del proyecto de la movilidad en Vitoria se solicita la activación del tranvía los sábados a la noche y la dimisión del departamento de movilidad."
+},
+{
+"titulo": "Tapa arqueta alumbrado rota",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390783&claveAsuntoGestorCom=828285&claveAreaCom=",
+"fecha": "2026-12-10T10:10:51.737949",
+"fecha_aprox": false,
+"animo": "triste",
+"extracto": "Tapa de alumbrado rota que genera un peligro grave de caída en zona peatonal",
+"respuesta_ayto": false,
+"tema": "Desperfectos en vía pública",
+"area": "Espacio público",
+"autor": "markiola",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "markiola",
+"fecha": "2026-12-10T10:07:51.737949"
+}
+],
+"espera_desde": "2026-12-10T10:07:51.737949",
+"respuestas_h": [],
+"texto": "Tapa de alumbrado rota que genera un peligro grave de caída en zona peatonal"
 }
 ]
