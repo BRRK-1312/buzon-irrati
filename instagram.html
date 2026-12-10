@@ -497,7 +497,7 @@ function draw(){mark(false);const v=$('view');v.innerHTML='';
       if(i>0&&i<S.length-1)d.insertAdjacentHTML('beforeend',`<div class="row"><button data-mv="${i-1}" data-d="-1" aria-label="Ezkerrera">←</button><button data-rm="${i-1}" aria-label="Kendu">×</button><button data-mv="${i-1}" data-d="1" aria-label="Eskuinera">→</button></div>`);
       st.append(d)});
     v.append(st);if(!car.length)v.insertAdjacentHTML('beforeend','<p class="note">Karrusela hutsik dago: gehitu mezuak zerrendako + botoiarekin.</p>')}
-  $('dl').textContent=fmt==='car'?'Guztiak ZIP-ean jaitsi':'PNG jaitsi';caption();
+  $('dl').textContent=fmt==='car'?(mobile?'Irudiak jaitsi':'Guztiak ZIP-ean jaitsi'):'PNG jaitsi';caption();
   clearTimeout(pT);pT=setTimeout(()=>{for(const s of slides())blob(render(s))},400)}
 let pT;
 $('view').onclick=e=>{const b=e.target.closest('button');if(!b)return;
@@ -526,14 +526,16 @@ function save(b,name){const a=document.createElement('a');a.href=URL.createObjec
 $('dl').onclick=async()=>{apply();const S=slides();if(!S.length)return toast('Ez dago ezer jaisteko');const N=names();
   if(fmt!=='car')return save(await blob(render(S[0])),N[0]);
   if(!car.length)return toast('Gehitu mezuak karruselera');
-  if(!window.JSZip){for(let i=0;i<S.length;i++)save(await blob(render(S[i])),N[i]);return}
+  // mugikorrean irudiak banan-banan (ZIPa ez da erosoa telefonoan): galeriatik igo daitezke Instagramera
+  if(!window.JSZip||mobile){for(let i=0;i<S.length;i++){save(await blob(render(S[i])),N[i]);await new Promise(r=>setTimeout(r,400))}toast(`${S.length} irudi jaitsita`);return}
   const z=new JSZip();for(let i=0;i<S.length;i++)z.file(N[i],await blob(render(S[i])));z.file('oina.txt',$('cap').value);
   save(await z.generateAsync({type:'blob'}),`${carWeeks()[0]||'buzoia'}-karrusela.zip`)};
 // benetako PNG txiki batekin egiaztatu (fitxategi hutsa ukatzen dute zenbait nabigatzailek)
 const PNG1=Uint8Array.from(atob('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=='),c=>c.charCodeAt(0));
 let canFiles=false;try{canFiles=!!(navigator.share&&navigator.canShare&&navigator.canShare({files:[new File([PNG1],'a.png',{type:'image/png'})]}))}catch(e){}
+const mobile=matchMedia('(pointer:coarse)').matches;
 $('share').hidden=!canFiles;
-if(!canFiles&&matchMedia('(pointer:coarse)').matches){$('shareNote').textContent='Nabigatzaile honek ezin ditu irudiak partekatu. Partekatzeko, ireki orri hau Chrome-n (Android) edo Safari-n (iPhone), ez Instagram edo WhatsApp barruan.';$('shareNote').hidden=false}
+if(!canFiles&&mobile){$('shareNote').textContent=/Firefox/.test(navigator.userAgent)?'Android-eko Firefoxek ez du irudiak partekatzen uzten. Jaitsi irudiak eta igo Instagramera galeriatik, edo ireki orri hau Chrome-n zuzenean partekatzeko.':'Nabigatzaile honek ezin ditu irudiak partekatu. Jaitsi irudiak eta igo galeriatik, edo ireki orri hau Chrome-n (Android) edo Safari-n (iPhone).';$('shareNote').hidden=false}
 else $('shareNote').hidden=!canFiles;
 // ukitu ondoren berehala partekatu: irudiak aurrez prestatuta daude eta oina testu gisa doa
 $('share').onclick=async()=>{apply();const S=slides();if(!S.length)return;const N=names();
