@@ -4858,12 +4858,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "F.M.",
-"fecha": "2026-12-02T19:38:38"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 12.6
@@ -4912,15 +4907,9 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.M.G.",
-"fecha": "2026-12-02T19:55:27"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
-61.1,
 12.6
 ],
 "texto": "Informo de un par de farolas fundidas, ubicadas en: - Paseo de la Universidad, entre el centro educativo NClic School y la Facultad de Farmacia-paso de cebra hacia la estación de tren, en la acera de la Universidad. - Calle Justo Vélez de Elorriaga, entre la Facultad de Farmacia y la Facultad de Letras, cerca del Paseo de la Universidad. Gracias por su revisión y reparación."
@@ -4941,12 +4930,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.M.G.",
-"fecha": "2026-12-02T19:53:13"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 12.7
@@ -5208,12 +5192,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "L.B.R.",
-"fecha": "2026-12-02T20:16:23"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 14.2
@@ -5237,10 +5216,6 @@
 "canal": "web",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "X.A.Z.",
-"fecha": "2026-12-02T22:41:59"
-},
 {
 "autor": "R.D.A.",
 "fecha": "2026-12-03T09:05:13"
@@ -5271,14 +5246,6 @@
 "canal": "web",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "A.R.",
-"fecha": "2026-12-02T21:43:07"
-},
-{
-"autor": "Verguenza",
-"fecha": "2026-12-02T22:32:10"
-},
 {
 "autor": "M.....",
 "fecha": "2026-12-03T10:36:05"
@@ -5356,12 +5323,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "K.R.",
-"fecha": "2026-12-02T15:28:41"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 19.8
@@ -5387,12 +5349,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Suciedad",
-"fecha": "2026-12-02T15:29:32"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 19.8
@@ -5418,12 +5375,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Hojas",
-"fecha": "2026-12-02T15:36:31"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 19.8
@@ -5503,12 +5455,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "G.G.",
-"fecha": "2026-12-02T18:46:43"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 16.8
@@ -5557,12 +5504,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.Z.P.",
-"fecha": "2026-12-02T15:38:55"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 20.0
@@ -5662,12 +5604,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "A.U.G.",
-"fecha": "2026-12-02T18:58:22"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 17.1
@@ -5690,12 +5627,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "A.E.R.",
-"fecha": "2026-12-02T22:42:14"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 13.5
@@ -5718,12 +5650,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.P.",
-"fecha": "2026-12-02T23:44:19"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 12.6
@@ -6583,9 +6510,7 @@
 }
 ],
 "espera_desde": "2026-12-04T08:40:45",
-"respuestas_h": [
-48.4
-],
+"respuestas_h": [],
 "texto": "EPEari dagozkion deialdien postontzia 22-24 7 / Buzón de las convocatorias correspondientes a la OPE22-24"
 },
 {
@@ -6778,12 +6703,7 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "o.s.b",
-"fecha": "2026-12-02T14:05:04"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 43.6
@@ -7143,14 +7063,6 @@
 "canal": "web",
 "reactivado": true,
 "vecinos": [
-{
-"autor": "L.",
-"fecha": "2026-12-02T20:11:27"
-},
-{
-"autor": "P.R.",
-"fecha": "2026-12-02T23:29:37"
-},
 {
 "autor": "L",
 "fecha": "2026-12-04T14:05:48"
@@ -7658,10 +7570,6 @@
 "canal": "web",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "A.R.S.",
-"fecha": "2026-12-02T00:59:48"
-},
 {
 "autor": "D.F.F.",
 "fecha": "2026-12-04T15:11:08"
