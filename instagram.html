@@ -497,7 +497,9 @@ function draw(){mark(false);const v=$('view');v.innerHTML='';
       if(i>0&&i<S.length-1)d.insertAdjacentHTML('beforeend',`<div class="row"><button data-mv="${i-1}" data-d="-1" aria-label="Ezkerrera">←</button><button data-rm="${i-1}" aria-label="Kendu">×</button><button data-mv="${i-1}" data-d="1" aria-label="Eskuinera">→</button></div>`);
       st.append(d)});
     v.append(st);if(!car.length)v.insertAdjacentHTML('beforeend','<p class="note">Karrusela hutsik dago: gehitu mezuak zerrendako + botoiarekin.</p>')}
-  $('dl').textContent=fmt==='car'?'Guztiak ZIP-ean jaitsi':'PNG jaitsi';caption()}
+  $('dl').textContent=fmt==='car'?'Guztiak ZIP-ean jaitsi':'PNG jaitsi';caption();
+  clearTimeout(pT);pT=setTimeout(()=>{for(const s of slides())blob(render(s))},400)}
+let pT;
 $('view').onclick=e=>{const b=e.target.closest('button');if(!b)return;
   if(b.dataset.rm){car.splice(+b.dataset.rm,1);autoSub()}else if(b.dataset.mv){const i=+b.dataset.mv,j=i+ +b.dataset.d;if(j<0||j>=car.length)return;[car[i],car[j]]=[car[j],car[i]]}
   renderList();draw()};
@@ -516,7 +518,8 @@ function caption(){if(capDirty&&document.activeElement===$('cap'))return;capDirt
   $('cap').value=t}
 
 // ---------- jaitsi / partekatu / kopiatu ----------
-const blob=c=>new Promise(r=>c.toBlob(r,'image/png'));
+// txartel bakoitzaren PNGa behin sortu eta gorde (txartelak ez dira aldatzen marraztu ondoren)
+const blobC=new WeakMap();const blob=c=>{if(!blobC.has(c))blobC.set(c,new Promise(r=>c.toBlob(r,'image/png')));return blobC.get(c)};
 const slug=s=>(s||'buzoia').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40);
 function names(){return fmt==='car'?slides().map((s,i)=>`${carWeeks()[0]||'buzoia'}-karrusela-${String(i+1).padStart(2,'0')}.png`):[`${fmt==='story'?'istorioa':'post'}-${slug(cur&&tit(cur))}.png`]}
 function save(b,name){const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
@@ -526,12 +529,16 @@ $('dl').onclick=async()=>{apply();const S=slides();if(!S.length)return toast('Ez
   if(!window.JSZip){for(let i=0;i<S.length;i++)save(await blob(render(S[i])),N[i]);return}
   const z=new JSZip();for(let i=0;i<S.length;i++)z.file(N[i],await blob(render(S[i])));z.file('oina.txt',$('cap').value);
   save(await z.generateAsync({type:'blob'}),`${carWeeks()[0]||'buzoia'}-karrusela.zip`)};
-const canShare=!!(navigator.canShare&&navigator.canShare({files:[new File([''],'a.png',{type:'image/png'})]}));
-$('share').hidden=$('shareNote').hidden=!canShare;
+// benetako PNG txiki batekin egiaztatu (fitxategi hutsa ukatzen dute zenbait nabigatzailek)
+const PNG1=Uint8Array.from(atob('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=='),c=>c.charCodeAt(0));
+let canFiles=false;try{canFiles=!!(navigator.share&&navigator.canShare&&navigator.canShare({files:[new File([PNG1],'a.png',{type:'image/png'})]}))}catch(e){}
+$('share').hidden=!canFiles;
+if(!canFiles&&matchMedia('(pointer:coarse)').matches){$('shareNote').textContent='Nabigatzaile honek ezin ditu irudiak partekatu. Partekatzeko, ireki orri hau Chrome-n (Android) edo Safari-n (iPhone), ez Instagram edo WhatsApp barruan.';$('shareNote').hidden=false}
+else $('shareNote').hidden=!canFiles;
+// ukitu ondoren berehala partekatu: irudiak aurrez prestatuta daude eta oina testu gisa doa
 $('share').onclick=async()=>{apply();const S=slides();if(!S.length)return;const N=names();
-  const files=[];for(let i=0;i<S.length;i++)files.push(new File([await blob(render(S[i]))],N[i],{type:'image/png'}));
-  try{await navigator.clipboard.writeText($('cap').value);toast('Oina kopiatuta: itsatsi Instagramen')}catch(e){}
-  try{await navigator.share({files})}catch(e){}};
+  const bl=await Promise.all(S.map(s=>blob(render(s))));const files=bl.map((b,i)=>new File([b],N[i],{type:'image/png'}));
+  try{await navigator.share({files,text:$('cap').value})}catch(e){if(e.name!=='AbortError')toast('Ezin izan da partekatu: jaitsi irudiak')}};
 $('copy').onclick=async()=>{apply();try{await navigator.clipboard.writeText($('cap').value);toast('Kopiatuta!')}catch(e){$('cap').select();toast('Hautatu eta kopiatu eskuz')}};
 let tt;function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2200)}
 
