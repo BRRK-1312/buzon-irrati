@@ -7068,9 +7068,10 @@
 "fecha": "2026-12-04T14:05:48"
 }
 ],
-"espera_desde": "2026-12-04T14:05:48",
+"espera_desde": null,
 "respuestas_h": [
-38.6
+38.6,
+141.0
 ],
 "texto": "Me dirijo directamente al teléfono de atención al ciudadano del 010 del Ayuntamiento. He descubierto al recibir la factura de teléfono que llamar a este teléfono supone un coste extra de un euro y pico por cada llamada que he realizado (6 llamadas en mi caso), lo cual me parece una vergüenza siendo ciudadana de Vitoria llamando desde Vitoria a un teléfono de Vitoria que debería ser hasta gratuito."
 },
@@ -8652,8 +8653,10 @@
 "fecha": "2026-12-06T19:32:59"
 }
 ],
-"espera_desde": "2026-12-06T19:32:59",
-"respuestas_h": [],
+"espera_desde": null,
+"respuestas_h": [
+87.6
+],
 "texto": "Últimamente no carga bien el GEO Vitoria"
 },
 {
