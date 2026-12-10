@@ -413,7 +413,7 @@ function statusTxt(it){return stampText(it)}
 function comment(x,W,H,it,o={}){dark(x,W,H);collage(x,W,H,(it.tema||'').toUpperCase().split(/\s+/).filter(w=>w.length>3));const M=64,story=H>1600,im=imgs.get(it.url),yr=(it.fecha||'2026').slice(0,4);
   const top=story?120:52,bot=story?H-240:H-150;frame(x,W,H,top,bot);
   let y=top+(story?170:130);
-  const hero=!o.page;if(hero)lay(x,W,H,g=>pix(g,'Buzoia',W/2+150,y+40,story?230:190,K.red,7,-.07));
+  const hero=!o.page;if(hero)lay(x,W,H,g=>pix(g,'Buzoia',W/2+150,y+40,story?230:190,K.red,5,-.07));
   const T=fitText(x,tit(it).toLowerCase(),W-2*M,story?300:210,story?104:94,50,900,.95,G);
   const ty0=y+(hero?90:0),TL=T.L.slice(0,3);band(x,M-40,ty0-24,W-2*M+80,TL.length*T.s*.95+110,rnd(-.02,.02));
   ghost(x,W,H,(g,c)=>{g.fillStyle=c;g.textBaseline='top';TL.forEach((l,i)=>{g.save();g.translate(M,ty0+i*T.s*.95);g.rotate(rnd(-.012,.012));g.font=`900 ${T.s}px ${G}`;g.fillText(l,0,0);g.restore()})});
@@ -426,7 +426,11 @@ function comment(x,W,H,it,o={}){dark(x,W,H);collage(x,W,H,(it.tema||'').toUpperC
   const P=fitText(x,txt(it),W-2*M-110,bh-40,story?54:46,24,500,1.28,G);
   const th=P.L.length*P.s*P.lh,ty=y+20+Math.max(0,(bh-40-th)/2);
   const ink=document.createElement('canvas');ink.width=W;ink.height=H;
-  lay(ink.getContext('2d'),W,H,g=>{pix(g,'“',M+38,ty+40,230,K.red,6);g.fillStyle='#111';g.textBaseline='top';P.L.forEach((l,i)=>{g.font=`600 ${P.s}px ${G}`;g.fillText(l,M+90,ty+i*P.s*P.lh)})},700);
+  lay(ink.getContext('2d'),W,H,g=>{g.fillStyle='#111';g.textBaseline='top';P.L.forEach((l,i)=>{g.font=`600 ${P.s}px ${G}`;g.fillText(l,M+90,ty+i*P.s*P.lh)});
+    // komatxoak: irekitzekoa lehen lerroaren aurrean, ixtekoa azken hitzaren ondoren
+    const qs=P.s*2.1,ll=P.L.length-1;g.font=`600 ${P.s}px ${G}`;let qx=M+90+g.measureText(P.L[ll]).width+P.s*.12,qy=ty+ll*P.s*P.lh;
+    g.font=`900 ${qs}px ${G}`;const qw=g.measureText('”').width;if(qx+qw>W-M-10){qx=M+90;qy+=P.s*P.lh}
+    g.fillStyle=K.red;g.textAlign='right';g.fillText('“',M+82,ty-qs*.12);g.textAlign='left';g.fillText('”',qx,qy-qs*.12)},700);
   piece(x,W/2,cy0,W-2*M+40,bh+30,rnd(-.012,.012),'#efe9dc',g=>{g.save();g.globalAlpha=.94;g.drawImage(ink,-W/2,-cy0);g.restore()});
   if(st)poster(x,st,W-M-125,sy0+50,story);
   footer(x,W,H,bot);
