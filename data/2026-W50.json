@@ -2693,8 +2693,10 @@
 "fecha": "2026-12-09T14:18:00"
 }
 ],
-"espera_desde": "2026-12-09T14:18:00",
-"respuestas_h": [],
+"espera_desde": null,
+"respuestas_h": [
+18.8
+],
 "texto": "Buenos días ruego se pasen por la calle Areitio a la altura de los contenedores mando foto para que recojan la basura gracias Ver archivo adjunto",
 "fotos": [
 "911371"
@@ -3268,9 +3270,35 @@
 ]
 },
 {
+"titulo": "Escasez grave de estacionamiento para residentes",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390757&claveAsuntoGestorCom=828250&claveAreaCom=",
+"fecha": "2026-12-10T07:05:40.130914",
+"fecha_aprox": true,
+"animo": "muy_triste",
+"extracto": "Como residente del Casco Viejo con distintivo de la Zona 0 en vigor, quiero trasladar mi queja por la grave escasez de aparcamiento en el barrio y...",
+"respuesta_ayto": false,
+"tema": "Coches y aparcamiento",
+"area": "Movilidad y transporte",
+"autor": "M.C.C.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "M.C.C.",
+"fecha": "2026-12-10T07:05:40.130914"
+}
+],
+"espera_desde": "2026-12-10T07:05:40.130914",
+"respuestas_h": [],
+"texto": "Como residente del Casco Viejo con distintivo de la Zona 0 en vigor, quiero trasladar mi queja por la grave escasez de aparcamiento en el barrio y sus alrededores. Tras las últimas obras y cambios en la regulación de la OTA, el número de distintivos emitidos supera ampliamente las plazas disponibles, lo que me obliga a invertir más de cuarenta minutos diarios para estacionar. Solicito al Ayuntamiento que revise la capacidad real de la zona y adopte medidas urgentes para garantizar el derecho al estacionamiento de los vecinos."
+},
+{
 "titulo": "Solicitud de mejora de la iluminación pública",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390754&claveAsuntoGestorCom=828247&claveAreaCom=",
-"fecha": "2026-12-10T07:59:12.575482",
+"fecha": "2026-12-10T08:05:40.130914",
 "fecha_aprox": true,
 "animo": "alegre",
 "extracto": "La instalación de alumbrado público de la ciudad de Vitoria-Gasteiz, responde por norma general, pueden darse excepciones por averías o antigüedad",
@@ -3291,14 +3319,14 @@
 ],
 "espera_desde": null,
 "respuestas_h": [
-10.3
+10.4
 ],
 "texto": "Quisiera trasladar al Ayuntamiento mi preocupación por la escasa iluminación que presenta Vitoria-Gasteiz en numerosas zonas de la ciudad. Son frecuentes las quejas vecinales por farolas fundidas o averiadas, pero considero que el problema va mucho más allá del mantenimiento puntual del alumbrado. Existe una falta generalizada de intensidad lumínica en muchas calles y espacios públicos que genera una sensación de oscuridad e inseguridad, tanto en el centro como en los barrios periféricos. Zabalgana es un ejemplo de ello. La iluminación de una ciudad no debería limitarse a garantizar que las farolas estén encendidas. Debe proporcionar una visibilidad adecuada, transmitir seguridad a quienes pasean por sus calles y contribuir a crear espacios públicos agradables y acogedores. Es difícil entender que una ciudad como Vitoria-Gasteiz presente en tantas zonas una iluminación tan pobre, especialmente cuando basta con visitar otras ciudades para comprobar cómo, además de utilizar sistemas de alumbrado más eficientes y con mayor capacidad lumínica, se cuida también la iluminación ornamental de edificios públicos, monumentos y espacios emblemáticos. Es una pena pasear por nuestra ciudad y encontrarse con calles y edificios prácticamente a oscuras, desaprovechando además el potencial estético y patrimonial que tenemos. Quisiera hacer una mención especial a la Catedral nueva, un edificio emblemático de Vitoria-Gasteiz que carece de una iluminación exterior que permita poner en valor su arquitectura junto con sus vidrieras. En otras ciudades, los edificios patrimoniales son auténticos protagonistas de la iluminación nocturna, se realzan y se convierten en parte de la identidad de la ciudad. No se entiende que un monumento de esta relevancia no reciba la atención que merece, tanto desde el punto de vista de su puesta en valor como de su conservacion. Vitoria-Gasteiz merece ser una ciudad bien iluminada, segura y atractiva también por la noche. La iluminación no es un lujo ni un mero elemento decorativo: es una inversión en seguridad, bienestar, patrimonio y calidad de vida para sus ciudadanos. Espero que esta sugerencia sea tenida en cuenta y se traduzca en alguna revisión por parte del ayuntamiento."
 },
 {
 "titulo": "Farolas fundidas junto al Hospital Txagorritxu",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390308&claveAsuntoGestorCom=827599&claveAreaCom=",
-"fecha": "2026-12-10T07:59:12.575482",
+"fecha": "2026-12-10T08:05:40.130914",
 "fecha_aprox": true,
 "animo": "alegre",
 "extracto": "Agradecemos su interés y colaboración en este Buzón ciudadano, es de gran utilidad para la mejora de la gestión de asuntos relacionados con la",
@@ -3320,40 +3348,14 @@
 "espera_desde": null,
 "respuestas_h": [
 160.6,
-8.6
+8.7
 ],
 "texto": "Informo de un par de farolas fundidas en la calle peatonal Sebastián Hurtado de Corcuera, que va de C/ José Antxotegi a C/Pablo Neruda, entre el Hospital y las oficinas de Lanbide. Están ubicadas a la altura del nuevo edificio acristalado de Urgencias. Ruego su revisión y reparación. Gracias."
 },
 {
-"titulo": "Escasez grave de estacionamiento para residentes",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390757&claveAsuntoGestorCom=828250&claveAreaCom=",
-"fecha": "2026-12-10T07:59:12.575482",
-"fecha_aprox": true,
-"animo": "muy_triste",
-"extracto": "Como residente del Casco Viejo con distintivo de la Zona 0 en vigor, quiero trasladar mi queja por la grave escasez de aparcamiento en el barrio y...",
-"respuesta_ayto": false,
-"tema": "Coches y aparcamiento",
-"area": "Movilidad y transporte",
-"autor": "M.C.C.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "M.C.C.",
-"fecha": "2026-12-10T06:59:12.575482"
-}
-],
-"espera_desde": "2026-12-10T06:59:12.575482",
-"respuestas_h": [],
-"texto": "Como residente del Casco Viejo con distintivo de la Zona 0 en vigor, quiero trasladar mi queja por la grave escasez de aparcamiento en el barrio y sus alrededores. Tras las últimas obras y cambios en la regulación de la OTA, el número de distintivos emitidos supera ampliamente las plazas disponibles, lo que me obliga a invertir más de cuarenta minutos diarios para estacionar. Solicito al Ayuntamiento que revise la capacidad real de la zona y adopte medidas urgentes para garantizar el derecho al estacionamiento de los vecinos."
-},
-{
 "titulo": "Farola sin luz",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390759&claveAsuntoGestorCom=828252&claveAreaCom=",
-"fecha": "2026-12-10T07:59:12.575482",
+"fecha": "2026-12-10T08:05:40.130914",
 "fecha_aprox": true,
 "animo": "muy_triste",
 "extracto": "En la calle mariturri a la altura 66 hay una farola que carece de luz. No tiene ni tan siquiera la pieza para iluminar. Hace meses le dieron un golpe...",
@@ -3369,17 +3371,17 @@
 "vecinos": [
 {
 "autor": "I.I.D.",
-"fecha": "2026-12-10T07:59:12.575482"
+"fecha": "2026-12-10T08:05:40.130914"
 }
 ],
-"espera_desde": "2026-12-10T07:59:12.575482",
+"espera_desde": "2026-12-10T08:05:40.130914",
 "respuestas_h": [],
 "texto": "En la calle mariturri a la altura 66 hay una farola que carece de luz. No tiene ni tan siquiera la pieza para iluminar. Hace meses le dieron un golpe y se torció y sigue sin tener una nueva luz. Espero que aunque no se arregle ahora, se instale una nueva con la mejora a LED que está proyectada en esa calle."
 },
 {
 "titulo": "Farola fundida",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390758&claveAsuntoGestorCom=828251&claveAreaCom=",
-"fecha": "2026-12-10T07:59:12.575482",
+"fecha": "2026-12-10T08:05:40.130914",
 "fecha_aprox": true,
 "animo": "muy_triste",
 "extracto": "En la calle océano Atlántico hay varias farolas que no funcionan en una de las aceras.",
@@ -3395,17 +3397,17 @@
 "vecinos": [
 {
 "autor": "I.I.D.",
-"fecha": "2026-12-10T07:59:12.575482"
+"fecha": "2026-12-10T08:05:40.130914"
 }
 ],
-"espera_desde": "2026-12-10T07:59:12.575482",
+"espera_desde": "2026-12-10T08:05:40.130914",
 "respuestas_h": [],
 "texto": "En la calle océano Atlántico hay varias farolas que no funcionan en una de las aceras."
 },
 {
 "titulo": "Ostalaritzako komunak",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=379082&claveAsuntoGestorCom=812159&claveAreaCom=",
-"fecha": "2026-12-10T07:59:12.575482",
+"fecha": "2026-12-10T08:05:40.130914",
 "fecha_aprox": true,
 "animo": "muy_triste",
 "extracto": "4 hilabete daramatzat galdera errez honentzako erantzun baten zain. Jakin nahi nuke ea Aihotz plazako tabernek eta jatetxeek zabalik...",
@@ -3421,7 +3423,7 @@
 "vecinos": [
 {
 "autor": "J.L.A.",
-"fecha": "2026-12-10T07:59:12.575482"
+"fecha": "2026-12-10T08:05:40.130914"
 }
 ],
 "espera_desde": "2026-08-10T14:47:01",
@@ -3431,7 +3433,7 @@
 {
 "titulo": "¿A cuántos vecinos más les han cerrado o eliminado sus quejas en el Buzón Ciudadano?",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390373&claveAsuntoGestorCom=827702&claveAreaCom=",
-"fecha": "2026-12-10T08:13:12.575482",
+"fecha": "2026-12-10T08:12:40.130914",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Todas no son tenidas en cuenta solo las que os interesan. a vosotros que os erigis en dueños y señores de quien tiene que tener una respuesta en este... Con miedo a ser",
@@ -3463,10 +3465,10 @@
 },
 {
 "autor": "Con miedo a ser atropellado",
-"fecha": "2026-12-10T08:10:12.575482"
+"fecha": "2026-12-10T08:09:40.130914"
 }
 ],
-"espera_desde": "2026-12-10T08:10:12.575482",
+"espera_desde": "2026-12-10T08:09:40.130914",
 "respuestas_h": [
 162.8
 ],
@@ -3475,7 +3477,7 @@
 {
 "titulo": "Pivote sin uso ni sentido",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390761&claveAsuntoGestorCom=828254&claveAreaCom=",
-"fecha": "2026-12-10T08:13:12.575482",
+"fecha": "2026-12-10T08:13:40.130914",
 "fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Agradecemos su colaboración, y le informamos que personal encargado del mantenimiento del mobiliario urbano acudirá al lugar indicado para",
@@ -3491,19 +3493,19 @@
 "vecinos": [
 {
 "autor": "IUO",
-"fecha": "2026-12-10T08:00:12.575482"
+"fecha": "2026-12-10T08:05:40.130914"
 }
 ],
 "espera_desde": null,
 "respuestas_h": [
-0.2
+0.1
 ],
 "texto": "Tras la nueva ubicación de la isla de contenedores de basura a la acera contaría,en Avenida Judimendi 22,se ha quedado el pivote que la delimitaba sin quitar. Ruego se retire. Ver archivo adjunto"
 },
 {
 "titulo": "Gafas con retrovisores",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=383153&claveAsuntoGestorCom=817315&claveAreaCom=",
-"fecha": "2026-12-10T08:16:12.575482",
+"fecha": "2026-12-10T08:15:40.130914",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Pues nada otro día más sin obtener respuesta de los bien agradecidos trabajadores de este buzón igual planteo mal la pregunta se la vuelvo. a... Con miedo a ser",
@@ -3527,7 +3529,7 @@
 },
 {
 "autor": "Con miedo a ser atropellado",
-"fecha": "2026-12-10T08:14:12.575482"
+"fecha": "2026-12-10T08:13:40.130914"
 }
 ],
 "espera_desde": "2026-09-18T09:30:17",
@@ -3537,7 +3539,7 @@
 {
 "titulo": "Isla de contenedores a rebosar",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390741&claveAsuntoGestorCom=828234&claveAreaCom=",
-"fecha": "2026-12-10T08:46:12.575482",
+"fecha": "2026-12-10T08:46:40.130914",
 "fecha_aprox": false,
 "animo": "alegre",
 "extracto": "pasamos aviso a la empresa para que acuda a vaciar los",
@@ -3565,7 +3567,7 @@
 {
 "titulo": "Información ambiental",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390627&claveAsuntoGestorCom=828018&claveAreaCom=",
-"fecha": "2026-12-10T08:49:12.575482",
+"fecha": "2026-12-10T08:48:40.130914",
 "fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Respondiendo a su consulta, le informamos de que debe presentar su petición a través",
