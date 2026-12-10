@@ -245,7 +245,8 @@ function pick(it){cur=it;
   $('stamp').value=ed(it).stamp||'auto'; $('stampTxt').value=ed(it).stampTxt||''; $('stampTxt').hidden=$('stamp').value!=='custom';
   renderList(); draw();
 }
-function setEdit(k,v){if(!cur)return;edits[cur.url]={...ed(cur),[k]:v};saveEdits();draw();renderListSoon()}
+let dT;const drawSoon=()=>{clearTimeout(dT);dT=setTimeout(draw,180)};
+function setEdit(k,v){if(!cur)return;edits[cur.url]={...ed(cur),[k]:v};saveEdits();drawSoon();renderListSoon()}
 let lt;const renderListSoon=()=>{clearTimeout(lt);lt=setTimeout(renderList,400)};
 $('eTit').oninput=e=>setEdit('titulo',e.target.value);
 $('eTxt').oninput=e=>setEdit('texto',e.target.value);
@@ -261,9 +262,9 @@ $('img').onchange=e=>{addImg(e.target.files[0]);e.target.value=''};
 $('imgDel').onclick=()=>{if(!cur)return;imgs.delete(cur.url);noAuto.add(cur.url);$('imgDel').hidden=true;draw()};
 document.addEventListener('paste',e=>{const f=[...(e.clipboardData?.files||[])].find(f=>f.type.startsWith('image/'));if(f){e.preventDefault();addImg(f)}});
 $('reset').onclick=()=>{if(!cur)return;delete edits[cur.url];saveEdits();pick(cur)};
-$('cTit').oninput=$('cDesc').oninput=$('dA').oninput=$('dB').oninput=()=>draw();
+$('cTit').oninput=$('cDesc').oninput=$('dA').oninput=$('dB').oninput=()=>drawSoon();
 $('dClr').onclick=()=>{$('dA').value=$('dB').value='';draw()};
-$('cSub').oninput=()=>{subEdited=true;draw()};
+$('cSub').oninput=()=>{subEdited=true;drawSoon()};
 const carWeeks=()=>{const w=[...new Set(car.map(it=>isoWeek(new Date(it.fecha))))].sort();return w.length?w:(weekId?[weekId]:[])};
 function spanLabel(){let p=$('dA').value,q=$('dB').value||p;p=p||q;
   if(p){if(p>q)[p,q]=[q,p];return rangeLabel(new Date(p+'T00:00:00Z'),new Date(q+'T00:00:00Z'))}
@@ -298,9 +299,14 @@ function dark(x,W,H){x.fillStyle=K.bg;x.fillRect(0,0,W,H);
   if(!dgr){dgr=document.createElement('canvas');dgr.width=dgr.height=256;const g=dgr.getContext('2d');
     for(let i=0;i<3200;i++){g.fillStyle=`rgba(255,248,230,${Math.random()*.07})`;g.fillRect(Math.random()*256,Math.random()*256,Math.random()*2+.5,Math.random()*2+.5)}}
   x.fillStyle=x.createPattern(dgr,'repeat');x.fillRect(0,0,W,H)}
-function rough(c,k=140){const s=c.getContext('2d');s.globalCompositeOperation='destination-out';
-  for(let i=0;i<c.width*c.height/k;i++){s.fillStyle=`rgba(0,0,0,${rng()*.85})`;s.fillRect(rng()*c.width,rng()*c.height,rng()*2.5+.5,rng()*2.5+.5)}}
-function lay(x,W,H,fn,k=140){const c=document.createElement('canvas');c.width=W;c.height=H;fn(c.getContext('2d'));rough(c,k);x.drawImage(c,0,0)}
+// higadura: dentsitate bakoitzeko lauza bat behin kalkulatu eta patroi gisa erabili (lehen milaka laukitxo banan-banan)
+const holes={};function holeTile(k){if(holes[k])return holes[k];const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d');
+  for(let i=0;i<65536/k;i++){g.fillStyle=`rgba(0,0,0,${Math.random()*.85})`;g.fillRect(Math.random()*256,Math.random()*256,Math.random()*2.5+.5,Math.random()*2.5+.5)}return holes[k]=c}
+function rough(c,k=140){const s=c.getContext('2d');s.save();s.globalCompositeOperation='destination-out';s.fillStyle=s.createPattern(holeTile(k),'repeat');
+  s.translate(-rng()*256,-rng()*256);s.fillRect(0,0,c.width+256,c.height+256);s.restore()}
+const scr={};function lay(x,W,H,fn,k=140){const key=W+'x'+H;let c=scr[key];if(!c){c=scr[key]=document.createElement('canvas');c.width=W;c.height=H}
+  const g=c.getContext('2d');g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over';g.clearRect(0,0,W,H);
+  g.save();fn(g);g.restore();rough(c,k);x.drawImage(c,0,0)}
 let _s=1;const rng=()=>{_s|=0;_s=_s+0x6D2B79F5|0;let t=Math.imul(_s^_s>>>15,1|_s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const seed=k=>{let h=2166136261;for(const c of String(k))h=Math.imul(h^c.charCodeAt(0),16777619);_s=h};
 const rnd=(a,b)=>a+rng()*(b-a);
@@ -369,7 +375,7 @@ function ghost(x,W,H,fn){lay(x,W,H,g=>{g.translate(rnd(4,8),rnd(3,6));fn(g,K.red
 function micro(x,lines,X,Y,align='left',col=K.ink,size=19){x.font=`800 ${size}px ${G}`;x.fillStyle=col;x.textBaseline='top';x.textAlign=align;
   lines.forEach((l,i)=>x.fillText(String(l).toUpperCase(),X,Y+i*size*1.12));x.textAlign='left'}
 function heavy(x,t,X,Y,size,col,align='left'){x.font=`900 ${size}px ${G}`;x.fillStyle=col;x.textBaseline='top';x.textAlign=align;x.fillText(t,X,Y);x.textAlign='left'}
-function pix(x,t,cx,cy,size,col,px=7,rot=0){const fs=size/px,S=4,g0=document.createElement('canvas').getContext('2d');
+const pixC={};function pix(x,t,cx,cy,size,col,px=7,rot=0){const pk=[t,size,col,px].join('|');if(pixC[pk])return pixDraw(x,pixC[pk],cx,cy,px,rot);const fs=size/px,S=4,g0=document.createElement('canvas').getContext('2d');
   g0.font=`400 ${fs}px ${SC}`;const w=Math.ceil(g0.measureText(t).width+fs*.8),h=Math.ceil(fs*1.7);
   // 4x handiago marraztu, trazua loditu eta gelaxka bakoitzaren estaldura neurtu: nabigatzailearen leuntzearen menpe ez egoteko
   const b=document.createElement('canvas');b.width=w*S;b.height=h*S;const q=b.getContext('2d');
@@ -379,27 +385,29 @@ function pix(x,t,cx,cy,size,col,px=7,rot=0){const fs=size/px,S=4,g0=document.cre
   const [r,gg,bb]=[1,3,5].map(k=>parseInt(col.slice(k,k+2),16));
   for(let y=0;y<h;y++)for(let xx=0;xx<w;xx++){let c=0;for(let v=0;v<S;v++)for(let u=0;u<S;u++)c+=A[((y*S+v)*w*S+xx*S+u)*4+3];
     const i=(y*w+xx)*4;a[i]=r;a[i+1]=gg;a[i+2]=bb;a[i+3]=c/(S*S*255)>.3?255:0}
-  g.putImageData(d,0,0);
-  x.save();x.imageSmoothingEnabled=false;x.translate(cx,cy);x.rotate(rot);x.drawImage(s,-w*px/2,-h*px/2,w*px,h*px);x.restore()}
-function duo(x,im,X,Y,w,h){const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');
+  g.putImageData(d,0,0);pixDraw(x,pixC[pk]=s,cx,cy,px,rot)}
+function pixDraw(x,s,cx,cy,px,rot){const w=s.width,h=s.height;x.save();x.imageSmoothingEnabled=false;x.translate(cx,cy);x.rotate(rot);x.drawImage(s,-w*px/2,-h*px/2,w*px,h*px);x.restore()}
+const duoC=new WeakMap();function duo(x,im,X,Y,w,h){let dm=duoC.get(im);if(!dm)duoC.set(im,dm={});let m=dm[w+'x'+h];
+  if(!m){m=dm[w+'x'+h]=duoMake(im,w,h)}
+  x.save();x.translate(X+w/2,Y+h/2);x.rotate(rnd(-.02,.02));x.drawImage(m,-w/2,-h/2);
+  x.fillStyle='rgba(200,195,180,.55)';[[-w/2+30,-h/2,-.6],[w/2-30,h/2,-.6]].forEach(([tx,ty,r])=>{x.save();x.translate(tx,ty);x.rotate(r);x.fillRect(-60,-17,120,34);x.restore()});
+  x.restore()}
+function duoMake(im,w,h){const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');
   const sc=Math.max(w/im.width,h/im.height),sw=w/sc,sh=h/sc;g.drawImage(im,(im.width-sw)/2,(im.height-sh)/2,sw,sh,0,0,w,h);
   // fotokopia koloretan: kontrastea, saturazioa, tonu gutxi, toner-hautsa, kolore-desplazamendua eta marrak
   const s0=g.getImageData(0,0,w,h).data,d=g.createImageData(w,h),a=d.data,lv=4,P=[239,233,220],col=new Float32Array(w);
   for(let xx=0;xx<w;xx++)col[xx]=Math.random()<.006?-(20+Math.random()*30):0;
   for(let y=0;y<h;y++)for(let xx=0;xx<w;xx++){const i=(y*w+xx)*4,ir=(y*w+Math.max(0,xx-3))*4;
     const r=s0[ir],gg=s0[i+1],b=s0[i+2],L=r*.3+gg*.59+b*.11,n=(Math.random()-.5)*38+col[xx];
-    let v=[r,gg,b].map(c=>{c=L+(c-L)*1.6;c=(c-128)*1.5+138+n;return Math.round(Math.min(255,Math.max(0,c))/255*lv)/lv*255});
-    if(L+n>190)v=P.slice();else if(L+n<60)v=v.map(c=>c*.15);
-    if(Math.random()<.004)v=[20,20,20];
-    a[i]=v[0];a[i+1]=v[1];a[i+2]=v[2];a[i+3]=255}
+    const f=c=>{c=L+(c-L)*1.6;c=(c-128)*1.5+138+n;return Math.round(Math.min(255,Math.max(0,c))/255*lv)/lv*255};
+    let v0,v1,v2;if(L+n>190){v0=P[0];v1=P[1];v2=P[2]}else{v0=f(r);v1=f(gg);v2=f(b);if(L+n<60){v0*=.15;v1*=.15;v2*=.15}}
+    if(Math.random()<.004)v0=v1=v2=20;
+    a[i]=v0;a[i+1]=v1;a[i+2]=v2;a[i+3]=255}
   g.putImageData(d,0,0);
   const m=document.createElement('canvas');m.width=w;m.height=h;const q=m.getContext('2d');q.beginPath();
   const e=(n,f)=>{for(let t=0;t<=n;t++)f(t/n)};e(Math.ceil(w/14),t=>q.lineTo(t*w,rnd(0,10)));e(Math.ceil(h/14),t=>q.lineTo(w-rnd(0,10),t*h));
   e(Math.ceil(w/14),t=>q.lineTo(w-t*w,h-rnd(0,10)));e(Math.ceil(h/14),t=>q.lineTo(rnd(0,10),h-t*h));q.closePath();q.fillStyle='#fff';q.fill();
-  q.globalCompositeOperation='source-in';q.drawImage(c,0,0);
-  x.save();x.translate(X+w/2,Y+h/2);x.rotate(rnd(-.02,.02));x.drawImage(m,-w/2,-h/2);
-  x.fillStyle='rgba(200,195,180,.55)';[[-w/2+30,-h/2,-.6],[w/2-30,h/2,-.6]].forEach(([tx,ty,r])=>{x.save();x.translate(tx,ty);x.rotate(r);x.fillRect(-60,-17,120,34);x.restore()});
-  x.restore()}
+  q.globalCompositeOperation='source-in';q.drawImage(c,0,0);return m}
 function frame(x,W,H,top,bot,o={}){const M=64;
   if(!o.clean)band(x,-30,top-60,W+60,top+100,rnd(-.015,.015));
   if(o.wc!==false)x.drawImage(WC,M,top-18,52,52*418/212);micro(x,['Buzon','Ziudadano'],o.wc!==false?M+74:M,top+8);
@@ -463,9 +471,15 @@ function outro(x,W,H){dark(x,W,H);const M=64,top=52,bot=H-150;frame(x,W,H,top,bo
   x.font=`800 30px ${G}`;x.fillStyle=K.red;x.textAlign='center';x.textBaseline='top';x.fillText('buzonziudadano.github.io',W/2,1122);x.textAlign='left';
 }
 function slides(){const W=1080,H=fmt==='story'?1920:1350;
-  if(fmt!=='car')return cur?[{W,H,key:cur.url,f:x=>comment(x,W,H,cur)}]:[];
-  const n=car.length;return[{W,H,clean:1,key:'azala'+car.map(c=>c.url).join(),f:x=>cover(x,W,H,n)},...car.map((it,i)=>({W,H,key:it.url,f:x=>comment(x,W,H,it,{page:`${i+2}/${n+2}`})})),{W,H,clean:1,key:'amaiera',f:x=>outro(x,W,H)}]}
-function render(s){const c=document.createElement('canvas');c.width=s.W;c.height=s.H;const x=c.getContext('2d');seed(s.key+s.W+'x'+s.H+(s.v||''));s.f(x);if(!s.clean)grunge(x,s.W,s.H);return c}
+  const sg=(it,p)=>[W,H,it.url,tit(it),txt(it),stampText(it),iv(it.url),p].join('\u0001');
+  if(fmt!=='car')return cur?[{W,H,key:cur.url,sig:sg(cur,''),f:x=>comment(x,W,H,cur)}]:[];
+  const n=car.length,cs=['c',W,H,$('cTit').value,$('cSub').value,$('cDesc').value,spanLabel(),car.map(c=>c.url).join()].join('\u0001');
+  return[{W,H,clean:1,key:'azala'+car.map(c=>c.url).join(),sig:cs,f:x=>cover(x,W,H,n)},...car.map((it,i)=>({W,H,key:it.url,sig:sg(it,`${i+2}/${n+2}`),f:x=>comment(x,W,H,it,{page:`${i+2}/${n+2}`})})),{W,H,clean:1,key:'amaiera',sig:'o'+W+H,f:x=>outro(x,W,H)}]}
+// txartel bakoitza behin marraztu eta gorde: edukia aldatzen ez bada, ez da berriro marrazten
+let ivc=0;const ivm=new WeakMap();const iv=u=>{const im=imgs.get(u);if(!im)return 0;if(!ivm.has(im))ivm.set(im,++ivc);return ivm.get(im)};
+const rc=new Map();
+function render(s){if(s.sig&&rc.has(s.sig)){const c=rc.get(s.sig);rc.delete(s.sig);rc.set(s.sig,c);return c}const c=mk(s);if(s.sig){rc.set(s.sig,c);if(rc.size>22)rc.delete(rc.keys().next().value)}return c}
+function mk(s){const c=document.createElement('canvas');c.width=s.W;c.height=s.H;const x=c.getContext('2d');seed(s.key+s.W+'x'+s.H+(s.v||''));s.f(x);if(!s.clean)grunge(x,s.W,s.H);return c}
 
 function draw(){const v=$('view');v.innerHTML='';
   $('edItem').hidden=!cur;$('edCar').hidden=fmt!=='car';
