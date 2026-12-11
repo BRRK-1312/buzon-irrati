@@ -6365,12 +6365,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.P.",
-"fecha": "2026-12-03T18:04:49"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 13.7
@@ -6555,12 +6550,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "L.F.",
-"fecha": "2026-12-03T14:55:17"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 17.9
@@ -6643,12 +6633,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.F.",
-"fecha": "2026-12-03T15:02:27"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 18.4
@@ -7272,12 +7257,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Speedy",
-"fecha": "2026-12-03T20:31:19"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 18.1
@@ -7509,14 +7489,6 @@
 "canal": "web",
 "reactivado": true,
 "vecinos": [
-{
-"autor": "I.A.R.",
-"fecha": "2026-12-03T08:50:12"
-},
-{
-"autor": "r",
-"fecha": "2026-12-03T08:50:12"
-},
 {
 "autor": "I.A.R.",
 "fecha": "2026-12-04T15:38:45"
@@ -7817,10 +7789,6 @@
 "canal": "web",
 "reactivado": true,
 "vecinos": [
-{
-"autor": "D.A.P.O.",
-"fecha": "2026-12-03T23:29:30"
-},
 {
 "autor": "Anónimo",
 "fecha": "2026-12-04T21:59:41"
