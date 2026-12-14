@@ -1052,12 +1052,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "C.R.R.",
-"fecha": "2026-12-07T08:34:24"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 47.4
@@ -1159,12 +1154,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Laura",
-"fecha": "2026-12-07T11:22:18"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 44.8
@@ -2041,12 +2031,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "edertxu",
-"fecha": "2026-12-07T09:04:59"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 49.9
@@ -2438,12 +2423,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "L.L.E.",
-"fecha": "2026-12-07T08:49:56"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 53.8
@@ -2492,16 +2472,7 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "G.L.",
-"fecha": "2026-12-07T08:56:19"
-},
-{
-"autor": "c.b.j.",
-"fecha": "2026-12-07T08:56:19"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 53.8
@@ -2877,14 +2848,6 @@
 "canal": "movil",
 "reactivado": true,
 "vecinos": [
-{
-"autor": "s",
-"fecha": "2026-12-07T09:53:16"
-},
-{
-"autor": "Con miedo a ser atropellado",
-"fecha": "2026-12-07T14:57:53"
-},
 {
 "autor": "s",
 "fecha": "2026-12-09T17:44:37"
@@ -3413,12 +3376,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Z.",
-"fecha": "2026-12-07T21:54:37"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 61.5
@@ -4939,16 +4897,7 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "E.M.G.",
-"fecha": "2026-12-07T09:05:25"
-},
-{
-"autor": "A.P.M.",
-"fecha": "2026-12-07T09:05:25"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 98.5
@@ -5499,7 +5448,10 @@
 ],
 "espera_desde": "2026-12-11T20:01:15",
 "respuestas_h": [],
-"texto": "Gorbea 22"
+"texto": "Gorbea 22 Ver archivo adjunto",
+"fotos": [
+"911805"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -5525,7 +5477,10 @@
 ],
 "espera_desde": "2026-12-11T20:02:27",
 "respuestas_h": [],
-"texto": "Sancho el sabio 10"
+"texto": "Sancho el sabio 10 Ver archivo adjunto",
+"fotos": [
+"911806"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -5551,7 +5506,10 @@
 ],
 "espera_desde": "2026-12-11T20:03:52",
 "respuestas_h": [],
-"texto": "Sancho el sabio 1 en el aparcabicis"
+"texto": "Sancho el sabio 1 en el aparcabicis Ver archivo adjunto",
+"fotos": [
+"911807"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -5577,7 +5535,10 @@
 ],
 "espera_desde": "2026-12-11T20:05:25",
 "respuestas_h": [],
-"texto": "Avenida gasteiz 28 esquina madre vedruna"
+"texto": "Avenida gasteiz 28 esquina madre vedruna Ver archivo adjunto",
+"fotos": [
+"911808"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -5603,7 +5564,10 @@
 ],
 "espera_desde": "2026-12-11T20:06:43",
 "respuestas_h": [],
-"texto": "Avenida gasteiz 28 esquina madre vedruna"
+"texto": "Avenida gasteiz 28 esquina madre vedruna Ver archivo adjunto",
+"fotos": [
+"911809"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -5629,7 +5593,10 @@
 ],
 "espera_desde": "2026-12-11T20:08:14",
 "respuestas_h": [],
-"texto": "Madre vedruna esquina avenida gasteiz 28"
+"texto": "Madre vedruna esquina avenida gasteiz 28 Ver archivo adjunto",
+"fotos": [
+"911810"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -5655,7 +5622,10 @@
 ],
 "espera_desde": "2026-12-11T20:09:37",
 "respuestas_h": [],
-"texto": "Madre vedruna con avenida gasteiz 28"
+"texto": "Madre vedruna con avenida gasteiz 28 Ver archivo adjunto",
+"fotos": [
+"911811"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -5681,7 +5651,10 @@
 ],
 "espera_desde": "2026-12-11T20:10:37",
 "respuestas_h": [],
-"texto": "Lascaray 5"
+"texto": "Lascaray 5 Ver archivo adjunto",
+"fotos": [
+"911812"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -5707,7 +5680,10 @@
 ],
 "espera_desde": "2026-12-11T20:11:37",
 "respuestas_h": [],
-"texto": "Lascaray 5"
+"texto": "Lascaray 5 Ver archivo adjunto",
+"fotos": [
+"911813"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -5733,7 +5709,10 @@
 ],
 "espera_desde": "2026-12-11T20:13:37",
 "respuestas_h": [],
-"texto": "Correria 131"
+"texto": "Correria 131 Ver archivo adjunto",
+"fotos": [
+"911814"
+]
 },
 {
 "titulo": "Enseres en la calle",
@@ -6149,7 +6128,10 @@
 ],
 "espera_desde": "2026-12-12T10:51:52",
 "respuestas_h": [],
-"texto": "En el parque de Olárizu hay una arqueta sin tapa con el peligro que eso conlleva."
+"texto": "En el parque de Olárizu hay una arqueta sin tapa con el peligro que eso conlleva. Ver archivo adjunto",
+"fotos": [
+"911833"
+]
 },
 {
 "titulo": "todo oxidado.. en serio?",
@@ -6175,7 +6157,10 @@
 ],
 "espera_desde": "2026-12-12T11:04:05",
 "respuestas_h": [],
-"texto": "así está los colgadores para las perchas en los vestuarios de las piscinas de Salburua de chicos.. lo que menos puedes pillar ahí es el tétanos dudo mucho que cueste tanto cambiarlos por unos nuevos.. espero que se vea nítido en las fotos."
+"texto": "así está los colgadores para las perchas en los vestuarios de las piscinas de Salburua de chicos.. lo que menos puedes pillar ahí es el tétanos dudo mucho que cueste tanto cambiarlos por unos nuevos.. espero que se vea nítido en las fotos. Ver archivo adjunto",
+"fotos": [
+"911834"
+]
 },
 {
 "titulo": "recta portal de gamarra/karcher",
@@ -6457,7 +6442,10 @@
 ],
 "espera_desde": "2026-12-12T16:11:20",
 "respuestas_h": [],
-"texto": "Pedro orbea 7"
+"texto": "Pedro orbea 7 Ver archivo adjunto",
+"fotos": [
+"911858"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -6561,7 +6549,10 @@
 ],
 "espera_desde": "2026-12-12T16:22:32",
 "respuestas_h": [],
-"texto": "En el palacio europa"
+"texto": "En el palacio europa Ver archivo adjunto",
+"fotos": [
+"911862"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -6587,7 +6578,10 @@
 ],
 "espera_desde": "2026-12-12T16:24:38",
 "respuestas_h": [],
-"texto": "Calle villa suso"
+"texto": "Calle villa suso Ver archivo adjunto",
+"fotos": [
+"911863"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -6613,7 +6607,10 @@
 ],
 "espera_desde": "2026-12-12T16:27:42",
 "respuestas_h": [],
-"texto": "Lehendakari aguirre"
+"texto": "Lehendakari aguirre Ver archivo adjunto",
+"fotos": [
+"911864"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -6639,7 +6636,10 @@
 ],
 "espera_desde": "2026-12-12T16:28:41",
 "respuestas_h": [],
-"texto": "Olaguibel 19"
+"texto": "Olaguibel 19 Ver archivo adjunto",
+"fotos": [
+"911865"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -6665,7 +6665,10 @@
 ],
 "espera_desde": "2026-12-12T16:29:39",
 "respuestas_h": [],
-"texto": "Olaguibel 6 enfrente"
+"texto": "Olaguibel 6 enfrente Ver archivo adjunto",
+"fotos": [
+"911866"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -6691,7 +6694,10 @@
 ],
 "espera_desde": "2026-12-12T16:32:04",
 "respuestas_h": [],
-"texto": "Plaza de la abogacia de oficio"
+"texto": "Plaza de la abogacia de oficio Ver archivo adjunto",
+"fotos": [
+"911867"
+]
 },
 {
 "titulo": "Bicis abandonadas",
@@ -6717,7 +6723,10 @@
 ],
 "espera_desde": "2026-12-12T16:33:34",
 "respuestas_h": [],
-"texto": "Gorbea 22"
+"texto": "Gorbea 22 Ver archivo adjunto",
+"fotos": [
+"911868"
+]
 },
 {
 "titulo": "Mal funcionamiento marcadores piscinas Mendizorrotza",
@@ -6945,14 +6954,6 @@
 "reactivado": true,
 "vecinos": [
 {
-"autor": "Josu",
-"fecha": "2026-12-07T21:15:09"
-},
-{
-"autor": "Josu",
-"fecha": "2026-12-07T21:39:43"
-},
-{
 "autor": "M.A.G.",
 "fecha": "2026-12-10T12:38:36"
 },
@@ -7026,7 +7027,7 @@
 {
 "titulo": "Solicitud de aparcabicis en Portal de Legutiano",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390575&claveAsuntoGestorCom=827965&claveAreaCom=",
-"fecha": "2026-12-13T12:20:00",
+"fecha": "2026-12-13T12:20:24",
 "fecha_aprox": false,
 "animo": "triste",
 "extracto": "Hola! Seguimos sin espacio para aparcar las bicicletas en Portal de Legutiano mientras que los aparcabicis retirados por las obras no han sido...",
@@ -7041,12 +7042,8 @@
 "reactivado": false,
 "vecinos": [
 {
-"autor": "Anónimo",
-"fecha": "2026-12-07T08:36:01"
-},
-{
 "autor": "C.R.",
-"fecha": "2026-12-13T12:20:00"
+"fecha": "2026-12-13T12:20:24"
 }
 ],
 "espera_desde": "2026-12-07T08:36:01",
@@ -7086,7 +7083,7 @@
 {
 "titulo": "Desperfecto Jacinto Benavente, 17",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391009&claveAsuntoGestorCom=828701&claveAreaCom=",
-"fecha": "2026-12-13T12:43:00",
+"fecha": "2026-12-13T12:43:41",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "En frente del portal n°17 de la calle Jacinto Benavente se ha roto el cemento creando un desnivel peligroso en la acera. Hoy se han caído varios...",
@@ -7102,17 +7099,20 @@
 "vecinos": [
 {
 "autor": "I.A.R.",
-"fecha": "2026-12-13T12:43:00"
+"fecha": "2026-12-13T12:43:41"
 }
 ],
-"espera_desde": "2026-12-13T12:43:00",
+"espera_desde": "2026-12-13T12:43:41",
 "respuestas_h": [],
-"texto": "En frente del portal n°17 de la calle Jacinto Benavente se ha roto el cemento creando un desnivel peligroso en la acera. Hoy se han caído varios niños que jugaban en plaza, por suerte, sin consecuencias."
+"texto": "En frente del portal n°17 de la calle Jacinto Benavente se ha roto el cemento creando un desnivel peligroso en la acera. Hoy se han caído varios niños que jugaban en plaza, por suerte, sin consecuencias. Ver archivo adjunto",
+"fotos": [
+"911887"
+]
 },
 {
 "titulo": "Solicitud de vigilancia de Policía Local por estacionamientos en doble fila en horario escolar (entorno colegios Toki Eder y San Prudencio)",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391010&claveAsuntoGestorCom=828702&claveAreaCom=",
-"fecha": "2026-12-13T15:18:00",
+"fecha": "2026-12-13T15:18:55",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Por medio de la presente, me dirijo al departamento de Policía Local y Tráfico para solicitar un refuerzo en la vigilancia vial del entorno de los...",
@@ -7128,17 +7128,17 @@
 "vecinos": [
 {
 "autor": "I.G.G.",
-"fecha": "2026-12-13T15:18:00"
+"fecha": "2026-12-13T15:18:55"
 }
 ],
-"espera_desde": "2026-12-13T15:18:00",
+"espera_desde": "2026-12-13T15:18:55",
 "respuestas_h": [],
 "texto": "Por medio de la presente, me dirijo al departamento de Policía Local y Tráfico para solicitar un refuerzo en la vigilancia vial del entorno de los colegios Toki Eder y San Prudencio, concretamente en las calles Duque de Wellington y Antonio Machado (en la zona de las viviendas). De forma habitual y reiterada, coincidiendo con el horario de salida escolar por la tarde (especialmente entre las 15:30 y las 17:30 horas), numerosos vehículos estacionan en doble fila, sobre pasos de peatones o bloqueando carriles de circulación y accesos a la zona residencial. Esta situación no solo provoca retenciones constantes de tráfico en ambas vías, sino que supone un grave riesgo para la seguridad vial de los menores, peatones y vecinos de la zona, al reducir drásticamente la visibilidad en los cruces y obligar a transitar por zonas indebidas. Por todo ello, solicito que se valore la presencia periódica de patrullas de la Policía Local en dichas calles y en la citada franja horaria con el fin de disuadir estas conductas, garantizar la fluidez del tráfico y velar por la seguridad de los escolares. Agradeciendo de antemano su atención y gestión, reciban un cordial saludo."
 },
 {
 "titulo": "Centralita de radio taxis",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=295385&claveAsuntoGestorCom=685780&claveAreaCom=",
-"fecha": "2026-12-13T16:06:00",
+"fecha": "2026-12-13T16:06:29",
 "fecha_aprox": false,
 "animo": "triste",
 "extracto": "No voy a añadir nada nuevo a este hilo porque ya se ha dejado constancia de que la persona que se encuentra trabajando en la centralita carece de...",
@@ -7154,7 +7154,7 @@
 "vecinos": [
 {
 "autor": "I.P.S.",
-"fecha": "2026-12-13T16:06:00"
+"fecha": "2026-12-13T16:06:29"
 }
 ],
 "espera_desde": "2026-08-27T14:55:38",
@@ -7194,7 +7194,7 @@
 {
 "titulo": "Patinete elektrikoak espaloian",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391013&claveAsuntoGestorCom=828705&claveAreaCom=",
-"fecha": "2026-12-13T17:41:00",
+"fecha": "2026-12-13T17:41:40",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Tranbia Zabalganara iristeko lanak hasi zirenetik, Nazio Batuen hiribidea gune arriskutsu bilakatu da oinezkoentzat. Itxita dago bidegorria,...",
@@ -7210,17 +7210,17 @@
 "vecinos": [
 {
 "autor": "G.G.J.",
-"fecha": "2026-12-13T17:41:00"
+"fecha": "2026-12-13T17:41:40"
 }
 ],
-"espera_desde": "2026-12-13T17:41:00",
+"espera_desde": "2026-12-13T17:41:40",
 "respuestas_h": [],
 "texto": "Tranbia Zabalganara iristeko lanak hasi zirenetik, Nazio Batuen hiribidea gune arriskutsu bilakatu da oinezkoentzat. Itxita dago bidegorria, patineteek eta bizikletek erabiltzen zutena, eta bidgorriaren ondoko espaloia estututa. Hesietan jarritako kartelek ibilgailuetatik jaisteko adierazten dute, baina zenbait gidarik ez diete kasurik egiten: alde bateko zein besteko espaloia hartzen dute eta abiada azkarrean ibiltzen dira. Egoera bereziki da arriskutsua eguerditik ordu bietara bitartean, haurrek bazkalorduko atsedena duten unean. Hainbat oinezko, tartean haur bat, harrapatu dituzte dagoeneko eta beste hainbat ozta-ozta libratu dira. Behar-beharrezkoa iruditzen zait lehenbailehen neurriak hartzea, oinezkoen segurtasuna zaintze aldera."
 },
 {
 "titulo": "Sesiones de relajación zabalgana",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391014&claveAsuntoGestorCom=828706&claveAreaCom=",
-"fecha": "2026-12-13T18:38:00",
+"fecha": "2026-12-13T18:38:47",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "Leí hace tiempo que se realizaban sesiones de relajación y meditación en el centro cívico Zabalgana. Me gustaría que también hubiera en fines de...",
@@ -7236,10 +7236,10 @@
 "vecinos": [
 {
 "autor": "P.G.",
-"fecha": "2026-12-13T18:38:00"
+"fecha": "2026-12-13T18:38:47"
 }
 ],
-"espera_desde": "2026-12-13T18:38:00",
+"espera_desde": "2026-12-13T18:38:47",
 "respuestas_h": [],
 "texto": "Leí hace tiempo que se realizaban sesiones de relajación y meditación en el centro cívico Zabalgana. Me gustaría que también hubiera en fines de semana y si puede ser en más centros cívicos. Yo creo que muchas personas lo agradeceríamos ya que entre semana nos es imposible acudir. Es una buena iniciativa muy útil. Muchas gracias"
 },
@@ -7293,37 +7293,10 @@
 ],
 "espera_desde": "2026-12-13T19:58:00",
 "respuestas_h": [],
-"texto": "En la calle Antonio Amat Maiz 20, a la vuelta de la esquina, dirección hacia el parque, se ha embaldosado recientemente ese trozo de acera tras las obras, y está desnivelada e irregular. No hay un trozo liso en ese tramo. Se nota que se han puesto rápido y mal."
-},
-{
-"titulo": "Línea circular",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390937&claveAsuntoGestorCom=828629&claveAreaCom=",
-"fecha": "2026-12-13T20:43:00",
-"fecha_aprox": false,
-"animo": "triste",
-"extracto": "En las pantallas de los urbanos aparece una incorrección que solicito que se corrija. Se trata de la imagen de la Catedral Nueva que acompaña a la...",
-"respuesta_ayto": false,
-"tema": "TUVISA. Autobuses urbanos",
-"area": "Movilidad y transporte",
-"autor": "RG67",
-"ultimo_ayto": false,
-"n_comentarios": 2,
-"n_participantes": 2,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "NCC",
-"fecha": "2026-12-11T18:34:55"
-},
-{
-"autor": "RG67",
-"fecha": "2026-12-13T20:43:00"
-}
-],
-"espera_desde": "2026-12-11T18:34:55",
-"respuestas_h": [],
-"texto": "Mi marido y yo llevábamos 12 minutos esperando al circular en Reyes de Navarra (telefónica) sobre las 18:05 del 11/12, y al llegar, deja entrar a una mujer y a mi marido y a mí me deja fuera, con la excusa de que llega otro bus enseguida. Le explico q mi marido ha entrado, y que me deje entrar con él, y me dice q no, le abre la puerta a mi marido para q salga y no nos deja entrar. Quiero aclarar que el bus no iba completo, de echo había incluso asientos libres, y no se porq no me quiso dejar entrar. No puedo entender cual es la causa, ya que la conductora en ningún momento nos ha dado una explicación. Cuando se va, el panel marca 9 mins para la salida del siguiente bus, el q según la conductora llegaba enseguida. Al final nos hemos tenido q ir andando (y lloviendo), ya q no llegábamos a tiempo a nuestro destino. Me parece alucinante e intolerable la actitud de la conductora."
+"texto": "En la calle Antonio Amat Maiz 20, a la vuelta de la esquina, dirección hacia el parque, se ha embaldosado recientemente ese trozo de acera tras las obras, y está desnivelada e irregular. No hay un trozo liso en ese tramo. Se nota que se han puesto rápido y mal. Ver archivo adjunto",
+"fotos": [
+"911897"
+]
 },
 {
 "titulo": "Falta de limpieza continuada en zona verde y riachuelo Avd Gasteiz, frente al palacio de Congresos Europa",
@@ -7356,6 +7329,32 @@
 "texto": "Es lamentable la falta de limpieza de las zonas verdes en Vitoria, donde sólo se preocupan de pasar la barredora en aceras ya limpias y se han olvidado completamente de las zonas verdes que siempre han sido el emblema de Vitoria como capital Verde. Me asquea sobre todo la zona del riachuelo que recorre Avda Gasteiz frente al Palacio Europa. Suelo pasar por allí con la bici y llevo viendo la misma basura semanas o meses tal vez. Es de vergüenza para una ciudad como Vitoria!!! Por favor pongan más barrenderos en zonas verdes"
 },
 {
+"titulo": "Línea circular",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390937&claveAsuntoGestorCom=828629&claveAreaCom=",
+"fecha": "2026-12-13T20:43:10",
+"fecha_aprox": false,
+"animo": "triste",
+"extracto": "En las pantallas de los urbanos aparece una incorrección que solicito que se corrija. Se trata de la imagen de la Catedral Nueva que acompaña a la...",
+"respuesta_ayto": false,
+"tema": "TUVISA. Autobuses urbanos",
+"area": "Movilidad y transporte",
+"autor": "RG67",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "RG67",
+"fecha": "2026-12-13T20:43:10"
+}
+],
+"espera_desde": "2026-12-13T20:43:10",
+"respuestas_h": [],
+"texto": "En las pantallas de los urbanos aparece una incorrección que solicito que se corrija. Se trata de la imagen de la Catedral Nueva que acompaña a la información de que Ken Follet se ha inspirado en la Catedral de Santa María para escribir su libro. Supongo que cualquier vitoriano sabe distinguir la Catedral Nueva de la Catedral Vieja. ¿Quién hace esa publicidad? ¿Nadie de Cultura o Tuvisa lo supervisa?"
+},
+{
 "titulo": "Pantallas de los urbanos",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391018&claveAsuntoGestorCom=828710&claveAreaCom=",
 "fecha": "2026-12-13T20:48:00",
@@ -7384,7 +7383,7 @@
 {
 "titulo": "8 bolardos sin luz",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391019&claveAsuntoGestorCom=828711&claveAreaCom=",
-"fecha": "2026-12-13T20:59:00",
+"fecha": "2026-12-13T20:59:22",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "En el paseo detrás de la calle océano Atlántico 11(justo detrás del edificio) hay una calle iluminada con bolardos que tienen luz. Un total de 8 no...",
@@ -7400,10 +7399,10 @@
 "vecinos": [
 {
 "autor": "I.I.D.",
-"fecha": "2026-12-13T20:59:00"
+"fecha": "2026-12-13T20:59:22"
 }
 ],
-"espera_desde": "2026-12-13T20:59:00",
+"espera_desde": "2026-12-13T20:59:22",
 "respuestas_h": [],
 "texto": "En el paseo detrás de la calle océano Atlántico 11(justo detrás del edificio) hay una calle iluminada con bolardos que tienen luz. Un total de 8 no tienen luz."
 },
