@@ -931,12 +931,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Haurtxo",
-"fecha": "2026-12-08T18:36:43"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 13.0
@@ -962,12 +957,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "R.A.A.",
-"fecha": "2026-12-08T15:36:28"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 16.0
@@ -990,12 +980,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.P.R.",
-"fecha": "2026-12-08T14:36:38"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 17.0
@@ -1021,12 +1006,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.S.A.",
-"fecha": "2026-12-08T12:22:48"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 19.3
@@ -1075,12 +1055,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "I.I.D.",
-"fecha": "2026-12-08T13:25:12"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 18.7
@@ -1103,12 +1078,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "A.H.G.",
-"fecha": "2026-12-08T22:11:11"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 9.9
@@ -1232,12 +1202,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.P.R.",
-"fecha": "2026-12-08T14:09:28"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 18.1
@@ -1263,12 +1228,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.P.R.",
-"fecha": "2026-12-08T13:57:06"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 18.3
@@ -2271,12 +2231,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Vecino",
-"fecha": "2026-12-08T19:43:49"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 12.9
@@ -2935,12 +2890,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.T.M.",
-"fecha": "2026-12-08T10:44:38"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 46.1
