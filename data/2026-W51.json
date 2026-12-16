@@ -4053,7 +4053,7 @@
 "vecinos": [
 {
 "autor": "F.A.",
-"fecha": "2026-12-16T00:24:31.225402"
+"fecha": "2026-12-16T00:15:32.177223"
 }
 ],
 "espera_desde": null,
@@ -4086,7 +4086,7 @@
 ],
 "espera_desde": null,
 "respuestas_h": [
-11.7
+11.5
 ],
 "texto": "Se solicita que, por favor, se limpie la hojarasca que hay en la calle Beato Tomás de Zumárraga, en concreto en la acera que va junto a la pared del seminario, desde la calle Pedro de Asua hasta la avenida del Mediterraneo."
 },
@@ -4114,7 +4114,7 @@
 ],
 "espera_desde": null,
 "respuestas_h": [
-46.2
+46.1
 ],
 "texto": "Tras las obras para poner una nueva parada de autobús en Avenida de Gasteiz 50, los contenedores de reciclaje (orgánico, vidrio y resto) se recolocaron de tal manera que suponen un peligro para sus usuarios y viandantes, pues hay que acceder desde el propio bicicarril para depositar las basuras. Es un descuido grave dejarlo así. Ver archivo adjunto",
 "fotos": [
@@ -4140,7 +4140,7 @@
 "vecinos": [
 {
 "autor": "jon",
-"fecha": "2026-12-16T08:24:31.225402"
+"fecha": "2026-12-16T08:15:32.177223"
 }
 ],
 "espera_desde": null,
@@ -4176,7 +4176,7 @@
 ],
 "espera_desde": null,
 "respuestas_h": [
-16.6
+16.4
 ],
 "texto": "Hola. Hay una tapa de arqueta enfrente del número 36 de la Avda Gasteiz, que al paso de los coches mete ruido constantemente.Ruego solucionen el problema lo antes posible. Muchas gracias. Ver archivo adjunto",
 "fotos": [
@@ -4202,14 +4202,14 @@
 "vecinos": [
 {
 "autor": "C.E.A.",
-"fecha": "2026-12-16T08:24:31.225402"
+"fecha": "2026-12-16T09:15:32.177223"
 },
 {
 "autor": "H.G.S.",
-"fecha": "2026-12-16T08:24:31.225402"
+"fecha": "2026-12-16T09:15:32.177223"
 }
 ],
-"espera_desde": "2026-12-16T08:24:31.225402",
+"espera_desde": "2026-12-16T09:15:32.177223",
 "respuestas_h": [],
 "texto": "Vivo en el bulevar de mariturri, en zabalgana, cerca de la fábrica de Mercedes, la calle suele estar llena de coches aparcados justo al lado de las entradas y salidas de los coches de los vecinos, lo que dificulta mucho la visibilidad a la hora de salir, no ves si viene un coche hasta que está justo sobre ti por que tienes que sacar demasiado el frente para poder ver algo, aparte es una calle en la que los coches suelen ir algo rápido respecto al límite, deberían al menos prohibir aparcar unos 10 metros a la izquierda de las salidas para ganar vista, son salidas peligrosas en esas condiciones"
 },
@@ -4232,10 +4232,10 @@
 "vecinos": [
 {
 "autor": "Vecino",
-"fecha": "2026-12-16T08:45:31.225402"
+"fecha": "2026-12-16T09:15:32.177223"
 }
 ],
-"espera_desde": "2026-12-16T08:45:31.225402",
+"espera_desde": "2026-12-16T09:15:32.177223",
 "respuestas_h": [],
 "texto": "Una vez más, el contenedor orgánico de la calle Diputación 3 está a rebosar. Cambiadlo, por favor. ¿Cada cuanto tiempo se cambian? Gracias."
 },
@@ -4258,33 +4258,33 @@
 "vecinos": [
 {
 "autor": "N.B.M.",
-"fecha": "2026-12-16T08:24:31.225402"
+"fecha": "2026-12-16T09:15:32.177223"
 },
 {
 "autor": "M.G.",
-"fecha": "2026-12-16T08:59:31.225402"
+"fecha": "2026-12-16T09:15:32.177223"
 }
 ],
-"espera_desde": "2026-12-16T08:24:31.225402",
+"espera_desde": "2026-12-16T09:15:32.177223",
 "respuestas_h": [],
 "texto": "No sé a que ingenier@ se le ha ocurrido poner la portería de fútbol arriba y la tirolina abajo, pero es imposible que los niños jueguen a fútbol sin que se caiga el balón constantemente abajo, pasan más tiempo yendo a buscarla que jugando. Se podría buscar alguna solución ? Alguna malla alrededor para que no se vaya el balón continuamente....."
 },
 {
 "titulo": "Problemas graves de limpieza por desbordamiento de contenedores y abandono de muebles. CALLE ITINERARIO DE ANTONINO CON ESQUINA FERROCARRIL DEL NORTE",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391079&claveAsuntoGestorCom=828806&claveAreaCom=",
-"fecha": "2026-12-16T09:21:31.225402",
+"fecha": "2026-12-16T09:26:32.177223",
 "fecha_aprox": false,
-"animo": "alegre",
-"extracto": "Pasamos aviso al inspector de la zona para que valore la",
+"animo": "muy_triste",
+"extracto": "Gracias por la respuesta. Agradecería que se nos informara de las conclusiones de la inspección y de las medidas que se van a adoptar, especialmente... vecinos y vecinas de",
 "respuesta_ayto": true,
 "tema": "Limpieza pública",
 "area": "Medio ambiente y sostenibilidad",
-"autor": "",
-"ultimo_ayto": true,
-"n_comentarios": 4,
-"n_participantes": 2,
+"autor": "vecinos y vecinas de salburua",
+"ultimo_ayto": false,
+"n_comentarios": 5,
+"n_participantes": 3,
 "canal": "web",
-"reactivado": false,
+"reactivado": true,
 "vecinos": [
 {
 "autor": "Vecinos y vecinas SALBURUA",
@@ -4296,14 +4296,45 @@
 },
 {
 "autor": "vecinos y vecinas de salburua",
-"fecha": "2026-12-16T09:21:31.225402"
+"fecha": "2026-12-16T09:22:32.177223"
 }
 ],
-"espera_desde": "2026-12-16T09:21:31.225402",
+"espera_desde": "2026-12-16T09:22:32.177223",
 "respuestas_h": [
 25.5,
-16.6
+16.5
 ],
 "texto": "Quisiera trasladar dos problemas que se producen de manera recurrente en esta zona (calle itinerario de antonino con esquina calle Ferrocarril de norte): 1. Insuficiencia de contenedores: Los contenedores se encuentran frecuentemente desbordados, lo que provoca la acumulación de basura a su alrededor. Por ello, solicito que se valore la instalación de más contenedores para dar servicio a todas las viviendas de la zona. 2. Abandono de muebles en la vía pública: Prácticamente todas las semanas aparecen muebles y enseres junto a los contenedores, que permanecen allí durante varios días, aparentemente sin haberse solicitado su recogida a través del servicio municipal. Teniendo en cuenta que en esta zona existen viviendas en régimen de alquiler con una elevada rotación de inquilinos, así como numerosas viviendas de nueva construcción, lo que puede dar lugar a una mayor frecuencia de mudanzas, considero necesario adoptar medidas específicas para evitar que esta situación siga repitiéndose. Por ello, solicito: (I) Ampliar el número de contenedores en la zona, para garantizar un servicio adecuado a todas las viviendas. (II) Instalar cartelería informativa sobre el servicio municipal de recogida de muebles, indicando el teléfono de contacto y las posibles sanciones por depositarlos indebidamente. (III) Reforzar el servicio de recogida de muebles en esta zona, dado que se trata de una situación que se repite prácticamente todas las semanas. Agradecería que se estudiaran las peticiones y se adoptaran medidas para mejorar la limpieza de la zona. Se adjuntan dos fotografías: una de la acumulación de basura y otra, tomada ayer, de los muebles depositados en la vía pública, situación que se mantiene hoy Ver archivo adjunto"
+},
+{
+"titulo": "Falta la tapa",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390962&claveAsuntoGestorCom=828654&claveAreaCom=",
+"fecha": "2026-12-16T09:51:32.177223",
+"fecha_aprox": false,
+"animo": "alegre",
+"extracto": "Los servicios técnicos municipales acudirán al lugar indicado para valorar la situación y decidir las actuaciones a realizar.",
+"respuesta_ayto": true,
+"tema": "Zonas verdes",
+"area": "Espacio público",
+"autor": "",
+"ultimo_ayto": true,
+"n_comentarios": 2,
+"n_participantes": 2,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "X.B.R.",
+"fecha": "2026-12-12T10:51:52"
+}
+],
+"espera_desde": null,
+"respuestas_h": [
+94.9
+],
+"texto": "En el parque de Olárizu hay una arqueta sin tapa con el peligro que eso conlleva. Ver archivo adjunto",
+"fotos": [
+"911833"
+]
 }
 ]
