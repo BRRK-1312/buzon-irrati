@@ -27,7 +27,7 @@
   header h1{margin:0;font-size:20px;letter-spacing:.18em;text-transform:uppercase}
   header p{margin:2px 0 0;color:var(--mut);font-size:14px}
   main{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:0}
-  @media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}#list{max-height:50vh}}
+  @media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}#list,#oList{max-height:50vh}}
   aside{border-right:3px solid var(--ink);display:flex;flex-direction:column;max-height:calc(100vh - 100px);position:sticky;top:0}
   @media(max-width:900px){aside{position:static;max-height:none;border-right:0;border-bottom:3px solid var(--ink)}}
   .filt{padding:14px;display:grid;gap:8px;border-bottom:1px solid var(--line)}
@@ -36,7 +36,12 @@
   textarea{resize:vertical;line-height:1.4}
   label.chk{display:flex;gap:8px;align-items:center;font-size:14px;cursor:pointer}
   #count{font-size:13px;color:var(--mut)}
-  #list{overflow-y:auto;flex:1}
+  #list,#oList{overflow-y:auto;flex:1}
+  [hidden]{display:none!important}
+  #pUdal,#pOwn{display:flex;flex-direction:column;min-height:0;flex:1}
+  .modes{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:14px 14px 0}
+  .modes .btn{padding:10px 8px;font-size:12px;letter-spacing:.06em}.modes .btn[aria-pressed=true]{background:var(--red)}
+  .filt h3{margin:8px 0 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
   .it{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:12px 14px;border-bottom:1px solid var(--line);cursor:pointer}
   .it:hover{background:#efecd8}
   .it.cur{background:var(--ink);color:#f6f4e6}
@@ -56,6 +61,13 @@
 </header>
 <main>
 <aside>
+  <div class="modes" role="group" aria-label="Modua">
+    <button class="btn mode" data-m="udal" aria-pressed="true">Udal buzoia</button>
+    <button class="btn mode" data-m="own" aria-pressed="false">Entzuleen buzoia</button>
+    <button class="btn mode" data-m="free" aria-pressed="false">Testu librea</button>
+    <button class="btn mode" data-m="aviso" aria-pressed="false">Oharra</button>
+  </div>
+  <div id="pUdal">
   <div class="filt">
     <div class="row"><select id="week" aria-label="Astea" style="flex:1"></select></div>
     <input id="q" type="search" autocomplete="off" placeholder="Bilatu (izenburua, testua, kalea…)">
@@ -73,6 +85,43 @@
     </div>
   </div>
   <div id="list"><div class="empty">Datuak kargatzen…</div></div>
+  </div>
+  <div id="pOwn" hidden>
+    <div class="filt">
+      <div class="row"><button class="btn" id="oNew" style="flex:1">Mezu berria</button><button class="btn ghost" id="oDel">Ezabatu</button></div>
+      <textarea id="oTxt" rows="6" aria-label="Mezua" placeholder="Itsatsi hemen entzulearen mezua"></textarea>
+      <div class="row"><input id="oName" type="text" aria-label="Izena edo ezizena" placeholder="Izena edo ezizena" style="flex:2;width:auto"><input id="oDate" type="date" aria-label="Data" style="flex:1;width:auto;background:var(--paper);border:2px solid var(--ink);padding:8px;font-size:16px"></div>
+      <button class="btn upd">Eguneratu</button>
+      <h3>CryptPad-eko CSVa inportatu</h3>
+      <input type="file" id="oCsv" accept=".csv,text/csv,text/plain">
+      <div id="oMap" hidden>
+        <p class="note">Aukeratu zein zutabe den bakoitza:</p>
+        <label class="note">Mezua<select id="mTxt"></select></label>
+        <label class="note">Izena<select id="mName"></select></label>
+        <label class="note">Data<select id="mDate"></select></label>
+        <button class="btn" id="oImp" style="margin-top:8px">Inportatu</button>
+      </div>
+      <div id="oCount" class="note"></div>
+    </div>
+    <div id="oList"></div>
+  </div>
+  <div id="pFree" class="filt" hidden>
+    <div class="row"><input id="fLabel" type="text" aria-label="Etiketa" placeholder="Etiketa (BERRIA, IRITZIA…)" style="flex:1;width:auto"><input id="fDate" type="text" aria-label="Data" placeholder="Data (aukerakoa)" style="flex:1;width:auto"></div>
+    <input id="fTit" type="text" aria-label="Izenburua" placeholder="Izenburua">
+    <textarea id="fTxt" rows="9" aria-label="Testua" placeholder="Testua"></textarea>
+    <div class="row"><label class="btn ghost" style="display:inline-flex;align-items:center">Irudia<input type="file" class="kimg" data-k="free" accept="image/*" hidden></label><button class="btn ghost kdel" data-k="free" hidden>Kendu</button></div>
+    <button class="btn upd">Eguneratu</button>
+  </div>
+  <div id="pAviso" class="filt" hidden>
+    <select id="aLay" aria-label="Diseinua"><option value="cartel">Kartela</option><option value="lista">Zerrenda</option><option value="irudi">Irudia atzealdean</option></select>
+    <input id="aScript" type="text" aria-label="Hitz gorria" placeholder="Hitz gorria (Oharra, Berria…)" data-l="cartel irudi">
+    <input id="aTit" type="text" aria-label="Izenburua" placeholder="Izenburua">
+    <input id="aWhen" type="text" aria-label="Noiz" placeholder="Noiz (adib. abenduaren 23 · 21:00)" data-l="cartel irudi">
+    <textarea id="aTxt" rows="4" aria-label="Testu laburra" placeholder="Testu laburra" data-l="cartel irudi"></textarea>
+    <textarea id="aItems" rows="6" aria-label="Puntuak" placeholder="Puntuak, lerro bakoitzeko bat" data-l="lista"></textarea>
+    <div class="row" data-l="irudi"><label class="btn ghost" style="display:inline-flex;align-items:center">Atzealdeko irudia<input type="file" class="kimg" data-k="aviso" accept="image/*" hidden></label><button class="btn ghost kdel" data-k="aviso" hidden>Kendu</button></div>
+    <button class="btn upd">Eguneratu</button>
+  </div>
 </aside>
 
 <style>
@@ -266,11 +315,71 @@ async function addImg(f){if(!cur||!f||!f.type.startsWith('image/'))return;
   try{imgs.set(cur.url,await createImageBitmap(f));$('imgDel').hidden=false;draw()}catch(e){toast('Ezin izan da irudia ireki')}}
 $('img').onchange=e=>{addImg(e.target.files[0]);e.target.value=''};
 $('imgDel').onclick=()=>{if(!cur)return;imgs.delete(cur.url);noAuto.add(cur.url);$('imgDel').hidden=true;draw()};
-document.addEventListener('paste',e=>{const f=[...(e.clipboardData?.files||[])].find(f=>f.type.startsWith('image/'));if(f){e.preventDefault();addImg(f)}});
+document.addEventListener('paste',e=>{const f=[...(e.clipboardData?.files||[])].find(f=>f.type.startsWith('image/'));if(f){e.preventDefault();mode==='free'||mode==='aviso'?setImg(mode,f):mode==='udal'&&addImg(f)}});
 $('reset').onclick=()=>{if(!cur)return;delete edits[cur.url];saveEdits();pick(cur)};
 $('cTit').oninput=$('cDesc').oninput=$('dA').oninput=$('dB').oninput=()=>mark(true);
 $('dClr').onclick=()=>{$('dA').value=$('dB').value='';draw()};
 $('cSub').oninput=()=>{subEdited=true;mark(true)};
+// ---------- moduak: udal buzoia, entzuleen buzoia, testu librea, oharra ----------
+let mode='udal',own=[],ocur=null;
+try{own=JSON.parse(localStorage.getItem('bz-ig-own')||'[]')}catch(e){}
+const saveOwn=()=>{try{localStorage.setItem('bz-ig-own',JSON.stringify(own))}catch(e){}};
+const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const dLabel=iso=>{if(!/^\d{4}-\d\d-\d\d/.test(iso||''))return iso||'';const [y,m,d]=iso.slice(0,10).split('-').map(Number);return `${HILAK[m-1]}ren ${d}`};
+const FORM=['fLabel','fDate','fTit','fTxt','aLay','aScript','aTit','aWhen','aTxt','aItems'];
+try{const f=JSON.parse(localStorage.getItem('bz-ig-form')||'{}');FORM.forEach(id=>{if(f[id]!=null)$(id).value=f[id]})}catch(e){}
+const saveForm=()=>{try{localStorage.setItem('bz-ig-form',JSON.stringify(Object.fromEntries(FORM.map(id=>[id,$(id).value]))))}catch(e){}};
+const fd=()=>({label:$('fLabel').value.trim(),date:$('fDate').value.trim(),title:$('fTit').value.trim(),text:$('fTxt').value.trim()});
+const ad=()=>({script:$('aScript').value.trim(),title:$('aTit').value.trim(),when:$('aWhen').value.trim(),text:$('aTxt').value.trim(),items:$('aItems').value.split('\n').map(t=>t.trim()).filter(Boolean)});
+function setMode(m){mode=m;document.querySelectorAll('.mode').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
+  $('pUdal').hidden=m!=='udal';$('pOwn').hidden=m!=='own';$('pFree').hidden=m!=='free';$('pAviso').hidden=m!=='aviso';
+  const single=m==='free'||m==='aviso';document.querySelector('.tab[data-f=car]').hidden=single;if(single&&fmt==='car')fmt='post';
+  document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-pressed',t.dataset.f===fmt));
+  if(m==='own')renderOwn();if(m==='aviso')avisoFields();draw()}
+document.querySelectorAll('.mode').forEach(b=>b.onclick=()=>setMode(b.dataset.m));
+// entzuleen mezuak
+function renderOwn(){$('oList').innerHTML=own.length?own.map((it,i)=>{const k=car.findIndex(c=>c.url===it.url),inCar=k>=0;
+    return `<div class="it${it===ocur?' cur':''}" data-o="${i}"><b>${esc(it.name||'Entzule bat')}</b>
+      <button class="add${inCar?' on':''}" data-oa="${i}" aria-label="Karruselera" title="Karruselera">${inCar?k+1:'+'}</button>
+      <span class="m">${esc(dLabel(it.fecha))}</span><span class="x">${esc(it.texto)}</span></div>`}).join(''):'<div class="empty">Oraindik ez dago mezurik. Sakatu «Mezu berria» edo inportatu CryptPad-eko CSVa.</div>';
+  $('oCount').textContent=own.length?`${own.length} mezu gordeta nabigatzaile honetan`:'';$('ncar').textContent=car.length?`(${car.length})`:''}
+function oPick(it){ocur=it;$('oTxt').value=it?it.texto:'';$('oName').value=it?it.name:'';$('oDate').value=it&&/^\d{4}-/.test(it.fecha)?it.fecha.slice(0,10):'';renderOwn();draw()}
+$('oList').onclick=e=>{const a=e.target.closest('[data-oa]');
+  if(a){const it=own[+a.dataset.oa],k=car.findIndex(c=>c.url===it.url);if(k>=0)car.splice(k,1);else if(car.length<18)car.push(it);else toast('Gehienez 18 mezu');
+    autoSub();renderOwn();if(fmt==='car')draw();return}
+  const r=e.target.closest('[data-o]');if(r)oPick(own[+r.dataset.o])};
+$('oNew').onclick=()=>{const it={url:'own:'+Date.now().toString(36),own:true,texto:'',name:'',fecha:today()};own.unshift(it);saveOwn();oPick(it);$('oTxt').focus()};
+$('oDel').onclick=()=>{if(!ocur)return;own=own.filter(o=>o!==ocur);car=car.filter(c=>c!==ocur);saveOwn();oPick(own[0]||null)};
+const oEdit=()=>{if(!ocur){ocur={url:'own:'+Date.now().toString(36),own:true,texto:'',name:'',fecha:today()};own.unshift(ocur)}ocur.texto=$('oTxt').value;ocur.name=$('oName').value.trim();ocur.fecha=$('oDate').value||ocur.fecha;saveOwn();renderOwnSoon();mark(true)};
+let roT;const renderOwnSoon=()=>{clearTimeout(roT);roT=setTimeout(renderOwn,500)};
+['oTxt','oName','oDate'].forEach(id=>{$(id).addEventListener('input',oEdit);$(id).addEventListener('change',()=>{apply();renderOwn()})});
+// CryptPad-eko CSVa: zutabeak eskuz aukeratu (asmatzen saiatuta)
+function parseCSV(t){const sep=(t.split('\n')[0].match(/;/g)||[]).length>(t.split('\n')[0].match(/,/g)||[]).length?';':',';const R=[];let row=[],f='',q=false;
+  for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+    else if(c==='"')q=true;else if(c===sep){row.push(f);f=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;row.push(f);R.push(row);row=[];f=''}else f+=c}
+  if(f||row.length){row.push(f);R.push(row)}return R.filter(r=>r.some(v=>v.trim()))}
+let csv=null;
+$('oCsv').onchange=async e=>{const fl=e.target.files[0];e.target.value='';if(!fl)return;const R=parseCSV((await fl.text()).replace(/^﻿/,''));
+  if(R.length<2)return toast('CSV hutsa edo ezezaguna');csv=R;const h=R[0],rows=R.slice(1);
+  const opt=(none)=>(none?'<option value="-1">—</option>':'')+h.map((c,i)=>`<option value="${i}">${esc(c||('Zutabea '+(i+1)))}</option>`).join('');
+  $('mTxt').innerHTML=opt(false);$('mName').innerHTML=opt(true);$('mDate').innerHTML=opt(true);
+  const find=re=>h.findIndex(c=>re.test(c));const avg=i=>rows.reduce((n,r)=>n+(r[i]||'').length,0)/rows.length;
+  let ti=find(/kexa|mezu|testu|iruzkin|comment|mensaje/i);if(ti<0)ti=h.map((_,i)=>i).sort((a,b)=>avg(b)-avg(a))[0];
+  $('mTxt').value=ti;$('mName').value=[/ezizen|izen|nombre/i,/nick|name|participant/i].map(find).find(i=>i>=0)??-1;$('mDate').value=find(/time|data|date|ordu|noiz|fecha/i);$('oMap').hidden=false};
+$('oImp').onclick=()=>{if(!csv)return;const ti=+$('mTxt').value,ni=+$('mName').value,di=+$('mDate').value;let n=0;
+  csv.slice(1).forEach((r,j)=>{const t=(r[ti]||'').trim();if(!t)return;const nm=ni>=0?(r[ni]||'').trim():'';if(own.some(o=>o.texto===t&&o.name===nm))return;
+    let f=di>=0?(r[di]||'').trim():'';const dt=new Date(f);f=isNaN(dt)?'':`${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(2,'0')}-${String(dt.getDate()).padStart(2,'0')}`;
+    own.push({url:'own:'+Date.now().toString(36)+j,own:true,texto:t,name:nm,fecha:f||today()});n++});
+  own.sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha)));saveOwn();$('oMap').hidden=true;csv=null;toast(`${n} mezu berri inportatuta`);oPick(ocur||own[0]||null)};
+// testu librea eta oharrak
+FORM.forEach(id=>{$(id).addEventListener('input',()=>{saveForm();mark(true)});$(id).addEventListener('change',apply)});
+function avisoFields(){const l=$('aLay').value;document.querySelectorAll('#pAviso [data-l]').forEach(el=>el.hidden=!el.dataset.l.split(' ').includes(l))}
+$('aLay').addEventListener('change',()=>{avisoFields();saveForm();mark(true);apply()});
+async function setImg(k,f){if(!f||!f.type.startsWith('image/'))return;try{imgs.set(k,await createImageBitmap(f));document.querySelectorAll(`.kdel[data-k=${k}]`).forEach(b=>b.hidden=false);draw()}catch(e){toast('Ezin izan da irudia ireki')}}
+document.querySelectorAll('.kimg').forEach(i=>i.onchange=e=>{setImg(i.dataset.k,e.target.files[0]);e.target.value=''});
+document.querySelectorAll('.kdel').forEach(b=>b.onclick=()=>{imgs.delete(b.dataset.k);b.hidden=true;draw()});
+avisoFields();
+
 const carWeeks=()=>{const w=[...new Set(car.map(it=>isoWeek(new Date(it.fecha))))].sort();return w.length?w:(weekId?[weekId]:[])};
 function spanLabel(){let p=$('dA').value,q=$('dB').value||p;p=p||q;
   if(p){if(p>q)[p,q]=[q,p];return rangeLabel(new Date(p+'T00:00:00Z'),new Date(q+'T00:00:00Z'))}
@@ -476,11 +585,80 @@ function outro(x,W,H){dark(x,W,H);const M=64,top=52,bot=H-150;frame(x,W,H,top,bo
   micro(x,['Zure kexa ere irrati uhinetan?'],W/2,1080,'center',K.ink,26);
   x.font=`800 30px ${G}`;x.fillStyle=K.red;x.textAlign='center';x.textBaseline='top';x.fillText('buzonziudadano.github.io',W/2,1122);x.textAlign='left';
 }
+// ===== Entzuleen buzoia (A estiloa), testu librea eta oharrak =====
+function collageP(x,W,H,extra,pal){const words=WORDS.concat(extra||[]);
+  for(let i=0;i<26;i++){const t=rng(),w=rnd(220,760),h=rnd(180,720),cx=rnd(-60,W+60),cy=rnd(-60,H+60),rot=rnd(-.45,.45);
+    let acc=0,f=pal.f[pal.f.length-1];for(const e of pal.f){acc+=e[0];if(t<acc){f=e;break}}
+    piece(x,cx,cy,w,h,rot,f[1],(g,pw,ph)=>{if(rng()<.75){g.font=`900 ${rnd(140,420)}px ${G}`;g.fillStyle=f[2];g.textBaseline='middle';
+      g.fillText(words[Math.floor(rng()*words.length)],rnd(-pw*.9,-pw*.2),rnd(-ph*.3,ph*.3))}})}
+  shreds(x,W,H,9);x.fillStyle=pal.over;x.fillRect(0,0,W,H)}
+const box=H=>H>1600?{top:120,bot:H-240,y:300}:{top:52,bot:H-150,y:170};
+function ownCard(x,W,H,d){const M=64,{top,bot,y}=box(H);x.fillStyle='#e6e0d0';x.fillRect(0,0,W,H);
+  collageP(x,W,H,['ZUEN','KEXA'],{f:[[.42,'#efe9dc','#bdb6a5'],[.26,'#c9c2b0','#141414'],[.18,'#141414','#efe9dc'],[1,K.red,'#141414']],over:'rgba(250,246,236,.22)'});
+  // goiburua
+  band(x,-30,top-60,W+60,top+100,rnd(-.015,.015));x.drawImage(WC,M,top-18,52,52*418/212);
+  micro(x,['Buzon','Ziudadano'],M+74,top+8);micro(x,['Entzuleen','buzoia'],W/2,top+8,'center');micro(x,['Hala Bedi','irratia'],W-M,top+8,'right');
+  // «entzuleen Buzoia»
+  band(x,30,y,W-60,250,rnd(-.02,.02),'#efe9dc');
+  lay(x,W,H,g=>{g.translate(rnd(4,8),rnd(3,6));g.save();g.translate(M+10,y+30);g.rotate(-.015);heavy(g,'entzuleen',0,0,120,K.red);g.restore()},60);
+  lay(x,W,H,g=>{g.save();g.translate(M+10,y+30);g.rotate(-.015);heavy(g,'entzuleen',0,0,120,'#141414');g.restore()},220);
+  lay(x,W,H,g=>pix(g,'Buzoia',W-M-250,y+175,190,K.red,5,-.06),120);
+  // mezua orri beltzean, sinadurarekin
+  const sy=y+300,bottom=bot-30,bh=bottom-sy,cy0=sy+bh/2;
+  const P=fitText(x,d.text||' ',W-2*M-120,bh-150,H>1600?56:48,24,600,1.28,G);
+  const th=P.L.length*P.s*P.lh,ty=sy+30+Math.max(0,(bh-150-th)/2),ink=document.createElement('canvas');ink.width=W;ink.height=H;
+  lay(ink.getContext('2d'),W,H,g=>{g.fillStyle=K.ink;g.textBaseline='top';P.L.forEach((l,i)=>{g.font=`600 ${P.s}px ${G}`;g.fillText(l,M+90,ty+i*P.s*P.lh)});
+    const qs=P.s*2.1,ll=P.L.length-1;g.font=`600 ${P.s}px ${G}`;let qx=M+90+g.measureText(P.L[ll]).width+P.s*.12,qy=ty+ll*P.s*P.lh;
+    g.font=`900 ${qs}px ${G}`;if(qx+g.measureText('”').width>W-M-10){qx=M+90;qy+=P.s*P.lh}
+    g.fillStyle=K.red;g.textAlign='right';g.fillText('“',M+82,ty-qs*.12);g.textAlign='left';g.fillText('”',qx,qy-qs*.12);
+    g.textAlign='right';g.font=`800 44px ${G}`;g.fillText('— '+(d.name||'Entzule bat'),W-M-30,bottom-118);
+    g.font=`800 19px ${G}`;g.fillStyle='#b9b2a2';g.fillText((d.date||'').toUpperCase(),W-M-30,bottom-62);g.textAlign='left'},700);
+  piece(x,W/2,cy0,W-2*M+40,bh+30,rnd(-.012,.012),'#141414',g=>{g.save();g.globalAlpha=.95;g.drawImage(ink,-W/2,-cy0);g.restore()});
+  footer(x,W,H,bot)}
+// gure testu librea: azalaren eta amaieraren estiloa
+function freeCard(x,W,H,d){dark(x,W,H);const M=64,{top,bot}=box(H),y1=H>1600?320:180;frame(x,W,H,top,bot,{clean:true});
+  const T0=fitText(x,(d.title||'').toLowerCase()||' ',W-2*M,300,110,56,900,.95,G),th=Math.min(3,T0.L.length)*T0.s*.95,ih=d.img?380:0;
+  const P0=fitText(x,d.text||' ',W-2*M,bot-40-y1-60-th-40-ih,44,24,500,1.3,G),hh=60+th+40+ih+P0.L.length*P0.s*P0.lh;
+  let y=y1+Math.max(0,(bot-40-y1-hh)/2);
+  x.font=`900 30px ${G}`;x.fillStyle=K.red;x.textBaseline='top';x.fillText((d.label||'').toUpperCase(),M,y);micro(x,[d.date||''],W-M,y+6,'right');y+=60;
+  T0.L.slice(0,3).forEach((l,i)=>heavy(x,l,M,y+i*T0.s*.95,T0.s,K.ink));y+=th+40;
+  if(d.img){duo(x,d.img,M,y,W-2*M,340);y+=380}
+  x.fillStyle=K.ink;x.textBaseline='top';P0.L.forEach((l,i)=>{x.font=`500 ${P0.s}px ${G}`;x.fillText(l,M,y+i*P0.s*P0.lh)})}
+// oharrak
+function avisoCartel(x,W,H,d){dark(x,W,H);const M=64,{top,bot}=box(H),y1=H>1600?300:170;frame(x,W,H,top,bot,{clean:true});
+  const T=fitText(x,(d.title||'').toLowerCase()||' ',W-2*M,420,170,70,900,.95,G),th=Math.min(3,T.L.length)*T.s*.95;
+  const P0=fitText(x,d.text||' ',W-2*M-80,300,42,24,500,1.3,G),hh=160+th+50+(d.when?134:0)+P0.L.length*P0.s*P0.lh;
+  const y0=y1+Math.max(0,(bot-40-y1-hh)/2);if(d.script)lay(x,W,H,g=>pix(g,d.script,W/2,y0+70,150,K.red,5,-.05),120);const ty=y0+160;
+  T.L.slice(0,3).forEach((l,i)=>heavy(x,l,W/2,ty+i*T.s*.95,T.s,K.ink,'center'));let y=ty+th+50;
+  if(d.when){x.font=`900 84px ${G}`;const s=Math.min(84,84*(W-2*M)/x.measureText(d.when).width);lay(x,W,H,g=>heavy(g,d.when,W/2,y,s,K.red,'center'),120);y+=s+50}
+  x.fillStyle=K.ink;x.textAlign='center';x.textBaseline='top';P0.L.forEach((l,i)=>{x.font=`500 ${P0.s}px ${G}`;x.fillText(l,W/2,y+i*P0.s*P0.lh)});x.textAlign='left'}
+function avisoLista(x,W,H,d){dark(x,W,H);const M=64,{top,bot}=box(H),y1=H>1600?320:180;frame(x,W,H,top,bot,{clean:true});
+  const T=fitText(x,(d.title||'').toLowerCase()||' ',W-2*M,240,120,60,900,.95,G),it=d.items||[],th=Math.min(2,T.L.length)*T.s*.95;
+  const step=Math.min(150,(bot-40-y1-th-60)/Math.max(1,it.length)),hh=th+60+it.length*step,y0=y1+Math.max(0,(bot-40-y1-hh)/2);
+  T.L.slice(0,2).forEach((l,i)=>heavy(x,l,M,y0+i*T.s*.95,T.s,K.ink));const y=y0+th+60;
+  it.forEach((t,i)=>{lay(x,W,H,g=>heavy(g,String(i+1),M,y+i*step-10,96,K.red),120);
+    const P=fitText(x,t,W-2*M-110,step-20,44,26,600,1.2,G);x.fillStyle=K.ink;x.textBaseline='top';P.L.forEach((l,j)=>{x.font=`600 ${P.s}px ${G}`;x.fillText(l,M+110,y+i*step+j*P.s*P.lh)})})}
+function avisoIrudi(x,W,H,d){dark(x,W,H);const M=64,{top,bot}=box(H),gh=H>1600?400:260;
+  if(d.img)x.drawImage(duoMake(d.img,W+60,H+60),-30,-30);
+  let g=x.createLinearGradient(0,H*.35,0,H);g.addColorStop(0,'rgba(8,8,8,0)');g.addColorStop(.45,'rgba(8,8,8,.85)');g.addColorStop(1,'rgba(8,8,8,.96)');x.fillStyle=g;x.fillRect(0,0,W,H);
+  g=x.createLinearGradient(0,0,0,gh);g.addColorStop(0,'rgba(8,8,8,.85)');g.addColorStop(1,'rgba(8,8,8,0)');x.fillStyle=g;x.fillRect(0,0,W,gh);
+  frame(x,W,H,top,bot,{clean:true});
+  const P=fitText(x,d.text||' ',W-2*M,150,40,24,500,1.3,G),T=fitText(x,(d.title||'').toLowerCase()||' ',W-2*M,300,130,64,900,.95,G);
+  let y=bot-40-P.L.length*P.s*P.lh-(d.when?110:0);const TL=T.L.slice(0,3),tt=y-TL.length*T.s*.95-30;
+  if(d.script)lay(x,W,H,q=>pix(q,d.script,M+190,tt-70,140,K.red,5,-.06),120);
+  TL.forEach((l,i)=>heavy(x,l,M,tt+i*T.s*.95,T.s,K.ink));
+  if(d.when){lay(x,W,H,q=>heavy(q,d.when,M,y-10,70,K.red),120);y+=100}
+  x.fillStyle=K.ink;x.textBaseline='top';P.L.forEach((l,i)=>{x.font=`500 ${P.s}px ${G}`;x.fillText(l,M,y+i*P.s*P.lh)})}
+const AVISO={cartel:avisoCartel,lista:avisoLista,irudi:avisoIrudi};
+
 function slides(){const W=1080,H=fmt==='story'?1920:1350;
   const sg=(it,p)=>[W,H,it.url,tit(it),txt(it),stampText(it),iv(it.url),p].join('\u0001');
-  if(fmt!=='car')return cur?[{W,H,key:cur.url,sig:sg(cur,''),f:x=>comment(x,W,H,cur)}]:[];
+  if(mode==='free'){const d=fd();return[{W,H,clean:1,key:'free',sig:['f',W,H,JSON.stringify(d),iv('free')].join('\u0001'),f:x=>freeCard(x,W,H,{...d,img:imgs.get('free')})}]}
+  if(mode==='aviso'){const d=ad(),l=$('aLay').value;return[{W,H,clean:1,key:'aviso'+l,sig:['a',l,W,H,JSON.stringify(d),iv('aviso')].join('\u0001'),f:x=>AVISO[l](x,W,H,{...d,img:imgs.get('aviso')})}]}
+  const os=(it,p)=>['o',W,H,it.url,it.texto,it.name,it.fecha,p].join('\u0001'),one=(it,p,o)=>it.own?{W,H,key:it.url,sig:os(it,p),f:x=>ownCard(x,W,H,{text:it.texto,name:it.name,date:dLabel(it.fecha)})}:{W,H,key:it.url,sig:sg(it,p),f:x=>comment(x,W,H,it,o)};
+  if(fmt!=='car'){const c=mode==='own'?ocur:cur;return c?[one(c,'',{})]:[]}
   const n=car.length,cs=['c',W,H,$('cTit').value,$('cSub').value,$('cDesc').value,spanLabel(),car.map(c=>c.url).join()].join('\u0001');
-  return[{W,H,clean:1,key:'azala'+car.map(c=>c.url).join(),sig:cs,f:x=>cover(x,W,H,n)},...car.map((it,i)=>({W,H,key:it.url,sig:sg(it,`${i+2}/${n+2}`),f:x=>comment(x,W,H,it,{page:`${i+2}/${n+2}`})})),{W,H,clean:1,key:'amaiera',sig:'o'+W+H,f:x=>outro(x,W,H)}]}
+  return[{W,H,clean:1,key:'azala'+car.map(c=>c.url).join(),sig:cs,f:x=>cover(x,W,H,n)},...car.map((it,i)=>one(it,`${i+2}/${n+2}`,{page:`${i+2}/${n+2}`})),{W,H,clean:1,key:'amaiera',sig:'o'+W+H,f:x=>outro(x,W,H)}]}
 // txartel bakoitza behin marraztu eta gorde: edukia aldatzen ez bada, ez da berriro marrazten
 let ivc=0;const ivm=new WeakMap();const iv=u=>{const im=imgs.get(u);if(!im)return 0;if(!ivm.has(im))ivm.set(im,++ivc);return ivm.get(im)};
 const rc=new Map();
@@ -488,9 +666,9 @@ function render(s){if(s.sig&&rc.has(s.sig)){const c=rc.get(s.sig);rc.delete(s.si
 function mk(s){const c=document.createElement('canvas');c.width=s.W;c.height=s.H;const x=c.getContext('2d');seed(s.key+s.W+'x'+s.H+(s.v||''));s.f(x);if(!s.clean)grunge(x,s.W,s.H);return c}
 
 function draw(){mark(false);const v=$('view');v.innerHTML='';
-  $('edItem').hidden=!cur;$('edCar').hidden=fmt!=='car';
+  $('edItem').hidden=!cur||mode!=='udal';$('edCar').hidden=fmt!=='car';
   const S=slides();
-  if(!S.length){v.innerHTML='<div class="prev"><p class="note">Aukeratu mezu bat zerrendan.</p></div>';caption();return}
+  if(!S.length){v.innerHTML=`<div class="prev"><p class="note">${mode==='own'?'Sakatu «Mezu berria» edo aukeratu mezu bat ezkerreko zerrendan.':'Aukeratu mezu bat zerrendan.'}</p></div>`;caption();return}
   if(fmt!=='car'){const d=document.createElement('div');d.className='prev';d.append(render(S[0]));v.append(d)}
   else{const st=document.createElement('div');st.className='strip';
     S.forEach((s,i)=>{const d=document.createElement('div');d.className='slide';d.append(render(s));
@@ -502,7 +680,7 @@ function draw(){mark(false);const v=$('view');v.innerHTML='';
 let pT;
 $('view').onclick=e=>{const b=e.target.closest('button');if(!b)return;
   if(b.dataset.rm){car.splice(+b.dataset.rm,1);autoSub()}else if(b.dataset.mv){const i=+b.dataset.mv,j=i+ +b.dataset.d;if(j<0||j>=car.length)return;[car[i],car[j]]=[car[j],car[i]]}
-  renderList();draw()};
+  renderList();if(mode==='own')renderOwn();draw()};
 
 function setFmt(f){fmt=f;document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-pressed',t.dataset.f===f));draw()}
 document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>setFmt(t.dataset.f));
@@ -512,8 +690,11 @@ const TAGS='#BuzonZiudadano #HalaBedi #Gasteiz #VitoriaGasteiz #HerritarrenPosto
 const short=(s,n)=>s.length>n?s.slice(0,n).replace(/\s+\S*$/,'')+'…':s;
 let capDirty=false;$('cap').oninput=()=>capDirty=true;
 function caption(){if(capDirty&&document.activeElement===$('cap'))return;capDirty=false;let t='';
-  if(fmt==='car')t=`📮 ${$('cTit').value.trim()||'Aste honetako buzoia'}: ${spanLabel()}\n\n`+car.map((it,i)=>`${i+1}. ${tit(it)} (${it.tema})`).join('\n')+
+  if(mode==='free'){const d=fd();t=`${d.title}\n\n${d.text}\n\nBuzon Ziudadano · asteartero 21:00etan Hala Bedi irratian\n\n${TAGS}`}
+  else if(mode==='aviso'){const d=ad(),l=$('aLay').value;t=`📢 ${d.title}${d.when&&l!=='lista'?' · '+d.when:''}\n\n${l==='lista'?d.items.map((x,i)=>`${i+1}. ${x}`).join('\n'):d.text}\n\nBuzon Ziudadano · asteartero 21:00etan Hala Bedi irratian\n\n${TAGS}`}
+  else if(fmt==='car')t=`📮 ${$('cTit').value.trim()||'Aste honetako buzoia'}: ${spanLabel()}\n\n`+car.map((it,i)=>it.own?`${i+1}. «${short(it.texto.replace(/\n+/g,' '),60)}» — ${it.name||'entzule bat'} (entzuleen buzoia)`:`${i+1}. ${tit(it)} (${it.tema})`).join('\n')+
     `\n\nGasteizko Herritarren Postontzira iristen dena irakurri eta iruzkintzen dugu asteartero 21:00etan Hala Bedi irratian.\n\n${TAGS}`;
+  else if(mode==='own'){if(ocur)t=`📮 Entzuleen buzoia\n\n«${short(ocur.texto.replace(/\n+/g,' '),220)}» — ${ocur.name||'entzule bat'}\n\nZuk ere bidal dezakezu zure kexa: buzonziudadano.github.io\nAsteartero 21:00etan irakurtzen ditugu Hala Bedi irratian.\n\n${TAGS}`}
   else if(cur)t=`📮 «${short(txt(cur).replace(/\n+/g,' '),180)}»\n\n${tit(cur)} · ${cur.tema}\n\nHau eta beste hainbat mezu, asteartero 21:00etan Hala Bedi irratian.\n\n${TAGS}`;
   $('cap').value=t}
 
@@ -521,7 +702,7 @@ function caption(){if(capDirty&&document.activeElement===$('cap'))return;capDirt
 // txartel bakoitzaren PNGa behin sortu eta gorde (txartelak ez dira aldatzen marraztu ondoren)
 const blobC=new WeakMap();const blob=c=>{if(!blobC.has(c))blobC.set(c,new Promise(r=>c.toBlob(r,'image/png')));return blobC.get(c)};
 const slug=s=>(s||'buzoia').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40);
-function names(){return fmt==='car'?slides().map((s,i)=>`${carWeeks()[0]||'buzoia'}-karrusela-${String(i+1).padStart(2,'0')}.png`):[`${fmt==='story'?'istorioa':'post'}-${slug(cur&&tit(cur))}.png`]}
+function names(){return fmt==='car'?slides().map((s,i)=>`${carWeeks()[0]||'buzoia'}-karrusela-${String(i+1).padStart(2,'0')}.png`):[`${fmt==='story'?'istorioa':'post'}-${slug(mode==='free'?fd().title:mode==='aviso'?ad().title:mode==='own'?'entzuleak-'+(ocur&&ocur.name||''):cur&&tit(cur))}.png`]}
 function save(b,name){const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
 $('dl').onclick=async()=>{apply();const S=slides();if(!S.length)return toast('Ez dago ezer jaisteko');const N=names();
   if(fmt!=='car')return save(await blob(render(S[0])),N[0]);
