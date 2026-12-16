@@ -115,6 +115,8 @@
   <div id="pAviso" class="filt" hidden>
     <select id="aLay" aria-label="Diseinua"><option value="cartel">Kartela</option><option value="lista">Zerrenda</option><option value="irudi">Irudia atzealdean</option></select>
     <input id="aScript" type="text" aria-label="Hitz gorria" placeholder="Hitz gorria (Oharra, Berria…)" data-l="cartel irudi">
+    <p class="note" data-l="cartel irudi">Hitz gorria mugitzeko, arrastatu aurrebistan. <button class="btn ghost" id="aPos" style="padding:4px 10px;min-height:32px;font-size:12px">Berrezarri</button></p>
+    <input id="aDx" type="hidden"><input id="aDy" type="hidden">
     <input id="aTit" type="text" aria-label="Izenburua" placeholder="Izenburua">
     <input id="aWhen" type="text" aria-label="Noiz" placeholder="Noiz (adib. abenduaren 23 · 21:00)" data-l="cartel irudi">
     <textarea id="aTxt" rows="4" aria-label="Testu laburra" placeholder="Testu laburra" data-l="cartel irudi"></textarea>
@@ -144,6 +146,7 @@
   .ed h2{margin:6px 0 0;font-size:14px;letter-spacing:.16em;text-transform:uppercase}
   .ed small{color:var(--mut);font-size:13px}
   .note{font-size:13px;color:var(--mut);margin:0}
+  #view.drag canvas{touch-action:none;cursor:grab}
   .upd.pend{background:var(--red)}.upd.pend::after{content:' ●'}
   #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#f6f4e6;padding:10px 18px;font-weight:700;opacity:0;transition:opacity .2s;pointer-events:none}
   #toast.on{opacity:1}
@@ -326,11 +329,11 @@ try{own=JSON.parse(localStorage.getItem('bz-ig-own')||'[]')}catch(e){}
 const saveOwn=()=>{try{localStorage.setItem('bz-ig-own',JSON.stringify(own))}catch(e){}};
 const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const dLabel=iso=>{if(!/^\d{4}-\d\d-\d\d/.test(iso||''))return iso||'';const [y,m,d]=iso.slice(0,10).split('-').map(Number);return `${HILAK[m-1]}ren ${d}`};
-const FORM=['fLabel','fDate','fTit','fTxt','aLay','aScript','aTit','aWhen','aTxt','aItems'];
+const FORM=['fLabel','fDate','fTit','fTxt','aLay','aScript','aTit','aWhen','aTxt','aItems','aDx','aDy'];
 try{const f=JSON.parse(localStorage.getItem('bz-ig-form')||'{}');FORM.forEach(id=>{if(f[id]!=null)$(id).value=f[id]})}catch(e){}
 const saveForm=()=>{try{localStorage.setItem('bz-ig-form',JSON.stringify(Object.fromEntries(FORM.map(id=>[id,$(id).value]))))}catch(e){}};
 const fd=()=>({label:$('fLabel').value.trim(),date:$('fDate').value.trim(),title:$('fTit').value.trim(),text:$('fTxt').value.trim()});
-const ad=()=>({script:$('aScript').value.trim(),title:$('aTit').value.trim(),when:$('aWhen').value.trim(),text:$('aTxt').value.trim(),items:$('aItems').value.split('\n').map(t=>t.trim()).filter(Boolean)});
+const ad=()=>({dx:+$('aDx').value||0,dy:+$('aDy').value||0,script:$('aScript').value.trim(),title:$('aTit').value.trim(),when:$('aWhen').value.trim(),text:$('aTxt').value.trim(),items:$('aItems').value.split('\n').map(t=>t.trim()).filter(Boolean)});
 function setMode(m){mode=m;document.querySelectorAll('.mode').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
   $('pUdal').hidden=m!=='udal';$('pOwn').hidden=m!=='own';$('pFree').hidden=m!=='free';$('pAviso').hidden=m!=='aviso';
   const single=m==='free'||m==='aviso';document.querySelector('.tab[data-f=car]').hidden=single;if(single&&fmt==='car')fmt='post';
@@ -379,6 +382,16 @@ async function setImg(k,f){if(!f||!f.type.startsWith('image/'))return;try{imgs.s
 document.querySelectorAll('.kimg').forEach(i=>i.onchange=e=>{setImg(i.dataset.k,e.target.files[0]);e.target.value=''});
 document.querySelectorAll('.kdel').forEach(b=>b.onclick=()=>{imgs.delete(b.dataset.k);b.hidden=true;draw()});
 avisoFields();
+$('aPos').onclick=()=>{$('aDx').value=$('aDy').value='';saveForm();draw()};
+// arrastatu: dokumentuan entzun, aurrebistako canvasa marraztean ordezkatzen baita
+let drag=null,dragRaf=0;
+const cpos=(e,c)=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*c.width/r.width,(e.clientY-r.top)*c.height/r.height]};
+$('view').addEventListener('pointerdown',e=>{if(mode!=='aviso')return;const c=e.target.closest('canvas');if(!c||!c.box)return;const [x,y]=cpos(e,c),b=c.box;
+  if(Math.abs(x-b.cx)>b.w/2+40||Math.abs(y-b.cy)>b.h/2+40)return;e.preventDefault();drag={x,y,dx:+$('aDx').value||0,dy:+$('aDy').value||0}});
+document.addEventListener('pointermove',e=>{if(!drag)return;const c=$('view').querySelector('canvas');if(!c)return;const [x,y]=cpos(e,c);
+  $('aDx').value=Math.round(drag.dx+x-drag.x);$('aDy').value=Math.round(drag.dy+y-drag.y);
+  if(!dragRaf)dragRaf=requestAnimationFrame(()=>{dragRaf=0;draw()})});
+document.addEventListener('pointerup',()=>{if(!drag)return;drag=null;saveForm();draw()});
 
 const carWeeks=()=>{const w=[...new Set(car.map(it=>isoWeek(new Date(it.fecha))))].sort();return w.length?w:(weekId?[weekId]:[])};
 function spanLabel(){let p=$('dA').value,q=$('dB').value||p;p=p||q;
@@ -628,7 +641,7 @@ function freeCard(x,W,H,d){dark(x,W,H);const M=64,{top,bot}=box(H),y1=H>1600?320
 function avisoCartel(x,W,H,d){dark(x,W,H);const M=64,{top,bot}=box(H),y1=H>1600?300:170;frame(x,W,H,top,bot,{clean:true});
   const T=fitText(x,(d.title||'').toLowerCase()||' ',W-2*M,420,170,70,900,.95,G),th=Math.min(3,T.L.length)*T.s*.95;
   const P0=fitText(x,d.text||' ',W-2*M-80,300,42,24,500,1.3,G),hh=160+th+50+(d.when?134:0)+P0.L.length*P0.s*P0.lh;
-  const y0=y1+Math.max(0,(bot-40-y1-hh)/2);if(d.script)lay(x,W,H,g=>pix(g,d.script,W/2,y0+70,150,K.red,5,-.05),120);const ty=y0+160;
+  const y0=y1+Math.max(0,(bot-40-y1-hh)/2);if(d.script)scriptWord(x,W,H,d.script,W/2+(d.dx||0),y0+70+(d.dy||0),160,-.05);const ty=y0+160;
   T.L.slice(0,3).forEach((l,i)=>heavy(x,l,W/2,ty+i*T.s*.95,T.s,K.ink,'center'));let y=ty+th+50;
   if(d.when){x.font=`900 84px ${G}`;const s=Math.min(84,84*(W-2*M)/x.measureText(d.when).width);lay(x,W,H,g=>heavy(g,d.when,W/2,y,s,K.red,'center'),120);y+=s+50}
   x.fillStyle=K.ink;x.textAlign='center';x.textBaseline='top';P0.L.forEach((l,i)=>{x.font=`500 ${P0.s}px ${G}`;x.fillText(l,W/2,y+i*P0.s*P0.lh)});x.textAlign='left'}
@@ -645,11 +658,17 @@ function avisoIrudi(x,W,H,d){dark(x,W,H);const M=64,{top,bot}=box(H),gh=H>1600?4
   frame(x,W,H,top,bot,{clean:true});
   const P=fitText(x,d.text||' ',W-2*M,150,40,24,500,1.3,G),T=fitText(x,(d.title||'').toLowerCase()||' ',W-2*M,300,130,64,900,.95,G);
   let y=bot-40-P.L.length*P.s*P.lh-(d.when?110:0);const TL=T.L.slice(0,3),tt=y-TL.length*T.s*.95-30;
-  if(d.script)lay(x,W,H,q=>pix(q,d.script,M+190,tt-70,140,K.red,5,-.06),120);
+  if(d.script)scriptWord(x,W,H,d.script,M+190+(d.dx||0),tt-70+(d.dy||0),160,-.06);
   TL.forEach((l,i)=>heavy(x,l,M,tt+i*T.s*.95,T.s,K.ink));
   if(d.when){lay(x,W,H,q=>heavy(q,d.when,M,y-10,70,K.red),120);y+=100}
   x.fillStyle=K.ink;x.textBaseline='top';P.L.forEach((l,i)=>{x.font=`500 ${P.s}px ${G}`;x.fillText(l,M,y+i*P.s*P.lh)})}
 const AVISO={cartel:avisoCartel,lista:avisoLista,irudi:avisoIrudi};
+// hitz gorri mugigarria: itzal ilunarekin (argazki gainean ere irakurtzeko) eta higadura gutxiagorekin
+let lastBox=null;
+function scriptWord(x,W,H,t,cx,cy,size,rot){const px=4;
+  lay(x,W,H,g=>{g.globalAlpha=.85;for(const [a,b] of [[5,6],[-3,4],[3,-3]])pix(g,t,cx+a,cy+b,size,'#0c0c0c',px,rot)},900);
+  lay(x,W,H,g=>pix(g,t,cx,cy,size,K.red,px,rot),420);
+  const c=pixC[[t,size,K.red,px].join('|')];lastBox=c?{cx,cy,w:c.width*px,h:c.height*px*.7}:null}
 
 function slides(){const W=1080,H=fmt==='story'?1920:1350;
   const sg=(it,p)=>[W,H,it.url,tit(it),txt(it),stampText(it),iv(it.url),p].join('\u0001');
@@ -663,9 +682,9 @@ function slides(){const W=1080,H=fmt==='story'?1920:1350;
 let ivc=0;const ivm=new WeakMap();const iv=u=>{const im=imgs.get(u);if(!im)return 0;if(!ivm.has(im))ivm.set(im,++ivc);return ivm.get(im)};
 const rc=new Map();
 function render(s){if(s.sig&&rc.has(s.sig)){const c=rc.get(s.sig);rc.delete(s.sig);rc.set(s.sig,c);return c}const c=mk(s);if(s.sig){rc.set(s.sig,c);if(rc.size>22)rc.delete(rc.keys().next().value)}return c}
-function mk(s){const c=document.createElement('canvas');c.width=s.W;c.height=s.H;const x=c.getContext('2d');seed(s.key+s.W+'x'+s.H+(s.v||''));s.f(x);if(!s.clean)grunge(x,s.W,s.H);return c}
+function mk(s){const c=document.createElement('canvas');c.width=s.W;c.height=s.H;const x=c.getContext('2d');seed(s.key+s.W+'x'+s.H+(s.v||''));lastBox=null;s.f(x);c.box=lastBox;if(!s.clean)grunge(x,s.W,s.H);return c}
 
-function draw(){mark(false);const v=$('view');v.innerHTML='';
+function draw(){mark(false);const v=$('view');v.innerHTML='';v.classList.toggle('drag',mode==='aviso'&&fmt!=='car');
   $('edItem').hidden=!cur||mode!=='udal';$('edCar').hidden=fmt!=='car';
   const S=slides();
   if(!S.length){v.innerHTML=`<div class="prev"><p class="note">${mode==='own'?'Sakatu «Mezu berria» edo aukeratu mezu bat ezkerreko zerrendan.':'Aukeratu mezu bat zerrendan.'}</p></div>`;caption();return}
