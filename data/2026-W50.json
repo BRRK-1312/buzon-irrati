@@ -2804,10 +2804,6 @@
 "reactivado": true,
 "vecinos": [
 {
-"autor": "s",
-"fecha": "2026-12-09T17:44:37"
-},
-{
 "autor": "Con miedo a ser atropellado",
 "fecha": "2026-12-10T08:12:45"
 }
@@ -2862,12 +2858,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "IUO",
-"fecha": "2026-12-09T17:03:42"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 15.7
@@ -2939,12 +2930,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.O.Z.",
-"fecha": "2026-12-09T14:18:59"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 18.8
@@ -3130,10 +3116,6 @@
 "reactivado": false,
 "vecinos": [
 {
-"autor": "E.S.",
-"fecha": "2026-12-09T23:48:35"
-},
-{
 "autor": "Marilo",
 "fecha": "2026-12-10T09:19:56"
 },
@@ -3195,12 +3177,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.M.",
-"fecha": "2026-12-09T21:24:02"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 13.1
@@ -3516,12 +3493,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "jose moreno",
-"fecha": "2026-12-09T13:30:49"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 22.5
@@ -4109,16 +4081,11 @@
 "vecinos": [
 {
 "autor": "J.M.G.",
-"fecha": "2026-12-09T23:21:14"
-},
-{
-"autor": "J.M.G.",
 "fecha": "2026-12-10T23:46:06"
 }
 ],
 "espera_desde": "2026-12-10T23:46:06",
 "respuestas_h": [
-160.7,
 8.6
 ],
 "texto": "Informo de un par de farolas fundidas en la calle peatonal Sebastián Hurtado de Corcuera, que va de C/ José Antxotegi a C/Pablo Neruda, entre el Hospital y las oficinas de Lanbide. Están ubicadas a la altura del nuevo edificio acristalado de Urgencias. Ruego su revisión y reparación. Gracias."
@@ -4299,12 +4266,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Jose",
-"fecha": "2026-12-09T09:03:25"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 46.8
@@ -4330,16 +4292,7 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "vecino preocupado",
-"fecha": "2026-12-09T21:13:20"
-},
-{
-"autor": "A.S.R.",
-"fecha": "2026-12-09T21:58:23"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 35.0
@@ -5204,18 +5157,6 @@
 "canal": "movil",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "M.M.D.",
-"fecha": "2026-12-09T09:02:15"
-},
-{
-"autor": "A",
-"fecha": "2026-12-09T18:54:52"
-},
-{
-"autor": "a.b.b.",
-"fecha": "2026-12-09T19:46:42"
-},
 {
 "autor": "Vitoriano decepcionado",
 "fecha": "2026-12-11T15:12:15"
@@ -6235,10 +6176,6 @@
 "vecinos": [
 {
 "autor": "L.C.G.",
-"fecha": "2026-12-09T21:43:50"
-},
-{
-"autor": "L.C.G.",
 "fecha": "2026-12-11T20:23:08"
 },
 {
@@ -6917,9 +6854,7 @@
 }
 ],
 "espera_desde": "2026-12-10T12:38:36",
-"respuestas_h": [
-34.5
-],
+"respuestas_h": [],
 "texto": "Hasta 9 bolsas de basura llenas de plásticos sobre todo, hemos recogido esta mañana de los márgenes del río Perretxin solamente en el tramo comprendido entre las calles Mahatma Gandhi y Naciones Unidas durante unas pocas horas a iniciativa de unos pocos vecinos del barrio de Zabalgana. Aparte de la irresponsabilidad de muchos y su despreocupación por el medio ambiente, cuestionaría el sistema de recogida y limpieza de la contrata de turno del Ayuntamiento que poco o nada hace para eliminar estos residuos acumulados en parques y áreas verdes de la ciudad. ¿Para qué sirven estas partidas millonarias de los presupuestos municipales?"
 },
 {
