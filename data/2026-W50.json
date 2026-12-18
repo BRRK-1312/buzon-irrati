@@ -4344,12 +4344,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "E.G.P.",
-"fecha": "2026-12-10T11:31:59"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 20.9
@@ -4398,12 +4393,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.C.O.",
-"fecha": "2026-12-10T13:37:16"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 19.0
@@ -4426,12 +4416,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "H.V.",
-"fecha": "2026-12-10T16:55:39"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 15.7
@@ -4457,12 +4442,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "E.A.L.",
-"fecha": "2026-12-10T13:51:53"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 18.8
@@ -4485,12 +4465,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "C",
-"fecha": "2026-12-10T11:30:44"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 21.3
@@ -4513,12 +4488,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "H.V.",
-"fecha": "2026-12-10T16:47:54"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 16.1
@@ -4541,12 +4511,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "xulfami",
-"fecha": "2026-12-10T19:05:30"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 14.0
@@ -4763,14 +4728,6 @@
 "canal": "web",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "P.G.B.",
-"fecha": "2026-12-10T21:46:18"
-},
-{
-"autor": "F.",
-"fecha": "2026-12-10T22:33:03"
-},
 {
 "autor": "N",
 "fecha": "2026-12-11T10:11:53"
@@ -5955,10 +5912,6 @@
 "reactivado": false,
 "vecinos": [
 {
-"autor": "M.LD.E.",
-"fecha": "2026-12-10T14:55:56"
-},
-{
 "autor": "El Pobrecito hablador",
 "fecha": "2026-12-12T09:46:43"
 }
@@ -6192,9 +6145,7 @@
 }
 ],
 "espera_desde": "2026-12-11T20:23:08",
-"respuestas_h": [
-9.6
-],
+"respuestas_h": [],
 "texto": "Quisiera trasladar al Ayuntamiento mi preocupación por la escasa iluminación que presenta Vitoria-Gasteiz en numerosas zonas de la ciudad. Son frecuentes las quejas vecinales por farolas fundidas o averiadas, pero considero que el problema va mucho más allá del mantenimiento puntual del alumbrado. Existe una falta generalizada de intensidad lumínica en muchas calles y espacios públicos que genera una sensación de oscuridad e inseguridad, tanto en el centro como en los barrios periféricos. Zabalgana es un ejemplo de ello. La iluminación de una ciudad no debería limitarse a garantizar que las farolas estén encendidas. Debe proporcionar una visibilidad adecuada, transmitir seguridad a quienes pasean por sus calles y contribuir a crear espacios públicos agradables y acogedores. Es difícil entender que una ciudad como Vitoria-Gasteiz presente en tantas zonas una iluminación tan pobre, especialmente cuando basta con visitar otras ciudades para comprobar cómo, además de utilizar sistemas de alumbrado más eficientes y con mayor capacidad lumínica, se cuida también la iluminación ornamental de edificios públicos, monumentos y espacios emblemáticos. Es una pena pasear por nuestra ciudad y encontrarse con calles y edificios prácticamente a oscuras, desaprovechando además el potencial estético y patrimonial que tenemos. Quisiera hacer una mención especial a la Catedral nueva, un edificio emblemático de Vitoria-Gasteiz que carece de una iluminación exterior que permita poner en valor su arquitectura junto con sus vidrieras. En otras ciudades, los edificios patrimoniales son auténticos protagonistas de la iluminación nocturna, se realzan y se convierten en parte de la identidad de la ciudad. No se entiende que un monumento de esta relevancia no reciba la atención que merece, tanto desde el punto de vista de su puesta en valor como de su conservacion. Vitoria-Gasteiz merece ser una ciudad bien iluminada, segura y atractiva también por la noche. La iluminación no es un lujo ni un mero elemento decorativo: es una inversión en seguridad, bienestar, patrimonio y calidad de vida para sus ciudadanos. Espero que esta sugerencia sea tenida en cuenta y se traduzca en alguna revisión por parte del ayuntamiento."
 },
 {
@@ -6840,14 +6791,6 @@
 "canal": "web",
 "reactivado": true,
 "vecinos": [
-{
-"autor": "M.A.G.",
-"fecha": "2026-12-10T12:38:36"
-},
-{
-"autor": "Josu",
-"fecha": "2026-12-10T15:34:31"
-},
 {
 "autor": "Oihanzaina",
 "fecha": "2026-12-12T21:54:37"
