@@ -402,16 +402,7 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.A.L.",
-"fecha": "2026-12-13T19:56:14"
-},
-{
-"autor": "J.A.G",
-"fecha": "2026-12-13T20:43:58"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 13.9
@@ -774,12 +765,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Vitoria",
-"fecha": "2026-12-13T22:40:12"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 13.7
@@ -921,12 +907,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "RG67",
-"fecha": "2026-12-13T20:48:23"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 16.4
@@ -1769,12 +1750,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "jon",
-"fecha": "2026-12-13T21:45:49"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 16.5
@@ -2002,12 +1978,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.M.G.",
-"fecha": "2026-12-13T11:26:58"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 27.1
@@ -2394,14 +2365,6 @@
 "canal": "web",
 "reactivado": true,
 "vecinos": [
-{
-"autor": "M.C.A.",
-"fecha": "2026-12-13T16:19:51"
-},
-{
-"autor": "J.A.G",
-"fecha": "2026-12-13T17:13:50"
-},
 {
 "autor": "MCA",
 "fecha": "2026-12-15T07:16:46"
@@ -6124,7 +6087,7 @@
 "fecha": "2026-12-18T10:03:36",
 "fecha_aprox": false,
 "animo": "normal",
-"extracto": "Y ya de paso instalar una fuente en la zona de los bancos para no tener que subir a la calle de arriba a beber agua. Gracias.",
+"extracto": "Y ya de paso instalar una fuente en la zona de los bancos para no tener que subir a la calle de arriba a beber agua. Gracias. <strong><br/><br/>Para...",
 "respuesta_ayto": true,
 "tema": "Zonas verdes",
 "area": "Espacio público",
@@ -6358,7 +6321,7 @@
 "fecha": "2026-12-18T17:15:19",
 "fecha_aprox": false,
 "animo": "normal",
-"extracto": "Hay 5.000 mil viviendas vacías a la venta, ¿no? ¿Verdad? Pues entonces cállate la boca porque no es una solución, listillo.",
+"extracto": "Hay 5.000 mil viviendas vacías a la venta, ¿no? ¿Verdad? [Eliminado] porque no es una solución, [Eliminado]",
 "respuesta_ayto": false,
 "tema": "Planeamiento de la ciudad",
 "area": "Urbanismo - Vivienda",
@@ -6384,7 +6347,7 @@
 ],
 "espera_desde": "2026-12-18T13:11:31",
 "respuestas_h": [],
-"texto": "La ciudad crece en cuanto a número de habitantes, sin embargo el ayuntamiento aprueba en diciembre de 2025 un PGOU que restringe la oferta de terrenos clasificados como urbanizables para que no se pueda construir con la escasez de vivienda que hay. Sois unos incompetentes y estáis [[eliminado jo…endo]] la vida a mucha gente que necesita una vivienda. LIBEREN SUELO, PERMITAN CONSTRUIR, AGILICEN LAS LICENCIAS."
+"texto": "La ciudad crece en cuanto a número de habitantes, sin embargo el ayuntamiento aprueba en diciembre de 2025 un PGOU que restringe la oferta de terrenos clasificados como urbanizables para que no se pueda construir con la escasez de vivienda que hay. Sois unos incompetentes y estáis [Eliminado] la vida a mucha gente que necesita una vivienda. LIBEREN SUELO, PERMITAN CONSTRUIR, AGILICEN LAS LICENCIAS."
 },
 {
 "titulo": "ARREGLAR LA CARRETERA PARKING JACINTO BENAVENTE",
@@ -6795,7 +6758,7 @@
 {
 "titulo": "Farolas fundidas en calle Gernika Arbola",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391505&claveAsuntoGestorCom=829582&claveAreaCom=",
-"fecha": "2026-12-19T10:57:00",
+"fecha": "2026-12-19T10:57:13",
 "fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Quiero informar de un par de farolas fundidas en la calle Gernika Arbola del Barrio de Lakua-Arriaga con luminarias esféricas. Concretamente...",
@@ -6811,17 +6774,17 @@
 "vecinos": [
 {
 "autor": "J.M.G.",
-"fecha": "2026-12-19T10:57:00"
+"fecha": "2026-12-19T10:57:13"
 }
 ],
-"espera_desde": "2026-12-19T10:57:00",
+"espera_desde": "2026-12-19T10:57:13",
 "respuestas_h": [],
 "texto": "Quiero informar de un par de farolas fundidas en la calle Gernika Arbola del Barrio de Lakua-Arriaga con luminarias esféricas. Concretamente están ubicadas en el cruce de C/ Gernika Arbola con C/ Juntas Generales (junto a un buzón de correos) y otra en la zona peatonal en el lateral del Colegio Padre Orbiso y Itxastola Umandi. Gracias por su revisión."
 },
 {
 "titulo": "Farola fundida en calle San Viator",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391506&claveAsuntoGestorCom=829583&claveAreaCom=",
-"fecha": "2026-12-19T11:00:00",
+"fecha": "2026-12-19T11:00:50",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "Quiero informar de una farola alta fundida en calle San Viator, casi en el cruce con calle Argentina, en el lateral del Polideportivo San Andrés....",
@@ -6837,17 +6800,17 @@
 "vecinos": [
 {
 "autor": "J.M.G.",
-"fecha": "2026-12-19T11:00:00"
+"fecha": "2026-12-19T11:00:50"
 }
 ],
-"espera_desde": "2026-12-19T11:00:00",
+"espera_desde": "2026-12-19T11:00:50",
 "respuestas_h": [],
 "texto": "Quiero informar de una farola alta fundida en calle San Viator, casi en el cruce con calle Argentina, en el lateral del Polideportivo San Andrés. Concretamente en la acera junto al Colegio Luis Dorao. Muchas gracias por su revisión y reparación."
 },
 {
 "titulo": "Farola fundida en rotonda de Avda. Zabalgana y calle Naciones Unidas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391507&claveAsuntoGestorCom=829584&claveAreaCom=",
-"fecha": "2026-12-19T11:16:00",
+"fecha": "2026-12-19T11:16:50",
 "fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Informo de una farola alta fundida en la rotonda de Avda. Zabalgana y calle Naciones Unidas, hacia el lado este. Agradecería su reparación....",
@@ -6863,10 +6826,10 @@
 "vecinos": [
 {
 "autor": "J.M.G.",
-"fecha": "2026-12-19T11:16:00"
+"fecha": "2026-12-19T11:16:50"
 }
 ],
-"espera_desde": "2026-12-19T11:16:00",
+"espera_desde": "2026-12-19T11:16:50",
 "respuestas_h": [],
 "texto": "Informo de una farola alta fundida en la rotonda de Avda. Zabalgana y calle Naciones Unidas, hacia el lado este. Agradecería su reparación. Un saludo."
 },
@@ -7185,7 +7148,7 @@
 {
 "titulo": "Bicis",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391528&claveAsuntoGestorCom=829605&claveAreaCom=",
-"fecha": "2026-12-19T14:06:00",
+"fecha": "2026-12-19T14:06:06",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "La calle simon de anda en los pares del numero 2 esta lleno de bicis atadas a arboles,farolas.",
@@ -7201,17 +7164,20 @@
 "vecinos": [
 {
 "autor": "L.U.I.",
-"fecha": "2026-12-19T14:06:00"
+"fecha": "2026-12-19T14:06:06"
 }
 ],
-"espera_desde": "2026-12-19T14:06:00",
+"espera_desde": "2026-12-19T14:06:06",
 "respuestas_h": [],
-"texto": "La calle simon de anda en los pares del numero 2 esta lleno de bicis atadas a arboles,farolas."
+"texto": "La calle simon de anda en los pares del numero 2 esta lleno de bicis atadas a arboles,farolas. Ver archivo adjunto",
+"fotos": [
+"912919"
+]
 },
 {
 "titulo": "Piscina 50m y actividades findes",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391529&claveAsuntoGestorCom=829606&claveAreaCom=",
-"fecha": "2026-12-19T14:07:00",
+"fecha": "2026-12-19T14:07:02",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Aquí este espacio no sirve para nada, ni te llaman ni tú queja es leída.Tras 3 escritos anteriores poner y quitar carteles con medidas de la longitud...",
@@ -7227,10 +7193,10 @@
 "vecinos": [
 {
 "autor": "R.U.F.",
-"fecha": "2026-12-19T14:07:00"
+"fecha": "2026-12-19T14:07:02"
 }
 ],
-"espera_desde": "2026-12-19T14:07:00",
+"espera_desde": "2026-12-19T14:07:02",
 "respuestas_h": [],
 "texto": "Aquí este espacio no sirve para nada, ni te llaman ni tú queja es leída.Tras 3 escritos anteriores poner y quitar carteles con medidas de la longitud de piscina de mendizorrotza se la pasan por donde les viene bien. Ponen unos horarios y les da igual, no somos respetados los usuarios que vamos a entrenar y nadar, es una vergüenza, estamos muchas gente harta del mangoneo que hay con los carteles avisadores y medidas de la piscina."
 },
@@ -7411,7 +7377,7 @@
 {
 "titulo": "Parking Mendizorrotza cerrado",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391536&claveAsuntoGestorCom=829613&claveAreaCom=",
-"fecha": "2026-12-19T22:58:00",
+"fecha": "2026-12-19T22:58:44",
 "fecha_aprox": false,
 "animo": "triste",
 "extracto": "Sábado 19 de diciembre, a las 9 de la mañana el parking público de Mendizorrotza está cerrado porque mañana domingo es la media maratón. Hoy sábado,...",
@@ -7427,18 +7393,18 @@
 "vecinos": [
 {
 "autor": "Txemi",
-"fecha": "2026-12-19T22:58:00"
+"fecha": "2026-12-19T22:58:44"
 }
 ],
-"espera_desde": "2026-12-19T22:58:00",
+"espera_desde": "2026-12-19T22:58:44",
 "respuestas_h": [],
 "texto": "Sábado 19 de diciembre, a las 9 de la mañana el parking público de Mendizorrotza está cerrado porque mañana domingo es la media maratón. Hoy sábado, a la mañana es la fiesta del Olentzero para los txikis en los frontones. A la tarde las finales del Campeonato Provincial de pelota en todas las modalidades y además en el Polideportivo Festival de Gimnasia. Nos mandan a aparcar a Mendizábala. No es más lógico que se queden con Mendizábala para la maratón y nos dejen Mendizorrotza para el resto? Con los cierres por el fútbol ya tenemos suficiente."
 },
 {
 "titulo": "Centralita de radio taxis",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=295385&claveAsuntoGestorCom=685780&claveAreaCom=",
-"fecha": "2026-12-20T02:32:11.978635",
-"fecha_aprox": true,
+"fecha": "2026-12-20T02:31:00",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Basicamente, INUTIL llamar por telefono para pedir un taxi. Si no te dan el servicio = INUTIL De hecho diria NEFASTO!! Porque la que...",
 "respuesta_ayto": true,
@@ -7452,12 +7418,8 @@
 "reactivado": true,
 "vecinos": [
 {
-"autor": "I.P.S.",
-"fecha": "2026-12-13T16:06:29"
-},
-{
 "autor": "A.Z.L.",
-"fecha": "2026-12-20T02:32:11.978635"
+"fecha": "2026-12-20T02:31:00"
 }
 ],
 "espera_desde": "2026-08-27T14:55:38",
@@ -7467,8 +7429,8 @@
 {
 "titulo": "Contaminación acústica continuada y molestias en Gardelegui",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=380468&claveAsuntoGestorCom=813707&claveAreaCom=",
-"fecha": "2026-12-20T07:32:11.978635",
-"fecha_aprox": true,
+"fecha": "2026-12-20T06:50:00",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Llevo 2 dias con unos pitidos insoportable en los oídos por culpa de la [Eliminado] MAQUINA también es algo que ya os comente..y os da igual TODO Indignada",
 "respuesta_ayto": false,
@@ -7481,10 +7443,6 @@
 "canal": "web",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "A.M",
-"fecha": "2026-12-13T22:33:46"
-},
 {
 "autor": "Vecina CANSADA A.M",
 "fecha": "2026-12-14T22:29:48"
@@ -7503,7 +7461,7 @@
 },
 {
 "autor": "Indignada AM",
-"fecha": "2026-12-20T07:32:11.978635"
+"fecha": "2026-12-20T06:50:00"
 }
 ],
 "espera_desde": "2026-08-24T08:28:14",
@@ -7543,7 +7501,7 @@
 {
 "titulo": "Lonja ocupada",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391540&claveAsuntoGestorCom=829617&claveAreaCom=",
-"fecha": "2026-12-20T11:55:59.150982",
+"fecha": "2026-12-20T11:56:00",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "A finales de septiembre de 2026, el dueño del local interpuso finalmente la denuncia formal para solicitar el desalojo, desbloqueando el...",
@@ -7559,18 +7517,18 @@
 "vecinos": [
 {
 "autor": "Hartos",
-"fecha": "2026-12-20T12:32:11.978635"
+"fecha": "2026-12-20T11:56:00"
 }
 ],
-"espera_desde": "2026-12-20T12:32:11.978635",
+"espera_desde": "2026-12-20T11:56:00",
 "respuestas_h": [],
 "texto": "A finales de septiembre de 2026, el dueño del local interpuso finalmente la denuncia formal para solicitar el desalojo, desbloqueando el procedimiento judicial tras más de dos años de ocupación. Para facilitar la vía judicial y controlar el foco de conflictividad (que llegó a acumular más de 125 intervenciones de la Policía Local en nueve meses), en agosto de 2026 se realizó un control preventivo en el que se identificó a 9 ocupantes en el interior. El ayuntamiento confirmó a finales de septiembre de 2026 que la lonja de Bruno Villarreal 5 es uno de los cuatro bajos de la ciudad con procedimientos abiertos en marcha para expulsar a sus moradores ilegales, a la espera de que el juzgado ejecute el lanzamiento. Estamos esperando a que los echen y que se vayan por donde han venido. Muy hartos"
 },
 {
 "titulo": "Asientos transporte público",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391537&claveAsuntoGestorCom=829614&claveAreaCom=",
-"fecha": "2026-12-20T12:32:11.978635",
-"fecha_aprox": true,
+"fecha": "2026-12-20T12:06:00",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "El otro dia al subir al.autobus acompañando a una persona mayor estanban los cuatro asientos reservados ocupados y, nadie tuvo la iniciativa de ceder...",
 "respuesta_ayto": false,
@@ -7585,18 +7543,18 @@
 "vecinos": [
 {
 "autor": "J.M.A.",
-"fecha": "2026-12-20T06:32:11.978635"
+"fecha": "2026-12-20T06:32:00"
 },
 {
 "autor": "Da vergüenza",
-"fecha": "2026-12-20T08:32:11.978635"
+"fecha": "2026-12-20T07:48:00"
 },
 {
 "autor": "F.O.",
-"fecha": "2026-12-20T12:32:11.978635"
+"fecha": "2026-12-20T12:06:00"
 }
 ],
-"espera_desde": "2026-12-20T06:32:11.978635",
+"espera_desde": "2026-12-20T06:32:00",
 "respuestas_h": [],
 "texto": "Deberían poner pegatinas como las que hay ahora, de reserva del 100% de todos los asientos, a la entrada de los transportes públicos para las personas necesitadas, porque en la actualidad cantidad de ancianos, que somos de los colectivos que más usamos el transporte público, tenemos que ir de pies porque nadie nos cede un asiento. Gracias."
 },
@@ -7629,8 +7587,8 @@
 {
 "titulo": "Semaforos Av.Gasteiz con Chile",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391403&claveAsuntoGestorCom=829378&claveAreaCom=",
-"fecha": "2026-12-20T14:32:11.978635",
-"fecha_aprox": true,
+"fecha": "2026-12-20T13:33:00",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "La misma situación ocurre en calle Nieves Cano- Castro Urdiales y en cruce Los Herrán- Florida. Asco de",
 "respuesta_ayto": false,
@@ -7649,7 +7607,7 @@
 },
 {
 "autor": "Asco de ciudad",
-"fecha": "2026-12-20T13:32:11.978635"
+"fecha": "2026-12-20T13:33:00"
 }
 ],
 "espera_desde": "2026-12-17T13:36:48",
@@ -7657,36 +7615,10 @@
 "texto": "Buenos días, Me he dado cuenta que ahora cuando pasa el tranvía en el cruce de la Av. Gasteiz con la C/ Chile se cierran todos los semáforos para vehículos. Incluyendo los de la Av. Gasteiz que no están afectados en absoluto por el tranvía. Hay algún motivo? Me parece absurdo, la Avenida es cada vez mas intransitable en coche. No puede ser que los semáforos en sentido Honduras estén completamente descoordinados. En fin, espero vuestra respuesta. Un saludo."
 },
 {
-"titulo": "LÍNEA 10 NO PASA BUS",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391546&claveAsuntoGestorCom=829628&claveAreaCom=",
-"fecha": "2026-12-20T14:32:11.978635",
-"fecha_aprox": true,
-"animo": "muy_triste",
-"extracto": "Llego a las 13:20 a la parada de Guillermo Elio para coger el bus que supuestamente sale a las 13:20 de La Ilíada. Pasan varios autobuses de los que...",
-"respuesta_ayto": false,
-"tema": "TUVISA. Autobuses urbanos",
-"area": "Movilidad y transporte",
-"autor": "V.C.O.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "V.C.O.",
-"fecha": "2026-12-20T14:32:11.978635"
-}
-],
-"espera_desde": "2026-12-20T14:32:11.978635",
-"respuestas_h": [],
-"texto": "Llego a las 13:20 a la parada de Guillermo Elio para coger el bus que supuestamente sale a las 13:20 de La Ilíada. Pasan varios autobuses de los que vuelven del centro, pero ni rastro del bus dirección Zabalgana. Diluvia, empapado, me subo al bus a las 13:45. Ya me parece que los domingos la frecuencia de 20 minutos es demasiado, pero si encima algún autobús no pasa. Yo ya no me fío de Tuvisa. Porque lo peor es que no es la primera vez."
-},
-{
 "titulo": "Queja de tuvisa",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391545&claveAsuntoGestorCom=829627&claveAreaCom=",
-"fecha": "2026-12-20T14:32:11.978635",
-"fecha_aprox": true,
+"fecha": "2026-12-20T13:48:00",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Ayer mi madre se subió al bus de 21'45 el 6 en olaguibel 20 donde Bar Amaranto Arranca el autobús y no espera a que se sienta mi madre y se...",
 "respuesta_ayto": false,
@@ -7701,18 +7633,44 @@
 "vecinos": [
 {
 "autor": "A.L.A.",
-"fecha": "2026-12-20T14:32:11.978635"
+"fecha": "2026-12-20T13:48:00"
 }
 ],
-"espera_desde": "2026-12-20T14:32:11.978635",
+"espera_desde": "2026-12-20T13:48:00",
 "respuestas_h": [],
 "texto": "Ayer mi madre se subió al bus de 21'45 el 6 en olaguibel 20 donde Bar Amaranto Arranca el autobús y no espera a que se sienta mi madre y se cae,el conductor no salió de la cabina ni pregunto ni siquiera si estaba bien o mal,me tuvo que ayudar un hombre para levantarla y gracias a el se pudo levantar,me parece un vergüenza que no se inmutó"
 },
 {
+"titulo": "LÍNEA 10 NO PASA BUS",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391546&claveAsuntoGestorCom=829628&claveAreaCom=",
+"fecha": "2026-12-20T13:51:00",
+"fecha_aprox": false,
+"animo": "muy_triste",
+"extracto": "Llego a las 13:20 a la parada de Guillermo Elio para coger el bus que supuestamente sale a las 13:20 de La Ilíada. Pasan varios autobuses de los que...",
+"respuesta_ayto": false,
+"tema": "TUVISA. Autobuses urbanos",
+"area": "Movilidad y transporte",
+"autor": "V.C.O.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "V.C.O.",
+"fecha": "2026-12-20T13:51:00"
+}
+],
+"espera_desde": "2026-12-20T13:51:00",
+"respuestas_h": [],
+"texto": "Llego a las 13:20 a la parada de Guillermo Elio para coger el bus que supuestamente sale a las 13:20 de La Ilíada. Pasan varios autobuses de los que vuelven del centro, pero ni rastro del bus dirección Zabalgana. Diluvia, empapado, me subo al bus a las 13:45. Ya me parece que los domingos la frecuencia de 20 minutos es demasiado, pero si encima algún autobús no pasa. Yo ya no me fío de Tuvisa. Porque lo peor es que no es la primera vez."
+},
+{
 "titulo": "Curso de Pádel Mendizorrotza",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391547&claveAsuntoGestorCom=829629&claveAreaCom=",
-"fecha": "2026-12-20T14:32:11.978635",
-"fecha_aprox": true,
+"fecha": "2026-12-20T14:00:00",
+"fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Un curso muy recomendable para iniciarte en el Pádel . Destacar la profesionalidad de Asier que ha hecho que el curso sea muy dinámico y divertido ....",
 "respuesta_ayto": false,
@@ -7727,18 +7685,18 @@
 "vecinos": [
 {
 "autor": "J.S.A.",
-"fecha": "2026-12-20T14:32:11.978635"
+"fecha": "2026-12-20T14:00:00"
 }
 ],
-"espera_desde": "2026-12-20T14:32:11.978635",
+"espera_desde": "2026-12-20T14:00:00",
 "respuestas_h": [],
 "texto": "Un curso muy recomendable para iniciarte en el Pádel . Destacar la profesionalidad de Asier que ha hecho que el curso sea muy dinámico y divertido . Un 10."
 },
 {
 "titulo": "Paso de cebra",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391548&claveAsuntoGestorCom=829630&claveAreaCom=",
-"fecha": "2026-12-20T15:32:11.978635",
-"fecha_aprox": true,
+"fecha": "2026-12-20T15:29:00",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Mi queja es por el paso de cebra de el inicio de beato Tomás de Zumárraga desde cercas bajas. La gente coge las curvas pisando la acera, y a toda...",
 "respuesta_ayto": false,
@@ -7753,18 +7711,21 @@
 "vecinos": [
 {
 "autor": "M.M.I.",
-"fecha": "2026-12-20T15:32:11.978635"
+"fecha": "2026-12-20T15:29:00"
 }
 ],
-"espera_desde": "2026-12-20T15:32:11.978635",
+"espera_desde": "2026-12-20T15:29:00",
 "respuestas_h": [],
-"texto": "Mi queja es por el paso de cebra de el inicio de beato Tomás de Zumárraga desde cercas bajas. La gente coge las curvas pisando la acera, y a toda velocidad. En 2026 casi me han podido atropellar 17 veces. Tengo dos hijas pequeñas y no me parece para nada seguro. Para cuando una solución al respecto?"
+"texto": "Mi queja es por el paso de cebra de el inicio de beato Tomás de Zumárraga desde cercas bajas. La gente coge las curvas pisando la acera, y a toda velocidad. En 2026 casi me han podido atropellar 17 veces. Tengo dos hijas pequeñas y no me parece para nada seguro. Para cuando una solución al respecto? Ver archivo adjunto",
+"fotos": [
+"912944"
+]
 },
 {
 "titulo": "Gatos sin afecto en CPA",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387123&claveAsuntoGestorCom=822663&claveAreaCom=",
-"fecha": "2026-12-20T17:32:11.978635",
-"fecha_aprox": true,
+"fecha": "2026-12-20T16:46:00",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Me encanta su respuesta : \"Le agradecemos sinceramente su interés y su sensibilidad hacia los animales, que compartimos plenamente\" y \"reconocemos el...",
 "respuesta_ayto": true,
@@ -7779,10 +7740,10 @@
 "vecinos": [
 {
 "autor": "Yo",
-"fecha": "2026-12-20T17:32:11.978635"
+"fecha": "2026-12-20T16:46:00"
 }
 ],
-"espera_desde": "2026-12-20T17:32:11.978635",
+"espera_desde": "2026-12-20T16:46:00",
 "respuestas_h": [
 1224.0
 ],
@@ -7791,8 +7752,8 @@
 {
 "titulo": "Colonias felinas",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=387973&claveAsuntoGestorCom=823983&claveAreaCom=",
-"fecha": "2026-12-20T17:32:11.978635",
-"fecha_aprox": true,
+"fecha": "2026-12-20T16:56:00",
+"fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "El nuevo formato no funciona, hablo como alimentadora. Dais argumentos falsos ya que antes tb había una coordinación de las capturas, las...",
 "respuesta_ayto": true,
@@ -7807,10 +7768,10 @@
 "vecinos": [
 {
 "autor": "Yo",
-"fecha": "2026-12-20T17:32:11.978635"
+"fecha": "2026-12-20T16:56:00"
 }
 ],
-"espera_desde": "2026-12-20T17:32:11.978635",
+"espera_desde": "2026-12-20T16:56:00",
 "respuestas_h": [],
 "texto": "Creo que hablo en nombre de la mayoría de alimentadoras y gestoras de colonias felinas de la ciudad cuando digo que la nueva fórmula para aplicar el método CER pensada por el CPA y el ayuntamiento de Vitoria es nefasta para la gestión de las colonias. Antes teníamos unos 10 veterinarios, si no más, en la ciudad a nuestra disposición para llevar a esterilizar a lxs gatxs capturados, pudiendo así, elegir el que más cerca nos quedara de casa o de la colonia. Ahora no, ahora hay que llevarlos al CPA y en un horario muy limitado. La fórmula anterior repartía la riqueza a los veterinarios, facilitaba la labor y desplazamiento de las alimentadoras y ampliaba el horario de recepción de lxs gatxs, a parte de poder concertar citas de un día para otro. Lo de ahora es un despropósito. Citas a mes vista, hembras no esterilizables los viernes.... No se ha de olvidar que hay gente sin coche, con movilidad reducida, con trabajos, vida... A parte de los ste voluntariado que tan caro nos sale y que tan desamparadas nos deja muchas veces por parte de quien debería apoyarnos ya que hacemos el trabajo sucio y salimos más baratas al ayuntamiento que el contratar a una empresa de \"plagas\". Se rumorea que hay compañeras que, por las dificultades de esta nueva fórmula, están dejando de esterilizar... Otras lo hacen con menor asiduidad... Si queréis el control ético de las colonias felinas de Gasteiz a nuestra costa, NO lo estáis consiguiendo. Primero se nos dijo que íbamos a poder llevarlos al CPA en cualquier momento y ahora nos encontramos con citas tardías y horarios irrisorios. Ciertamente... No se a qué jugamos. Escuchen nuestra voz ya!!!"
 },
@@ -7869,8 +7830,8 @@
 {
 "titulo": "Sin taxis ni de día ni de noche",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391552&claveAsuntoGestorCom=829634&claveAreaCom=",
-"fecha": "2026-12-20T19:32:11.978635",
-"fecha_aprox": true,
+"fecha": "2026-12-20T19:21:00",
+"fecha_aprox": false,
 "animo": "normal",
 "extracto": "Los camareros-as cocineros-as, médicos-as enfermero-as limpiadores-as bomberos-as policías etc… y muchas más profesiones ..trabajan fines de semana,...",
 "respuesta_ayto": false,
@@ -7885,25 +7846,28 @@
 "vecinos": [
 {
 "autor": "VITORIA SIN TAXIS",
-"fecha": "2026-12-20T19:32:11.978635"
+"fecha": "2026-12-20T18:39:00"
 },
 {
 "autor": "exusuaria taxi",
-"fecha": "2026-12-20T19:32:11.978635"
+"fecha": "2026-12-20T19:17:00"
 },
 {
 "autor": "Aaa",
-"fecha": "2026-12-20T19:32:11.978635"
+"fecha": "2026-12-20T19:21:00"
 }
 ],
-"espera_desde": "2026-12-20T19:32:11.978635",
+"espera_desde": "2026-12-20T18:39:00",
 "respuestas_h": [],
-"texto": "Últimamente he escuchado en prensa hablar sobre la falta de taxis de noche y hoy puedo asegurar que TAMPOCO DE DIA atienden. Ayer sábado por 2 veces a las 10:02 y a las 10:24 a media mañana, intenté conseguir 2 taxis y fue imposible porque nadie respondía en la centralita. Este servicio no se le puede permitir por parte del ayuntamiento que NO FUNCIONE, es un servicio público necesario al que tenemos derecho y que deben hacer que funcione. Adulto foto de las llamadas."
+"texto": "Últimamente he escuchado en prensa hablar sobre la falta de taxis de noche y hoy puedo asegurar que TAMPOCO DE DIA atienden. Ayer sábado por 2 veces a las 10:02 y a las 10:24 a media mañana, intenté conseguir 2 taxis y fue imposible porque nadie respondía en la centralita. Este servicio no se le puede permitir por parte del ayuntamiento que NO FUNCIONE, es un servicio público necesario al que tenemos derecho y que deben hacer que funcione. Adulto foto de las llamadas. Ver archivo adjunto",
+"fotos": [
+"912950"
+]
 },
 {
 "titulo": "Arqueta en frente de Independencia 1",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391553&claveAsuntoGestorCom=829635&claveAreaCom=",
-"fecha": "2026-12-20T19:39:11.978635",
+"fecha": "2026-12-20T19:39:00",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Silencio administrativo desde la consulta del pasado lunes....es decir, no van a hacer nada, no hacen nada, nunca hacen nada, ... No nos los... Hasta los",
@@ -7919,10 +7883,10 @@
 "vecinos": [
 {
 "autor": "Hasta los bollocks",
-"fecha": "2026-12-20T19:36:11.978635"
+"fecha": "2026-12-20T19:39:00"
 }
 ],
-"espera_desde": "2026-12-20T19:36:11.978635",
+"espera_desde": "2026-12-20T19:39:00",
 "respuestas_h": [],
 "texto": "Silencio administrativo desde la consulta del pasado lunes....es decir, no van a hacer nada, no hacen nada, nunca hacen nada, ... No nos los merecemos. En breve empezará el CLON CLON CLON al paso de vehículos. Al señor moderador le parece bien el sitio donde he colgado la queja? O debería ser en desperfectos de la vía pública? En contaminación (acústica)? EnEducación ambiental (más bien falta de educación ambiental. Bueno, más bien falta de educación y de vergüenza)? En Atención ciudadana (concretamente en falta de atención)? En Impuestos, Tasas (¿no pagamos para que se nos ofrezca un servicio digno? Pues parece que no)? En Planeamiento de la ciudad (más bien falta de planeamiento)?"
 },
@@ -7955,7 +7919,7 @@
 {
 "titulo": "Curso de Padel Mendizorroza",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391555&claveAsuntoGestorCom=829637&claveAreaCom=",
-"fecha": "2026-12-20T19:48:11.978635",
+"fecha": "2026-12-20T19:48:00",
 "fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Quiero dar mi gratitud al monitor Asier por el curso de padel que hemos tenido. Nos hemos divertido y Asier nos ha enseñado mucho y siempre estaba...",
@@ -7971,17 +7935,17 @@
 "vecinos": [
 {
 "autor": "A.M.S.",
-"fecha": "2026-12-20T19:42:11.978635"
+"fecha": "2026-12-20T19:48:00"
 }
 ],
-"espera_desde": "2026-12-20T19:42:11.978635",
+"espera_desde": "2026-12-20T19:48:00",
 "respuestas_h": [],
 "texto": "Quiero dar mi gratitud al monitor Asier por el curso de padel que hemos tenido. Nos hemos divertido y Asier nos ha enseñado mucho y siempre estaba atento para darnos algun comentario de mejora. La verdad que un placer entrenar asi."
 },
 {
 "titulo": "Corte de calle",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391539&claveAsuntoGestorCom=829616&claveAreaCom=",
-"fecha": "2026-12-20T20:14:11.978635",
+"fecha": "2026-12-20T20:14:00",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "No esperes una disculpa, cuando les dan la placa les explican que están por encima del bien, del mal, de la ley y que siempre tienen razón. El...",
@@ -7997,14 +7961,14 @@
 "vecinos": [
 {
 "autor": "Falta de respeto maximaC.S.M.",
-"fecha": "2026-12-20T11:32:11.978635"
+"fecha": "2026-12-20T10:50:00"
 },
 {
 "autor": "F.L.B.",
-"fecha": "2026-12-20T20:07:11.978635"
+"fecha": "2026-12-20T20:14:00"
 }
 ],
-"espera_desde": "2026-12-20T11:32:11.978635",
+"espera_desde": "2026-12-20T10:50:00",
 "respuestas_h": [],
 "texto": "Hoy a las 10:30 han cerrado dos carriles de los tres de la calle portal de Gamarra , dos coches delante más y yo hemos ido por el tercero que estaba abierto ,cuando de repente de la nada sale un municipal corriendo por en medio de la carretera , poniendo en riesgo su integridad y la mía ,puesto que he tenido que dar un volantazo , se ha dirigido a mí con una agresividad excesiva y me ha llamado tonta que si no veía las vallas que había puestas, me he intentado explicar pero me ha dicho que me quitara del medio y ha vuelto a llamarme “so tonta” No quiero pensar que solo me ha parado a mí por ser mujer y poder excederse y perder los papeles de esa manera . Me parece correcto que si no se podía pasar me paren , aunque deberían hacer mejor el trabajo y cerrar tres carriles y no solo dos , pero fuera de todo eso , la falta de respeto y la agresividad por parte de ese agente del cual no me dio tiempo ni de pedir su número de placa , no lo había visto en mi vida ."
 }
