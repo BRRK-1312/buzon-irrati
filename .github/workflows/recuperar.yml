@@ -1,0 +1,51 @@
+name: Recuperar enero-septiembre
+
+# Solo a mano. Lee el buzón hacia atrás y lo guarda en archivo/.
+# Si no termina en una ejecución, volver a lanzarlo: sigue por donde iba.
+on:
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: 'Prueba corta, sin guardar nada'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recuperar
+  cancel-in-progress: false
+
+jobs:
+  recuperar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Prueba
+        if: ${{ inputs.prueba }}
+        run: python -u scripts/recuperar.py --prueba
+
+      - name: Recuperar y guardar por tandas
+        if: ${{ !inputs.prueba }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898338+github-actions[bot]@users.noreply.github.com"
+          fin=$(( $(date +%s) + 270 * 60 ))
+          while [ "$(date +%s)" -lt "$fin" ]; do
+            r=0
+            python -u scripts/recuperar.py --minutos 40 || r=$?
+            git add archivo
+            git diff --cached --quiet || git commit -q -m "Recuperación del archivo $(date -u +%FT%H:%M)"
+            git pull -q --rebase
+            git push -q
+            [ "$r" -eq 0 ] && exit 0
+            [ "$r" -eq 3 ] || exit "$r"
+            sleep 60
+          done
