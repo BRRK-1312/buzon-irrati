@@ -1,7 +1,12 @@
 {
 "desde": "2026-01-01T00:00:00",
 "avisos": [],
-"fallos": [],
+"fallos": [
+"https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=217200&claveAsuntoGestorCom=555446&claveAreaCom=",
+"https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?accion=verComentarios&claveAsuntoCom=375703&claveAsuntoGestorCom=807930&claveAreaCom=26",
+"https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?accion=verComentarios&claveAsuntoCom=375704&claveAsuntoGestorCom=807931&claveAreaCom=2",
+"https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?accion=verComentarios&claveAsuntoCom=375705&claveAsuntoGestorCom=807932&claveAreaCom=2"
+],
 "hilos": [
 {
 "titulo": "Farola fundida en Parque de San Martín",
