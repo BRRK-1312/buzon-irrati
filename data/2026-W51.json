@@ -2392,16 +2392,7 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "N",
-"fecha": "2026-12-14T15:17:55"
-},
-{
-"autor": "r",
-"fecha": "2026-12-14T16:06:00"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 16.4
@@ -2478,12 +2469,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Suciedad",
-"fecha": "2026-12-14T13:30:13"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 18.6
@@ -2509,19 +2495,9 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Sucie",
-"fecha": "2026-12-14T11:31:41"
-},
-{
-"autor": "Suci",
-"fecha": "2026-12-14T13:21:19"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
-1.7,
 18.8
 ],
 "texto": "En la caalle eulogio serdan en el 3 enfrente, 12, 14 y 22 es asqueroso como esta siempre ,ya vale. Foto Ver archivo adjunto",
@@ -2700,12 +2676,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "il",
-"fecha": "2026-12-14T16:14:45"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 16.9
@@ -2728,12 +2699,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "B.R.G.",
-"fecha": "2026-12-14T15:39:50"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 17.6
@@ -2977,18 +2943,6 @@
 "vecinos": [
 {
 "autor": ".",
-"fecha": "2026-12-14T10:09:48"
-},
-{
-"autor": "Lide",
-"fecha": "2026-12-14T15:33:18"
-},
-{
-"autor": "Mentirosos, que asco dais",
-"fecha": "2026-12-14T18:49:03"
-},
-{
-"autor": ".",
 "fecha": "2026-12-15T12:25:13"
 }
 ],
@@ -3199,12 +3153,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "farola.",
-"fecha": "2026-12-14T21:44:58"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 16.8
@@ -3277,10 +3226,6 @@
 "canal": "web",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "F.M.M.",
-"fecha": "2026-12-14T23:59:34"
-},
 {
 "autor": "L.P.R.",
 "fecha": "2026-12-15T17:25:11"
@@ -3505,12 +3450,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.J.C.",
-"fecha": "2026-12-14T10:09:34"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 45.6
@@ -4662,16 +4602,11 @@
 "vecinos": [
 {
 "autor": "Neka",
-"fecha": "2026-12-14T17:15:03"
-},
-{
-"autor": "Neka",
 "fecha": "2026-12-16T16:37:32"
 }
 ],
 "espera_desde": null,
 "respuestas_h": [
-39.3,
 14.5,
 17.2
 ],
@@ -4833,10 +4768,6 @@
 "reactivado": false,
 "vecinos": [
 {
-"autor": "Vecinos y vecinas SALBURUA",
-"fecha": "2026-12-14T12:04:03"
-},
-{
 "autor": "vecinos y vecinas Salburua",
 "fecha": "2026-12-15T15:48:21"
 },
@@ -4933,12 +4864,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "CHK",
-"fecha": "2026-12-14T13:11:39"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 69.8
@@ -7403,7 +7329,7 @@
 {
 "titulo": "Centralita de radio taxis",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=295385&claveAsuntoGestorCom=685780&claveAreaCom=",
-"fecha": "2026-12-20T02:31:00",
+"fecha": "2026-12-20T02:31:05",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Basicamente, INUTIL llamar por telefono para pedir un taxi. Si no te dan el servicio = INUTIL De hecho diria NEFASTO!! Porque la que...",
@@ -7419,7 +7345,7 @@
 "vecinos": [
 {
 "autor": "A.Z.L.",
-"fecha": "2026-12-20T02:31:00"
+"fecha": "2026-12-20T02:31:05"
 }
 ],
 "espera_desde": "2026-08-27T14:55:38",
@@ -7501,7 +7427,7 @@
 {
 "titulo": "Lonja ocupada",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391540&claveAsuntoGestorCom=829617&claveAreaCom=",
-"fecha": "2026-12-20T11:56:00",
+"fecha": "2026-12-20T11:56:53",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "A finales de septiembre de 2026, el dueño del local interpuso finalmente la denuncia formal para solicitar el desalojo, desbloqueando el...",
@@ -7517,17 +7443,17 @@
 "vecinos": [
 {
 "autor": "Hartos",
-"fecha": "2026-12-20T11:56:00"
+"fecha": "2026-12-20T11:56:53"
 }
 ],
-"espera_desde": "2026-12-20T11:56:00",
+"espera_desde": "2026-12-20T11:56:53",
 "respuestas_h": [],
 "texto": "A finales de septiembre de 2026, el dueño del local interpuso finalmente la denuncia formal para solicitar el desalojo, desbloqueando el procedimiento judicial tras más de dos años de ocupación. Para facilitar la vía judicial y controlar el foco de conflictividad (que llegó a acumular más de 125 intervenciones de la Policía Local en nueve meses), en agosto de 2026 se realizó un control preventivo en el que se identificó a 9 ocupantes en el interior. El ayuntamiento confirmó a finales de septiembre de 2026 que la lonja de Bruno Villarreal 5 es uno de los cuatro bajos de la ciudad con procedimientos abiertos en marcha para expulsar a sus moradores ilegales, a la espera de que el juzgado ejecute el lanzamiento. Estamos esperando a que los echen y que se vayan por donde han venido. Muy hartos"
 },
 {
 "titulo": "Asientos transporte público",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391537&claveAsuntoGestorCom=829614&claveAreaCom=",
-"fecha": "2026-12-20T12:06:00",
+"fecha": "2026-12-20T12:06:57",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "El otro dia al subir al.autobus acompañando a una persona mayor estanban los cuatro asientos reservados ocupados y, nadie tuvo la iniciativa de ceder...",
@@ -7543,18 +7469,18 @@
 "vecinos": [
 {
 "autor": "J.M.A.",
-"fecha": "2026-12-20T06:32:00"
+"fecha": "2026-12-20T06:32:45"
 },
 {
 "autor": "Da vergüenza",
-"fecha": "2026-12-20T07:48:00"
+"fecha": "2026-12-20T07:48:10"
 },
 {
 "autor": "F.O.",
-"fecha": "2026-12-20T12:06:00"
+"fecha": "2026-12-20T12:06:57"
 }
 ],
-"espera_desde": "2026-12-20T06:32:00",
+"espera_desde": "2026-12-20T06:32:45",
 "respuestas_h": [],
 "texto": "Deberían poner pegatinas como las que hay ahora, de reserva del 100% de todos los asientos, a la entrada de los transportes públicos para las personas necesitadas, porque en la actualidad cantidad de ancianos, que somos de los colectivos que más usamos el transporte público, tenemos que ir de pies porque nadie nos cede un asiento. Gracias."
 },
@@ -7587,7 +7513,7 @@
 {
 "titulo": "Semaforos Av.Gasteiz con Chile",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391403&claveAsuntoGestorCom=829378&claveAreaCom=",
-"fecha": "2026-12-20T13:33:00",
+"fecha": "2026-12-20T13:33:26",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "La misma situación ocurre en calle Nieves Cano- Castro Urdiales y en cruce Los Herrán- Florida. Asco de",
@@ -7607,7 +7533,7 @@
 },
 {
 "autor": "Asco de ciudad",
-"fecha": "2026-12-20T13:33:00"
+"fecha": "2026-12-20T13:33:26"
 }
 ],
 "espera_desde": "2026-12-17T13:36:48",
@@ -7617,7 +7543,7 @@
 {
 "titulo": "Queja de tuvisa",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391545&claveAsuntoGestorCom=829627&claveAreaCom=",
-"fecha": "2026-12-20T13:48:00",
+"fecha": "2026-12-20T13:48:22",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Ayer mi madre se subió al bus de 21'45 el 6 en olaguibel 20 donde Bar Amaranto Arranca el autobús y no espera a que se sienta mi madre y se...",
@@ -7633,17 +7559,17 @@
 "vecinos": [
 {
 "autor": "A.L.A.",
-"fecha": "2026-12-20T13:48:00"
+"fecha": "2026-12-20T13:48:22"
 }
 ],
-"espera_desde": "2026-12-20T13:48:00",
+"espera_desde": "2026-12-20T13:48:22",
 "respuestas_h": [],
 "texto": "Ayer mi madre se subió al bus de 21'45 el 6 en olaguibel 20 donde Bar Amaranto Arranca el autobús y no espera a que se sienta mi madre y se cae,el conductor no salió de la cabina ni pregunto ni siquiera si estaba bien o mal,me tuvo que ayudar un hombre para levantarla y gracias a el se pudo levantar,me parece un vergüenza que no se inmutó"
 },
 {
 "titulo": "LÍNEA 10 NO PASA BUS",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391546&claveAsuntoGestorCom=829628&claveAreaCom=",
-"fecha": "2026-12-20T13:51:00",
+"fecha": "2026-12-20T13:51:09",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Llego a las 13:20 a la parada de Guillermo Elio para coger el bus que supuestamente sale a las 13:20 de La Ilíada. Pasan varios autobuses de los que...",
@@ -7659,17 +7585,17 @@
 "vecinos": [
 {
 "autor": "V.C.O.",
-"fecha": "2026-12-20T13:51:00"
+"fecha": "2026-12-20T13:51:09"
 }
 ],
-"espera_desde": "2026-12-20T13:51:00",
+"espera_desde": "2026-12-20T13:51:09",
 "respuestas_h": [],
 "texto": "Llego a las 13:20 a la parada de Guillermo Elio para coger el bus que supuestamente sale a las 13:20 de La Ilíada. Pasan varios autobuses de los que vuelven del centro, pero ni rastro del bus dirección Zabalgana. Diluvia, empapado, me subo al bus a las 13:45. Ya me parece que los domingos la frecuencia de 20 minutos es demasiado, pero si encima algún autobús no pasa. Yo ya no me fío de Tuvisa. Porque lo peor es que no es la primera vez."
 },
 {
 "titulo": "Curso de Pádel Mendizorrotza",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391547&claveAsuntoGestorCom=829629&claveAreaCom=",
-"fecha": "2026-12-20T14:00:00",
+"fecha": "2026-12-20T14:00:57",
 "fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Un curso muy recomendable para iniciarte en el Pádel . Destacar la profesionalidad de Asier que ha hecho que el curso sea muy dinámico y divertido ....",
@@ -7685,10 +7611,10 @@
 "vecinos": [
 {
 "autor": "J.S.A.",
-"fecha": "2026-12-20T14:00:00"
+"fecha": "2026-12-20T14:00:57"
 }
 ],
-"espera_desde": "2026-12-20T14:00:00",
+"espera_desde": "2026-12-20T14:00:57",
 "respuestas_h": [],
 "texto": "Un curso muy recomendable para iniciarte en el Pádel . Destacar la profesionalidad de Asier que ha hecho que el curso sea muy dinámico y divertido . Un 10."
 },
@@ -7830,7 +7756,7 @@
 {
 "titulo": "Sin taxis ni de día ni de noche",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391552&claveAsuntoGestorCom=829634&claveAreaCom=",
-"fecha": "2026-12-20T19:21:00",
+"fecha": "2026-12-20T19:21:46",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "Los camareros-as cocineros-as, médicos-as enfermero-as limpiadores-as bomberos-as policías etc… y muchas más profesiones ..trabajan fines de semana,...",
@@ -7846,18 +7772,18 @@
 "vecinos": [
 {
 "autor": "VITORIA SIN TAXIS",
-"fecha": "2026-12-20T18:39:00"
+"fecha": "2026-12-20T18:39:12"
 },
 {
 "autor": "exusuaria taxi",
-"fecha": "2026-12-20T19:17:00"
+"fecha": "2026-12-20T19:17:10"
 },
 {
 "autor": "Aaa",
-"fecha": "2026-12-20T19:21:00"
+"fecha": "2026-12-20T19:21:46"
 }
 ],
-"espera_desde": "2026-12-20T18:39:00",
+"espera_desde": "2026-12-20T18:39:12",
 "respuestas_h": [],
 "texto": "Últimamente he escuchado en prensa hablar sobre la falta de taxis de noche y hoy puedo asegurar que TAMPOCO DE DIA atienden. Ayer sábado por 2 veces a las 10:02 y a las 10:24 a media mañana, intenté conseguir 2 taxis y fue imposible porque nadie respondía en la centralita. Este servicio no se le puede permitir por parte del ayuntamiento que NO FUNCIONE, es un servicio público necesario al que tenemos derecho y que deben hacer que funcione. Adulto foto de las llamadas. Ver archivo adjunto",
 "fotos": [
@@ -7867,7 +7793,7 @@
 {
 "titulo": "Arqueta en frente de Independencia 1",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391553&claveAsuntoGestorCom=829635&claveAreaCom=",
-"fecha": "2026-12-20T19:39:00",
+"fecha": "2026-12-20T19:39:34",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Silencio administrativo desde la consulta del pasado lunes....es decir, no van a hacer nada, no hacen nada, nunca hacen nada, ... No nos los... Hasta los",
@@ -7883,10 +7809,10 @@
 "vecinos": [
 {
 "autor": "Hasta los bollocks",
-"fecha": "2026-12-20T19:39:00"
+"fecha": "2026-12-20T19:39:34"
 }
 ],
-"espera_desde": "2026-12-20T19:39:00",
+"espera_desde": "2026-12-20T19:39:34",
 "respuestas_h": [],
 "texto": "Silencio administrativo desde la consulta del pasado lunes....es decir, no van a hacer nada, no hacen nada, nunca hacen nada, ... No nos los merecemos. En breve empezará el CLON CLON CLON al paso de vehículos. Al señor moderador le parece bien el sitio donde he colgado la queja? O debería ser en desperfectos de la vía pública? En contaminación (acústica)? EnEducación ambiental (más bien falta de educación ambiental. Bueno, más bien falta de educación y de vergüenza)? En Atención ciudadana (concretamente en falta de atención)? En Impuestos, Tasas (¿no pagamos para que se nos ofrezca un servicio digno? Pues parece que no)? En Planeamiento de la ciudad (más bien falta de planeamiento)?"
 },
@@ -7919,7 +7845,7 @@
 {
 "titulo": "Curso de Padel Mendizorroza",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391555&claveAsuntoGestorCom=829637&claveAreaCom=",
-"fecha": "2026-12-20T19:48:00",
+"fecha": "2026-12-20T19:48:50",
 "fecha_aprox": false,
 "animo": "alegre",
 "extracto": "Quiero dar mi gratitud al monitor Asier por el curso de padel que hemos tenido. Nos hemos divertido y Asier nos ha enseñado mucho y siempre estaba...",
@@ -7935,17 +7861,17 @@
 "vecinos": [
 {
 "autor": "A.M.S.",
-"fecha": "2026-12-20T19:48:00"
+"fecha": "2026-12-20T19:48:50"
 }
 ],
-"espera_desde": "2026-12-20T19:48:00",
+"espera_desde": "2026-12-20T19:48:50",
 "respuestas_h": [],
 "texto": "Quiero dar mi gratitud al monitor Asier por el curso de padel que hemos tenido. Nos hemos divertido y Asier nos ha enseñado mucho y siempre estaba atento para darnos algun comentario de mejora. La verdad que un placer entrenar asi."
 },
 {
 "titulo": "Corte de calle",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391539&claveAsuntoGestorCom=829616&claveAreaCom=",
-"fecha": "2026-12-20T20:14:00",
+"fecha": "2026-12-20T20:14:54",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "No esperes una disculpa, cuando les dan la placa les explican que están por encima del bien, del mal, de la ley y que siempre tienen razón. El...",
@@ -7961,14 +7887,14 @@
 "vecinos": [
 {
 "autor": "Falta de respeto maximaC.S.M.",
-"fecha": "2026-12-20T10:50:00"
+"fecha": "2026-12-20T10:50:52"
 },
 {
 "autor": "F.L.B.",
-"fecha": "2026-12-20T20:14:00"
+"fecha": "2026-12-20T20:14:54"
 }
 ],
-"espera_desde": "2026-12-20T10:50:00",
+"espera_desde": "2026-12-20T10:50:52",
 "respuestas_h": [],
 "texto": "Hoy a las 10:30 han cerrado dos carriles de los tres de la calle portal de Gamarra , dos coches delante más y yo hemos ido por el tercero que estaba abierto ,cuando de repente de la nada sale un municipal corriendo por en medio de la carretera , poniendo en riesgo su integridad y la mía ,puesto que he tenido que dar un volantazo , se ha dirigido a mí con una agresividad excesiva y me ha llamado tonta que si no veía las vallas que había puestas, me he intentado explicar pero me ha dicho que me quitara del medio y ha vuelto a llamarme “so tonta” No quiero pensar que solo me ha parado a mí por ser mujer y poder excederse y perder los papeles de esa manera . Me parece correcto que si no se podía pasar me paren , aunque deberían hacer mejor el trabajo y cerrar tres carriles y no solo dos , pero fuera de todo eso , la falta de respeto y la agresividad por parte de ese agente del cual no me dio tiempo ni de pedir su número de placa , no lo había visto en mi vida ."
 }
