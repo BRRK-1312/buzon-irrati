@@ -3422,12 +3422,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "L.P.",
-"fecha": "2026-12-15T20:43:41"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 10.9
@@ -3507,12 +3502,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.A.R.",
-"fecha": "2026-12-15T15:50:43"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 16.3
@@ -3643,12 +3633,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "N.P.L.",
-"fecha": "2026-12-15T09:56:55"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 25.4
@@ -3785,12 +3770,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "A.U.L.",
-"fecha": "2026-12-15T18:53:20"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 18.6
@@ -4031,12 +4011,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Jon Ander",
-"fecha": "2026-12-15T08:58:41"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 30.2
@@ -4086,10 +4061,6 @@
 "canal": "movil",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "mikel",
-"fecha": "2026-12-15T16:16:46"
-},
 {
 "autor": "mikel",
 "fecha": "2026-12-16T16:24:31"
@@ -4607,7 +4578,6 @@
 ],
 "espera_desde": null,
 "respuestas_h": [
-14.5,
 17.2
 ],
 "texto": "En los Jardines Miguel Angel Blanco, en la zona que da a la calle Argentina, habia el numero 26, no se han retirado las hojas caidas de los arboles en todo lo que va de otoño. En otras zonas si, pero en zona cercana a Argentina 26 no. Ver archivo adjunto",
@@ -4768,10 +4738,6 @@
 "reactivado": false,
 "vecinos": [
 {
-"autor": "vecinos y vecinas Salburua",
-"fecha": "2026-12-15T15:48:21"
-},
-{
 "autor": "vecinos y vecinas de salburua",
 "fecha": "2026-12-16T09:26:21"
 },
@@ -4782,7 +4748,6 @@
 ],
 "espera_desde": null,
 "respuestas_h": [
-25.5,
 15.9,
 1.4,
 0.8
@@ -5485,17 +5450,11 @@
 "vecinos": [
 {
 "autor": "M.S.",
-"fecha": "2026-12-15T09:59:25"
-},
-{
-"autor": "M.S.",
 "fecha": "2026-12-17T19:10:51"
 }
 ],
 "espera_desde": "2026-12-17T19:10:51",
-"respuestas_h": [
-2.5
-],
+"respuestas_h": [],
 "texto": "Yo creo que el buzón del ciudadano es para exponer lo que necesitamos y que se nos haga caso,lo que no es normal es lo que están Uds haciendo con este tema, ha llegado el invierno y otra vez llega el peligro con esa cuesta para las personas mayores y con movilidad reducida ,déjense ya de poner excusas totalmente rebatidas y solucionenlo por favor porque soluciones hay varias y fáciles ,no se entiende la actitud del Ayto con este tema ,por favor que SOLO ES UN [Eliminado] CONTENEDOR totalmente necesario para las personas mayores y con movilidad reducida ,un poco de respeto y humanidad para estas personas . Gracias"
 },
 {
@@ -6055,12 +6014,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "N.P.L.",
-"fecha": "2026-12-15T10:02:17"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 72.8
