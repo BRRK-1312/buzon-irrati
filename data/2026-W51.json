@@ -4451,12 +4451,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.R.",
-"fecha": "2026-12-16T16:14:42"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 16.4
@@ -4570,12 +4565,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Neka",
-"fecha": "2026-12-16T16:37:32"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 17.2
@@ -4601,12 +4591,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "E.C.M.",
-"fecha": "2026-12-16T16:58:13"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 17.0
@@ -4738,18 +4723,12 @@
 "reactivado": false,
 "vecinos": [
 {
-"autor": "vecinos y vecinas de salburua",
-"fecha": "2026-12-16T09:26:21"
-},
-{
 "autor": "vecinos y vecinas de Salburua",
 "fecha": "2026-12-17T09:55:54"
 }
 ],
 "espera_desde": null,
 "respuestas_h": [
-15.9,
-1.4,
 0.8
 ],
 "texto": "Quisiera trasladar dos problemas que se producen de manera recurrente en esta zona (calle itinerario de antonino con esquina calle Ferrocarril de norte): 1. Insuficiencia de contenedores: Los contenedores se encuentran frecuentemente desbordados, lo que provoca la acumulación de basura a su alrededor. Por ello, solicito que se valore la instalación de más contenedores para dar servicio a todas las viviendas de la zona. 2. Abandono de muebles en la vía pública: Prácticamente todas las semanas aparecen muebles y enseres junto a los contenedores, que permanecen allí durante varios días, aparentemente sin haberse solicitado su recogida a través del servicio municipal. Teniendo en cuenta que en esta zona existen viviendas en régimen de alquiler con una elevada rotación de inquilinos, así como numerosas viviendas de nueva construcción, lo que puede dar lugar a una mayor frecuencia de mudanzas, considero necesario adoptar medidas específicas para evitar que esta situación siga repitiéndose. Por ello, solicito: (I) Ampliar el número de contenedores en la zona, para garantizar un servicio adecuado a todas las viviendas. (II) Instalar cartelería informativa sobre el servicio municipal de recogida de muebles, indicando el teléfono de contacto y las posibles sanciones por depositarlos indebidamente. (III) Reforzar el servicio de recogida de muebles en esta zona, dado que se trata de una situación que se repite prácticamente todas las semanas. Agradecería que se estudiaran las peticiones y se adoptaran medidas para mejorar la limpieza de la zona. Se adjuntan dos fotografías: una de la acumulación de basura y otra, tomada ayer, de los muebles depositados en la vía pública, situación que se mantiene hoy Ver archivo adjunto"
@@ -5476,17 +5455,11 @@
 "vecinos": [
 {
 "autor": "U",
-"fecha": "2026-12-16T12:33:52"
-},
-{
-"autor": "U",
 "fecha": "2026-12-17T19:28:34"
 }
 ],
 "espera_desde": "2026-12-17T19:28:34",
-"respuestas_h": [
-0.4
-],
+"respuestas_h": [],
 "texto": "Nork egin du kartel hau? Inprimatu eta jarri aurretik ez du inork berrikusi? Izenburuan \"ARINAK ontzi\" jartzen du, \"ONTZI arinak\" jarri beharrean. Tamalgarria da Udalak euskarari ematen dion tratua. Honelako zenbat daude hirian zehar? Akatsa zuzentzea eta kartel hauek guztiak ordezkatzea eskatzen dut. Ver archivo adjunto"
 },
 {
@@ -5900,12 +5873,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "A.L.",
-"fecha": "2026-12-16T12:17:03"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 44.4
@@ -6157,9 +6125,7 @@
 "reactivado": false,
 "vecinos": [],
 "espera_desde": null,
-"respuestas_h": [
-92.1
-],
+"respuestas_h": [],
 "texto": "En el parque interior entre Río bayas y Landaverde en los pinos hay muchísimos nidos de procesionaria por lo menos 9 y están al lado de la vía pública donde pasan niños al colegio y mascotas ."
 },
 {
