@@ -5558,12 +5558,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "E.A.L.",
-"fecha": "2026-12-17T19:58:49"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 11.2
@@ -5586,12 +5581,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "G.P.",
-"fecha": "2026-12-17T14:12:09"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 17.0
@@ -5617,12 +5607,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "K.R.",
-"fecha": "2026-12-17T13:40:30"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 17.6
@@ -5648,12 +5633,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.A.E.",
-"fecha": "2026-12-17T13:29:27"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 18.6
@@ -5676,12 +5656,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "A.L.L.",
-"fecha": "2026-12-17T17:33:15"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 14.6
@@ -5842,12 +5817,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.P.R.",
-"fecha": "2026-12-17T13:41:28"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 19.0
@@ -6031,12 +6001,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "I.O.I.",
-"fecha": "2026-12-17T09:15:25"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 27.3
@@ -7447,10 +7412,6 @@
 "canal": "web",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "J.O.P.",
-"fecha": "2026-12-17T13:36:48"
-},
 {
 "autor": "Asco de ciudad",
 "fecha": "2026-12-20T13:33:26"
