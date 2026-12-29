@@ -1621,12 +1621,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "ciudadano",
-"fecha": "2026-12-21T08:13:10"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 94.9
@@ -1676,10 +1671,6 @@
 "canal": "web",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "L.R.",
-"fecha": "2026-12-21T21:13:51"
-},
 {
 "autor": "El Vecino",
 "fecha": "2026-12-22T08:07:07"
@@ -1736,12 +1727,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "C.V.",
-"fecha": "2026-12-21T18:37:43"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 14.0
@@ -1813,12 +1799,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.B.",
-"fecha": "2026-12-21T19:59:22"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 13.1
@@ -1841,20 +1822,9 @@
 "n_participantes": 4,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Maite",
-"fecha": "2026-12-21T12:28:38"
-},
-{
-"autor": "Lourdes",
-"fecha": "2026-12-21T23:33:39"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
-14.5,
-1.2,
 9.5
 ],
 "texto": "El contenedor de residuos orgánicos situado en Avda de Gasteiz 53 con el pedal solo abre unos 5 cm por lo que es imposible depositar la basura sin actuar manualmente"
@@ -1955,12 +1925,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "A.P.",
-"fecha": "2026-12-21T13:35:55"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 21.1
@@ -2014,16 +1979,7 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "T.R.",
-"fecha": "2026-12-21T09:16:06"
-},
-{
-"autor": "J.A.G",
-"fecha": "2026-12-21T09:16:06"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 25.5
@@ -2056,9 +2012,7 @@
 }
 ],
 "espera_desde": "2026-12-22T11:37:24",
-"respuestas_h": [
-266.8
-],
+"respuestas_h": [],
 "texto": "Yo meses esperando respuesta a diferentes cuestiones. Sigo esperando. Entre muchas, el nulo control a la obligación por parte de los bares a colocar en lugar visible, disposición y número de mesas y sillas en las terrazas. Sigo esperando"
 },
 {
@@ -2104,10 +2058,6 @@
 "canal": "web",
 "reactivado": true,
 "vecinos": [
-{
-"autor": "P.B.E.",
-"fecha": "2026-12-21T09:23:26"
-},
 {
 "autor": "PBE",
 "fecha": "2026-12-22T12:20:48"
@@ -2299,17 +2249,12 @@
 "reactivado": false,
 "vecinos": [
 {
-"autor": "xx",
-"fecha": "2026-12-21T08:59:52"
-},
-{
 "autor": "C.A.M.",
 "fecha": "2026-12-22T12:30:45"
 }
 ],
 "espera_desde": null,
 "respuestas_h": [
-4.6,
 0.7
 ],
 "texto": "en la plaza de zaramaga ¿ podrian venir a recoger las hojas que se amontonan cerca de los portales? Ver archivo adjunto",
@@ -2790,9 +2735,7 @@
 }
 ],
 "espera_desde": "2026-12-23T01:37:10",
-"respuestas_h": [
-57.1
-],
+"respuestas_h": [],
 "texto": "Por qué razón se permite que todos los jueves grupos de jóvenes estudiantes, campen a sus anchas entre el Casco viejo y Manuel Iradier, destrozando lo que encuentran a su paso, gritando de madrugada, ensuciando las calles, molestando toda la noche sin que la policía haga absolutamente nada, permitiendo unas actitudes intolerables en una sociedad medianamente normal. Yo tengo que ir a trabajar sin dormir y atravesando una ciudad abandonada al vandalismo y no entiendo muy bien por qué se permite esto, lo que si se es que es permitido por la autoridad municipal, desde la alcaldía a la policía. A esto se le llama incumplimiento de obligaciones y espero que algún día tenga consecuencias."
 },
 {
@@ -2914,16 +2857,9 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.M.M.",
-"fecha": "2026-12-21T09:51:17"
-}
-],
+"vecinos": [],
 "espera_desde": null,
-"respuestas_h": [
-0.0
-],
+"respuestas_h": [],
 "texto": "Tapa alcantarilla rota en la acera de beato tomas de Zumarraga , frente al número 56 (estanco) y a la entrada de garage y junto a El Portugués Textil. Creo que significa un riesgo de caída y accidente para los peatones. Subsanen, reparen o sustituyan este elemento que presenta alto riesgo de daño para las personas viandantes lo antes posible Ver archivo adjunto",
 "fotos": [
 "913079"
@@ -3891,12 +3827,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "M.B.",
-"fecha": "2026-12-21T14:49:01"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 48.0
@@ -4671,10 +4602,6 @@
 "reactivado": false,
 "vecinos": [
 {
-"autor": "J.L.J.",
-"fecha": "2026-12-21T13:29:51"
-},
-{
 "autor": "F.D.M.",
 "fecha": "2026-12-23T10:20:32"
 },
@@ -5372,10 +5299,6 @@
 "reactivado": false,
 "vecinos": [
 {
-"autor": "M.E.T.",
-"fecha": "2026-12-21T09:49:49"
-},
-{
 "autor": "M.C.D.",
 "fecha": "2026-12-26T13:23:08"
 }
@@ -5786,7 +5709,7 @@
 {
 "titulo": "Salida L5A con antelación",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391897&claveAsuntoGestorCom=830076&claveAreaCom=",
-"fecha": "2026-12-27T08:57:00",
+"fecha": "2026-12-27T08:57:42",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Ya no es solo que los domingos tenga una frecuenta de 1h, sino que se va antes de la hora que tienen fijada. Con lo que si lo pierdes, como me ha...",
@@ -5802,17 +5725,17 @@
 "vecinos": [
 {
 "autor": "A.",
-"fecha": "2026-12-27T08:57:00"
+"fecha": "2026-12-27T08:57:42"
 }
 ],
-"espera_desde": "2026-12-27T08:57:00",
+"espera_desde": "2026-12-27T08:57:42",
 "respuestas_h": [],
 "texto": "Ya no es solo que los domingos tenga una frecuenta de 1h, sino que se va antes de la hora que tienen fijada. Con lo que si lo pierdes, como me ha pasado a mi hoy, que se ha ido en mi cara porque ha salido antes de tiempo, tienes que esperar 1h hasta el siguiente bus. Salía a las 7:59 y se ha ido a las 7:56. He tenido que hacer tiempo hasta el de las 8:59."
 },
 {
 "titulo": "Falta iluminación cruce tranvía",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391896&claveAsuntoGestorCom=830075&claveAreaCom=",
-"fecha": "2026-12-27T09:07:00",
+"fecha": "2026-12-27T09:07:09",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "Totalmente de acuerdo, es una zona que está prácticamente a oscuras y por favor que el Ayuntamiento no de la respuesta diciendo que cumple con la...",
@@ -5828,21 +5751,21 @@
 "vecinos": [
 {
 "autor": "I.I.D.",
-"fecha": "2026-12-27T08:53:00"
+"fecha": "2026-12-27T08:53:55"
 },
 {
 "autor": "Inseguridad",
-"fecha": "2026-12-27T09:07:00"
+"fecha": "2026-12-27T09:07:09"
 }
 ],
-"espera_desde": "2026-12-27T08:53:00",
+"espera_desde": "2026-12-27T08:53:55",
 "respuestas_h": [],
 "texto": "En el cruce entre las calles independencia con general Álava y los fueros hay una falta importante de iluminación. Muchas gente cruza las vías del tranvía de noche en esa zona y me sorprende que habiendo hecho una reforma de esa calle, no se haya colocado iluminación extra. Esa zona en ese cruce necesita iluminación extra porque la cruza muchísima gente."
 },
 {
 "titulo": "Conductora línea 10 Tuvisa jueves 24/12 a 9.05",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391831&claveAsuntoGestorCom=830010&claveAreaCom=",
-"fecha": "2026-12-27T09:41:00",
+"fecha": "2026-12-27T09:41:28",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "Así es ..hay un Stop que viene de la izquierda y que muy pocos coches respetan y recordamos que son 4 puntos y 200 euros de multa.",
@@ -5866,7 +5789,7 @@
 },
 {
 "autor": "J.F",
-"fecha": "2026-12-27T09:41:00"
+"fecha": "2026-12-27T09:41:28"
 }
 ],
 "espera_desde": "2026-12-24T09:23:35",
@@ -5902,7 +5825,7 @@
 {
 "titulo": "Rotonda Iliada",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391043&claveAsuntoGestorCom=828751&claveAreaCom=",
-"fecha": "2026-12-27T10:09:00",
+"fecha": "2026-12-27T10:09:30",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Buenos días. Por favor vuelvan a colocar la reducción de 2 carriles a uno pasando Errekabarri hacia Arkaiate. Todo se hace a medias y mal. La...",
@@ -5918,7 +5841,7 @@
 "vecinos": [
 {
 "autor": "M.m.",
-"fecha": "2026-12-27T10:09:00"
+"fecha": "2026-12-27T10:09:30"
 }
 ],
 "espera_desde": "2026-12-14T10:09:48",
@@ -5980,7 +5903,7 @@
 {
 "titulo": "Vestuario Salburua, limpieza e instalación",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391903&claveAsuntoGestorCom=830082&claveAreaCom=",
-"fecha": "2026-12-27T11:38:00",
+"fecha": "2026-12-27T11:38:30",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "Egunon El vestuario de",
@@ -5996,10 +5919,10 @@
 "vecinos": [
 {
 "autor": "J.G.H.",
-"fecha": "2026-12-27T11:38:00"
+"fecha": "2026-12-27T11:38:30"
 }
 ],
-"espera_desde": "2026-12-27T11:38:00",
+"espera_desde": "2026-12-27T11:38:30",
 "respuestas_h": [],
 "texto": "Egunon El vestuario de piscina hoy por la mañana era un esperpento de la suciedad que había. Ayer, nos lo encontramos igual pero se entiende, que el día de Navidad, la gente no trabaja. Pero el día de Nochebuena tampoco se limpió? Y hoy tampoco? Pasamos en dos horas 3 mujeres( no es cantidad suficiente) y cuando entras al vestuario encuentras todo lleno de pelos, por las duchas, suelos, bancos sucios etc etc??? No, no son usuarios suficientes y no tienen esa educación. No, no es comprensible ni tolerable. Eso ya estaba ahí. Aparte de esto, hemos tenido que llamar la atención porque los fines de semana el aire del vestuario que entra es helado. No puedes ducharte a una temperatura normal y de nota ya segun entras.Siguiente: las duchas no se regulan bien y la gran mayoría no tienen presión, están llenas de cal y los 4 chorros de agua que tiran cada uno va a un lado. De verdad, es que es intolerable tener una instalación así. De verdad, que no se puede tener asi, una instalación de estas características. Hagan los cambios y el mantenimiento que corresponde. Eskerrik asko"
 },
@@ -6088,35 +6011,9 @@
 "texto": "el pedal del contenedor o orgánico de la calle Vicente Alexander número uno tiene el pedal estropeado hace mucho tiempo por favor solucionen el problema ya que si no hay que levantarlo a mano"
 },
 {
-"titulo": "Temperatura PISCINA SALBURUA Y OTRAS",
-"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391904&claveAsuntoGestorCom=830083&claveAreaCom=",
-"fecha": "2026-12-27T11:59:00",
-"fecha_aprox": false,
-"animo": "triste",
-"extracto": "La media de la piscina grande en Salburua está a 26.5 durante el mes de diciembre. No podemos más los usuarios con el problema de las temperaturas...",
-"respuesta_ayto": false,
-"tema": "Instalaciones deportivas",
-"area": "Deportes",
-"autor": "J.G.H.",
-"ultimo_ayto": false,
-"n_comentarios": 1,
-"n_participantes": 1,
-"canal": "web",
-"reactivado": false,
-"vecinos": [
-{
-"autor": "J.G.H.",
-"fecha": "2026-12-27T11:59:00"
-}
-],
-"espera_desde": "2026-12-27T11:59:00",
-"respuestas_h": [],
-"texto": "La media de la piscina grande en Salburua está a 26.5 durante el mes de diciembre. No podemos más los usuarios con el problema de las temperaturas de piscinas. La gente que se responsabiliza de esto no ha nadado a 26 grados. Ya te digo que no. Es imposible. La explicación del ahorro energético y de la de 2 grados por encima y por debajo de lo establecido tampoco es aceptable. Esta semana varias personas de mi entorno han tenido problemas con el tema de temperaturas en este piscina y en otras. Es inaceptable el deterioro tan brutal que han tenido nuestras instalaciones en los últimos 4 años. Los usuarios USAMOS Y PAGAMOS nuestros impuestos. Tómense con seriedad nuestras quejas porque estamos la ciudadanía bastante cansada ya con esto. La piscina en la mayoría de los casos no es un capricho. Es Salud. Y la gente sale hasta enfermando por culpa de la temperatura. Les pido que terminen con esta situación ya eskerrik asko."
-},
-{
 "titulo": "Temperatura Mendizorrotza",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=386323&claveAsuntoGestorCom=821579&claveAreaCom=",
-"fecha": "2026-12-27T11:59:00",
+"fecha": "2026-12-27T11:59:22",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "El jueves 24 de diciembre está a 26.0. Cada vez que baja la temperatura exterior de 2-3 grados el sistema se debe estropear. Ese es...",
@@ -6132,14 +6029,40 @@
 "vecinos": [
 {
 "autor": "J.G.H.",
-"fecha": "2026-12-27T11:59:00"
+"fecha": "2026-12-27T11:59:22"
 }
 ],
-"espera_desde": "2026-12-27T11:59:00",
+"espera_desde": "2026-12-27T11:59:22",
 "respuestas_h": [
 1552.3
 ],
 "texto": "Esta mañana la temperatura ambiente de la piscina estaba a 23.7 grados. Era inaguantable estar nadando a esa temperatura. Si tenemos en cuenta que hacia si acaso 3 grados en la calle.. subía un frío por las escaleras infernal. De verdad, que cuando he salido y he ido al vestuario, casi que ha sido aún peor. Estaba congelado. Que esta pasando?? Es la segunda queja en menos de 5 días. Es inaudita la situación de algunas instalaciones. De todas maneras, esas escaleras deberían cerrarse con alguna cristalera para poder aprovechar el calor. Porque luego nos bajáis las temperaturas de ambiente y de piscina con el pretexto de ahorro de energía, y en esta instalación el despilfarro de calor que hay por esas escaleras es mundial. Por favor, solucionen ya esta situación en los centros."
+},
+{
+"titulo": "Temperatura PISCINA SALBURUA Y OTRAS",
+"url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391904&claveAsuntoGestorCom=830083&claveAreaCom=",
+"fecha": "2026-12-27T11:59:59",
+"fecha_aprox": false,
+"animo": "triste",
+"extracto": "La media de la piscina grande en Salburua está a 26.5 durante el mes de diciembre. No podemos más los usuarios con el problema de las temperaturas...",
+"respuesta_ayto": false,
+"tema": "Instalaciones deportivas",
+"area": "Deportes",
+"autor": "J.G.H.",
+"ultimo_ayto": false,
+"n_comentarios": 1,
+"n_participantes": 1,
+"canal": "web",
+"reactivado": false,
+"vecinos": [
+{
+"autor": "J.G.H.",
+"fecha": "2026-12-27T11:59:59"
+}
+],
+"espera_desde": "2026-12-27T11:59:59",
+"respuestas_h": [],
+"texto": "La media de la piscina grande en Salburua está a 26.5 durante el mes de diciembre. No podemos más los usuarios con el problema de las temperaturas de piscinas. La gente que se responsabiliza de esto no ha nadado a 26 grados. Ya te digo que no. Es imposible. La explicación del ahorro energético y de la de 2 grados por encima y por debajo de lo establecido tampoco es aceptable. Esta semana varias personas de mi entorno han tenido problemas con el tema de temperaturas en este piscina y en otras. Es inaceptable el deterioro tan brutal que han tenido nuestras instalaciones en los últimos 4 años. Los usuarios USAMOS Y PAGAMOS nuestros impuestos. Tómense con seriedad nuestras quejas porque estamos la ciudadanía bastante cansada ya con esto. La piscina en la mayoría de los casos no es un capricho. Es Salud. Y la gente sale hasta enfermando por culpa de la temperatura. Les pido que terminen con esta situación ya eskerrik asko."
 },
 {
 "titulo": "luz de navidad",
@@ -6204,7 +6127,7 @@
 {
 "titulo": "g3 fuera de su ruta",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391907&claveAsuntoGestorCom=830086&claveAreaCom=",
-"fecha": "2026-12-27T14:28:00",
+"fecha": "2026-12-27T14:28:28",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "El día 27 el G3, se salió de su ruta a peticion de una señora que quería que le dejarán en una parada específica en camino de Armentia sobre la 1.00...",
@@ -6220,10 +6143,10 @@
 "vecinos": [
 {
 "autor": "A.D",
-"fecha": "2026-12-27T14:28:00"
+"fecha": "2026-12-27T14:28:28"
 }
 ],
-"espera_desde": "2026-12-27T14:28:00",
+"espera_desde": "2026-12-27T14:28:28",
 "respuestas_h": [],
 "texto": "El día 27 el G3, se salió de su ruta a peticion de una señora que quería que le dejarán en una parada específica en camino de Armentia sobre la 1.00 de la madrugada. Fuera de los puntos morados y con el autobús lleno Además se le dijo al conductor que esa no era la ruta y no debía de hacerse así. Aún así se llevó a un usuario como si fuera un taxi. En camino de Armentia"
 },
@@ -6286,7 +6209,7 @@
 {
 "titulo": "Servicio de taxi",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391909&claveAsuntoGestorCom=830088&claveAreaCom=",
-"fecha": "2026-12-27T16:27:00",
+"fecha": "2026-12-27T16:27:14",
 "fecha_aprox": false,
 "animo": "muy_triste",
 "extracto": "En Vitoria no existe servicio de taxis, verdad? Es que ya me ha ocurrido en varias ocasiones que ni contestan y si contestan no envían.... En una...",
@@ -6302,10 +6225,10 @@
 "vecinos": [
 {
 "autor": "M.C.L.",
-"fecha": "2026-12-27T16:27:00"
+"fecha": "2026-12-27T16:27:14"
 }
 ],
-"espera_desde": "2026-12-27T16:27:00",
+"espera_desde": "2026-12-27T16:27:14",
 "respuestas_h": [],
 "texto": "En Vitoria no existe servicio de taxis, verdad? Es que ya me ha ocurrido en varias ocasiones que ni contestan y si contestan no envían.... En una necesidad mejor llamar al 112, verdad?"
 },
@@ -6338,7 +6261,7 @@
 {
 "titulo": "HAGAN ALGO YA!!!",
 "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391858&claveAsuntoGestorCom=830037&claveAreaCom=",
-"fecha": "2026-12-27T20:30:00",
+"fecha": "2026-12-27T20:30:28",
 "fecha_aprox": false,
 "animo": "normal",
 "extracto": "Si ellos no quieren, la institución tiene que sacarlos, si o sí, esto ya no es cuestión individual de...no quiero salir pq no quiero normas.",
@@ -6378,7 +6301,7 @@
 },
 {
 "autor": "a",
-"fecha": "2026-12-27T20:30:00"
+"fecha": "2026-12-27T20:30:28"
 }
 ],
 "espera_desde": "2026-12-24T17:15:28",
