@@ -2829,12 +2829,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "R.M",
-"fecha": "2026-12-22T21:33:49"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 10.9
@@ -2881,12 +2876,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "B.A.",
-"fecha": "2026-12-22T13:49:21"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 19.1
@@ -2912,12 +2902,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.B.",
-"fecha": "2026-12-22T23:17:12"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 9.6
@@ -3106,16 +3091,9 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.L.R.",
-"fecha": "2026-12-22T11:55:12"
-}
-],
+"vecinos": [],
 "espera_desde": null,
-"respuestas_h": [
-1.1
-],
+"respuestas_h": [],
 "texto": "Falta un árbol en un alcorque de la esquina de la calle Venezuela con Guatemala, frente al bar Broadway. DESCONOZCO si el anterior ejemplar de espino albar ROSA (CRATAEGUS OXYACANTHA) murió por sequía o por vertidos de clientes o propietario del bar, pero por si acaso habría que advertir para que tengan cuidado."
 },
 {
@@ -3632,12 +3610,7 @@
 "n_participantes": 3,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "X.A.M.",
-"fecha": "2026-12-22T21:43:18"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 66.1
@@ -3850,12 +3823,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.M.G.",
-"fecha": "2026-12-22T13:28:48"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 25.4
@@ -3878,12 +3846,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "J.M.G.",
-"fecha": "2026-12-22T13:33:12"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 25.3
@@ -4059,9 +4022,7 @@
 }
 ],
 "espera_desde": "2026-12-23T16:11:01",
-"respuestas_h": [
-1140.4
-],
+"respuestas_h": [],
 "texto": "En este año2026 presenté una serie de documentos para estar exenta del pago del impuesto municipal de circulación de mi vehículo. No he recibido ningún tipo de contestación ni a favor ni en contra de estar exenta del pago. En otras ocasiones se me ha comunicado en forma postal esta resolución."
 },
 {
