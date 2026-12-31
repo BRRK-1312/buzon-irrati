@@ -4123,12 +4123,7 @@
 "n_participantes": 2,
 "canal": "web",
 "reactivado": false,
-"vecinos": [
-{
-"autor": "Josu",
-"fecha": "2026-12-23T19:17:51"
-}
-],
+"vecinos": [],
 "espera_desde": null,
 "respuestas_h": [
 12.8
@@ -4424,9 +4419,7 @@
 }
 ],
 "espera_desde": "2026-12-24T09:09:02",
-"respuestas_h": [
-386.1
-],
+"respuestas_h": [],
 "texto": "Buenas, El 18/09/2026, publiqué a través del canal privado del buzón ciudadano la siguiente consulta que, al no obtener respuesta, hago pública: El pliego de condiciones del Ayuntamiento de Vitoria-Gasteiz para campos de fútbol y de rugby y boleras municipales establece inequívocamente el perfil lingüístico B2 de euskera para los trabajadores subcontratados que atienden a los usuarios en dichas instalaciones. El Ayuntamiento comprueba que los trabajadores tengan este perfil lingüístico acreditado? Un saludo"
 },
 {
@@ -4562,10 +4555,6 @@
 "canal": "web",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "F.D.M.",
-"fecha": "2026-12-23T10:20:32"
-},
 {
 "autor": "J.L.J.",
 "fecha": "2026-12-24T10:43:08"
@@ -5312,10 +5301,6 @@
 "reactivado": false,
 "vecinos": [
 {
-"autor": "S",
-"fecha": "2026-12-23T15:10:46"
-},
-{
 "autor": "E.S.G.",
 "fecha": "2026-12-26T16:47:48"
 }
@@ -5538,10 +5523,6 @@
 "canal": "web",
 "reactivado": false,
 "vecinos": [
-{
-"autor": "A. A.",
-"fecha": "2026-12-23T14:06:48"
-},
 {
 "autor": "A.R.T.",
 "fecha": "2026-12-24T10:00:09"
@@ -5994,9 +5975,7 @@
 }
 ],
 "espera_desde": "2026-12-27T11:59:22",
-"respuestas_h": [
-1552.3
-],
+"respuestas_h": [],
 "texto": "Esta mañana la temperatura ambiente de la piscina estaba a 23.7 grados. Era inaguantable estar nadando a esa temperatura. Si tenemos en cuenta que hacia si acaso 3 grados en la calle.. subía un frío por las escaleras infernal. De verdad, que cuando he salido y he ido al vestuario, casi que ha sido aún peor. Estaba congelado. Que esta pasando?? Es la segunda queja en menos de 5 días. Es inaudita la situación de algunas instalaciones. De todas maneras, esas escaleras deberían cerrarse con alguna cristalera para poder aprovechar el calor. Porque luego nos bajáis las temperaturas de ambiente y de piscina con el pretexto de ahorro de energía, y en esta instalación el despilfarro de calor que hay por esas escaleras es mundial. Por favor, solucionen ya esta situación en los centros."
 },
 {
